@@ -1,0 +1,36 @@
+ProductID,Product,Category,UnitPrice
+1,Blender,Home & Kitchen,307.1
+2,Jeans,Clothing,268.46
+3,Vacuum Cleaner,Home & Kitchen,21.17
+4,Face Cream,Beauty,364.75
+5,T-Shirt Pack,Clothing,105.43
+6,Air Fryer,Home & Kitchen,402.34
+7,Sneakers,Clothing,365.77
+8,RC Car,Toys,50.75
+9,Perfume,Beauty,245.01
+10,Self-Help Guide,Books,95.89
+11,Board Game,Toys,382.59
+12,Hair Dryer,Beauty,175.31
+13,Jacket,Clothing,248.86
+14,Building Blocks,Toys,156.77
+15,Action Figure,Toys,274.85
+16,Cookware Set,Home & Kitchen,194.49
+17,Coffee Maker,Home & Kitchen,46.43
+18,Dumbbell Set,Sports,316.58
+19,Wireless Earbuds,Electronics,290.63
+20,Fiction Novel,Books,104.64
+21,Puzzle Set,Toys,48.99
+22,Shampoo Set,Beauty,330.54
+23,Bluetooth Speaker,Electronics,19.05
+24,Biography,Books,19.73
+25,Smartwatch,Electronics,129.56
+26,Tennis Racket,Sports,431.09
+27,Laptop Stand,Electronics,106.66
+28,Cookbook,Books,231.37
+29,Children's Book,Books,295.25
+30,Power Bank,Electronics,333.52
+31,Bicycle Helmet,Sports,76.72
+32,Yoga Mat,Sports,364.17
+33,Makeup Kit,Beauty,438.12
+34,Hoodie,Clothing,10.87
+35,Running Shoes,Sports,158.39

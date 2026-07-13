@@ -1,0 +1,1531 @@
+OrderID,OrderDate,CustomerName,Region,Country,Category,Product,Quantity,UnitPrice,Discount,ShippingCost,PaymentMethod,CustomerAge,Email
+1295.0,2024/09/14,Noah Muller,NORTH,UK,Bookss,Fiction Novel,5.0,17.78,0.0,5.96,debit card,63,noah.muller328@example.com
+1554.0,2024/07/01,David Clark, East,Germany,Sports,Yoga Mat,3.0,100.83,0.2,10.42,Pay Pal,61,david.clark277@example.com
+2290.0,16-Jun-2024,Daniel Ferrari,north,USA,Home & Kitchen,Blender,2.0,$33.25,0.15,13.1,debit card,67,daniel.ferrari299@example.com
+1044.0,24-Aug-2024,MICHAEL IBRAHIM,North ,Brazil,Home&Kitchen,Cutlery Set,5.0,137.72,0.2,13.69,CC,59,michael.ibrahim254@example.com
+1569.0,2024/08/18,Lucas Petrov,Sout,Canada,Home and Kitchen,Air Fryer,5.0,72.45,0.0,8.26,Bank Transfer,35,lucas.petrov698@example.com
+2226.0,2024-01-16,Mia Rossi,WEST,Spain,Beauty,Hair Dryer,4.0,78.72,0.05,14.7,bank transfer,32,mia.rossi97@example.com
+2022.0,18-Jul-2024,Ahmed Ferrari, East,Poland,Electroncis,Laptop Stand,4.0,206.59,0.0,5.12,COD,55,ahmed.ferrari400@example.com
+1735.0,2024-08-04,Yusuf Martin,Wets,Germany,ELECTRONICS,Bluetooth Speaker,3.0,21.39,0.0,6.11,cash on delivery,54,yusuf.martin133@example.com
+2407.0,09-05-2024,Ali Ibrahim,Nort,Brazil,Books,Self-Help Guide,2.0,24.01,0.05,7.52,Bank_Transfer,28,ali.ibrahim185@example.com
+1861.0,05-28-2024,Chen Petrov,SOUTH,USA,books,Children's Storybook,4.0,5.87,0.0,2.78,DEBIT CARD,66,chen.petrov845@example.com
+1572.0,2024/04/30,Elena Brown,Central,Poland,clothing,Denim Jeans,3.0,$57.1,0.05,,debit card,65,elena.brown449@example.com
+1384.0,18-Jul-2024,John Petrov,west,Poland,Toy,Puzzle 1000pc,5.0,39.73,0.1,6.8,debit card,61,john.petrov160@example.com
+1713.0,2024/07/02,JAMES MARTIN,South,Brazil,CLOTHING,Denim Jeans,1.0,52.44,0.0,11.07,Credit_Card,64,james.martin425@example.com
+1072.0,2024/12/22,Priya Brown,Wets,Canada,SPORTS,Football,3.0,60.58,0.0,,COD,55,priya.brown303@example.com
+1351.0,2024-10-03,MICHAEL WANG,Central,UK,Cloths,Baseball Cap,4.0,32.65,0.0,10.08,CREDIT CARD,27,michael.wang27@example.com
+1410.0,29/10/2024,Michael Khan,Sout,France,BEAUTY,Hair Dryer,2.0,44.05,0.05,5.88,cash on delivery,27,michael.khan773@example.com
+2129.0,2024-05-23,John Garcia,Wets,Italy,Home&Kitchen,Blender,3.0,94.34,0.0,7.08,Bank Transfer,46,john.garcia440@example.com
+2083.0,06-28-2024,Michael Muller,SOUTH,Poland,Electronic,Power Bank,-3.0,76.33,0.1,10.6,credit card,58,michael.muller807@example.com
+1879.0,04-20-2024,Mia Rossi,North ,Canada,beauty,Hair Dryer,1.0,$64.52,0.0,13.32,PAYPAL,68,mia.rossi409@example.com
+1468.0,28/05/2024,Omar Smith,Nort,Germany,Home and Kitchen,Blender,4.0,72.26,0.0,13.1,COD,69,omar.smith38@example.com
+1881.0,2024/12/29,Michael Wilson,SOUTH,Germany,Electronics,Smartwatch,3.0,214.7,0.0,13.88,bank transfer,31,michael.wilson380@example.com
+1889.0,20/08/2024,Isabella Ahmed,south,Italy,toys,Action Figure,1.0,22.04,0.0,6.08,cash on delivery,46,isabella.ahmed906@example.com
+1607.0,2024/12/09,Emma Rossi,West,Netherlands,Electroncis,Smartwatch,2.0,26.59,0.0,5.53,bank transfer,24,emma.rossi7@example.com
+1790.0,12-Feb-2024,LAURA WILSON,Central,Spain,Sports,Dumbbell Set,3.0,52.63,0.2,12.89,PAYPAL,69,laura.wilson10@example.com
+1759.0,17-Nov-2024,Ali Ferrari,Centeral,Poland,Sports,Dumbbell Set,2.0,,0.2,14.87,Bank_Transfer,45,
+2197.0,11-19-2024,OLIVIA BROWN,West,Poland,Beauty,Hair Dryer,4.0,10.42,0.1,8.54,Credit Card,38,olivia.brown602@example.com
+2086.0,18-Oct-2024,Olivia Chen,East,Germany,Home & Kitchen,Vacuum Cleaner,4.0,71.17,0.0,8.62,debit card,46,olivia.chen383@example.com
+2021.0,2024-11-11,Omar Wang,East,Germany,CLOTHING,Baseball Cap,2.0,86.91,0.1,13.47,Debit Card,50,omar.wang31@example.com
+1978.0,08-28-2024,Elena Chen,East,UK,Clothing,Wool Sweater,2.0,65.35,0.0,10.63,Cash on Delivery,34,elena.chen256@example.com
+1475.0,11-21-2024,ALI AHMED,west,Germany,Electronics,USB-C Cable,2.0,60.51,0.0,5.45,credit card,47,ali.ahmed170@example.com
+2408.0,26/04/2024,Fatima Rossi,West,UK,BEAUTY,Moisturizer,1.0,65.43,0.0,2.27,COD,32,fatima.rossi592@example.com
+1141.0,2024-12-16,Lucas Smith,Wets,France,electronics,Smartwatch,1.0,185.26,0.05,7.71,cash on delivery,30,lucas.smith614@example.com
+2106.0,15/04/2024,Li Smith,south,Germany,TOYS,Action Figure,3.0,18.39,0.0,10.81,PayPal,50,li.smith78@example.com
+1180.0,29-Oct-2024,James Clark,south,France,BEAUTY,Moisturizer,4.0,28.1,0.2,6.93,Credit Card,31,james.clark909@example.com
+1355.0,03-01-2024,Elena Clark,North,Italy,Bookss,Biography,4.0,29.6,0.0,9.72,bank transfer,38,elena.clark521@example.com
+1752.0,2024/06/12,Daniel Chen,Centeral,USA,clothing,Denim Jeans,4.0,67.81,0.0,13.04,Credit_Card,43,daniel.chen605@example.com
+1952.0,2024-04-09,Carlos Petrov,south,Canada,BOOKS,History Book,5.0,25.98,0.05,4.27,PAYPAL,20,carlos.petrov90@example.com
+1557.0,04-23-2024,  Isabella Chen  ,west,Spain,home & kitchen,Air Fryer,5.0,99.14,0.15,5.23,COD,70,isabella.chen841@example.com
+1741.0,18-Jan-2024,YUSUF HASSAN,north,Canada,clothing,Running Shoes,1.0,59.91,0.15,2.7,Debit Card,61,yusuf.hassan445@example.com
+1657.0,11-29-2024,David Brown,Wets,Germany,Toys,Puzzle 1000pc,1.0,53.03,0.0,6.53,CREDIT CARD,22,david.brown175@example.com
+1455.0,07-26-2024,Isabella Wang,North,Spain,electronics,Bluetooth Speaker,1.0,238.49,0.1,13.95,Cash on Delivery,61,isabella.wang33@example.com
+1857.0,2024-02-13,Ali Muller,CENTRAL,France,books,Fiction Novel,3.0,16.28,0.05,6.26,Pay Pal,31,ali.muller697@example.com
+1836.0,2024-07-31,Noah Khan,Sout,Brazil,Electroncis,Noise Cancelling Headphones,4.0,,0.0,7.64,Debit Card,68,noah.khan546@example.com
+1838.0,2024/05/03,Li Muller,Wets,Canada,Clothing,Winter Jacket,3.0,25.65,0.15,14.06,DEBIT CARD,42,li.muller310@example.com
+1038.0,2024-12-25,Lucas Ferrari,west,Netherlands,CLOTHING,Running Shoes,4.0,35.0,0.15,11.6,Cash on Delivery,55,lucas.ferrari576@example.com
+2201.0,06-Aug-2024,James Brown,Sout,UK,Cloths,Wool Sweater,2.0,43.64,0.2,5.73,Pay Pal,49,james.brown326@example.com
+1061.0,2024/09/25,Priya Muller,Central,UK,ELECTRONICS,Power Bank,2.0,62.91,0.15,8.22,Pay Pal,52,priya.muller363@example.com
+1798.0,08-11-2024,Lucas Chen,south,Poland,BEAUTY,Hair Dryer,3.0,47.76,0.0,3.23,Credit_Card,69,lucas.chen718@example.com
+1096.0,2024-06-26,John Sharma,north,Canada,Bookss,Children's Storybook,1.0,31.87,0.1,3.24,Bank Transfer,55,john.sharma446@example.com
+1957.0,2024/11/10,Lucas Wang,Sout,Netherlands,Beauty,Hair Dryer,-5.0,78.52,0.0,6.06,debit card,35,
+1264.0,31/08/2024,Yusuf Clark,WEST,UK,electronics,Webcam,1.0,157.14,0.05,6.51,debit card,57,yusuf.clark871@example.com
+2387.0,2024/01/10,Michael Ferrari,west,UK,Books,Children's Storybook,4.0,34.65,0.0,12.78,bank transfer,39,michael.ferrari872@example.com
+1147.0,17-Mar-2024,Carlos Wilson,CENTRAL,Poland,Clothing,Running Shoes,1.0,75.11,0.0,6.47,DEBIT CARD,56,carlos.wilson590@example.com
+2442.0,22-Jul-2024,Mia Khan,east,Netherlands,Electronic,Power Bank,4.0,30.58,0.1,5.22,PayPal,,mia.khan755@example.com
+2462.0,2024/09/21,  James Khan  , East,Italy,clothing,Wool Sweater,4.0,58.12,0.1,6.26,credit card,47,james.khan939@example.com
+1408.0,06-26-2024,Isabella Khan,Sout,Canada,electronics,Wireless Mouse,2.0,98.18,0.1,4.17,paypal,66,isabella.khan554@example.com
+1433.0,18/03/2024,Isabella Rossi,WEST,UK,books,Children's Storybook,1.0,29.54,0.0,,Bank_Transfer,54,isabella.rossi348@example.com
+2225.0,10/06/2024,LUCAS FERRARI,Wets,Spain,Electroncis,Laptop Stand,5.0,64.16,0.1,14.76,COD,47,lucas.ferrari298@example.com
+1326.0,11/08/2024,Fatima Johnson,North,Spain,Toys,Building Blocks,1.0,14.37,0.2,3.92,Bank_Transfer,46,fatima.johnson535@example.com
+1415.0,04/07/2024,Elena Smith,CENTRAL,Canada,Sport,Cycling Helmet,1.0,53.32,0.0,12.99,DEBIT CARD,54,elena.smith332@example.com
+2446.0,24/03/2024,Isabella Smith,SOUTH,UK,Electroncis,USB-C Cable,1.0,214.43,0.1,7.64,Credit_Card,31,isabella.smith350@example.com
+1117.0,2024-01-25,Priya Wang,south,Germany,Clothing,Summer Dress,5.0,20.97,0.0,12.11,PAYPAL,63,
+1112.0,2024/01/04,Michael Ferrari,East,Poland,ELECTRONICS,Smartwatch,3.0,182.11,0.15,6.15,Credit_Card,36,michael.ferrari429@example.com
+1102.0,2024/02/26,Ahmed Johnson,Central,Italy,clothing,Denim Jeans,4.0,61.93,0.0,6.92,Debit Card,29,ahmed.johnson972@example.com
+1973.0,2024-07-06,Fatima Brown,central,Poland,beauty,Hair Dryer,5.0,72.54,0.2,3.15,DEBIT CARD,60,fatima.brown372@example.com
+1364.0,,Omar Sharma,Nort,UK,Sports,Tennis Racket,2.0,24.1,0.1,5.25,cash on delivery,51,omar.sharma581@example.com
+1201.0,2024-02-09,Li Muller,Central,Spain,home & kitchen,Vacuum Cleaner,3.0,40.52,0.15,10.4,COD,62,li.muller562@example.com
+2234.0,2024-08-12,Michael Ibrahim,South,Italy,Home&Kitchen,Blender,4.0,66.83,0.0,7.08,DEBIT CARD,68,michael.ibrahim34@example.com
+1886.0,2024-09-13,Priya Garcia,CENTRAL,France,beauty,Shampoo,2.0,27.54,0.05,10.24,Bank_Transfer,55,priya.garcia829@example.com
+2135.0,06-May-2024,Maria Dubois,WEST,Spain,Electroncis,Webcam,1.0,164.68,0.15,8.37,CREDIT CARD,34,maria.dubois854@example.com
+1489.0,13/07/2024,James Khan,WEST,Spain,Home & Kitchen,Blender,3.0,85.87,0.0,4.37,credit card,21,james.khan862@example.com
+1142.0,23/12/2024,Emma Garcia,South,Spain,beauty,Hair Dryer,4.0,46.22,0.2,5.59,Pay Pal,43,emma.garcia268@example.com
+2251.0,11-22-2024,Noah Muller,CENTRAL,Poland,ELECTRONICS,Wireless Mouse,1.0,123.25,0.0,11.96,cash on delivery,61,noah.muller88@example.com
+1880.0,2024-09-05,Elena Dubois,east,Brazil,Electronic,Wireless Mouse,5.0,128.87,0.05,14.03,DEBIT CARD,54,elena.dubois614@example.com
+2206.0,2024/08/28,Laura Ibrahim,South,Canada,electronics,Power Bank,2.0,192.71,0.0,13.41,debit card,53,laura.ibrahim334@example.com
+1173.0,2024/03/07,Chen Hassan,central,Spain,Books,Fiction Novel,1.0,15.49,0.15,4.62,CREDIT CARD,37,chen.hassan332@example.com
+2029.0,2024/12/13,DAVID AHMED,Centeral,Brazil,Beauty,Face Serum,4.0,37.29,0.0,13.0,Bank_Transfer,24,david.ahmed415@example.com
+1872.0,15/01/2024,CARLOS DUBOIS, East,Spain,Home&Kitchen,Toaster,5.0,49.72,0.0,4.66,bank transfer,58,carlos.dubois442@example.com
+1644.0,22/11/2024,Anna Ibrahim,East,Poland,Electroncis,Noise Cancelling Headphones,5.0,76.09,0.05,3.08,paypal,70,anna.ibrahim941@example.com
+1128.0,22/04/2024,Chen Rossi,NORTH,UK,TOYS,RC Car,3.0,40.71,0.15,9.98,CREDIT CARD,42,chen.rossi968@example.com
+1566.0,2024/03/04,David Chen,East,Germany,beauty,Lipstick Set,3.0,68.41,0.05,5.71,Bank_Transfer,57,david.chen87@example.com
+1907.0,27-Feb-2024,Noah Sharma,north,UK,BEAUTY,Moisturizer,-5.0,41.58,0.0,11.5,Credit Card,64,noah.sharma370@example.com
+2068.0,2024/09/22,  Lucas Smith  ,east,Brazil,Electronics,Smartwatch,2.0,53.01,0.05,9.64,credit card,52,lucas.smith459@example.com
+1900.0,03-Aug-2024,Ali Hassan,East,Germany,Cloths,Wool Sweater,1.0,$88.66,0.0,4.11,COD,41,ali.hassan736@example.com
+1505.0,2024/08/23,John Rossi,central,USA,ELECTRONICS,Wireless Mouse,1.0,74.41,0.1,14.33,paypal,42,john.rossi193@example.com
+1936.0,19-Jan-2024,Li Khan,West,Germany,Clothing,Denim Jeans,1.0,85.59,0.0,10.63,debit card,28,li.khan112@example.com
+1064.0,2024/11/29,Olivia Garcia,South,Netherlands,Beauty,Hair Dryer,3.0,26.34,0.2,8.55,CREDIT CARD,28,olivia.garcia664@example.com
+2484.0,10/11/2024,Laura Dubois,east,UK,beauty,Moisturizer,5.0,30.53,0.05,6.7,COD,29,laura.dubois931@example.com
+2460.0,2024/08/05,Carlos Ahmed,Wets,USA,ELECTRONICS,Bluetooth Speaker,3.0,178.75,0.15,4.17,cash on delivery,70,carlos.ahmed679@example.com
+1059.0,07-25-2024,Maria Clark,East,Netherlands,Home and Kitchen,Air Fryer,5.0,68.18,0.1,,debit card,51,maria.clark621@example.com
+1211.0,2024-10-02,Li Ahmed,WEST,Brazil,Electronics,USB-C Cable,3.0,114.66,0.0,9.24,debit card,25,li.ahmed468@example.com
+2096.0,2024-12-17,Carlos Clark,Central,Spain,Electronics,Bluetooth Speaker,2.0,240.95,0.0,12.78,Credit Card,46,carlos.clark44@example.com
+1453.0,11-04-2024,Elena Johnson,central,Germany,clothing,Wool Sweater,3.0,22.75,0.0,14.88,Cash on Delivery,,elena.johnson957@example.com
+1413.0,2024/10/24,Priya Garcia,West,Netherlands,Toy,Plush Toy,1.0,6.56,0.15,6.47,PAYPAL,46,priya.garcia333@example.com
+2114.0,2024-09-11,Noah Ferrari,North,Canada,Home & Kitchen,Coffee Maker,2.0,53.51,0.05,12.04,cash on delivery,60,noah.ferrari616@example.com
+1375.0,2024/02/16,  Sophie Ahmed  ,North ,USA,Home&Kitchen,Cutlery Set,3.0,19.57,0.15,13.74,debit card,28,sophie.ahmed191@example.com
+2216.0,09/08/2024,Lucas Brown,South,Germany,BEAUTY,Face Serum,4.0,44.31,0.1,10.26,Bank Transfer,28,lucas.brown361@example.com
+1678.0,11-Oct-2024,Olivia Wang,SOUTH,Brazil,Books,Biography,5.0,32.64,0.05,6.43,PayPal,19,olivia.wang171@example.com
+1118.0,11/09/2024,  Omar Petrov  ,North,Brazil,Beauty,Face Serum,5.0,78.3,0.2,5.78,debit card,65,omar.petrov872@example.com
+2288.0,2024-06-21,ANNA KHAN,NORTH,Poland,Toy,Plush Toy,1.0,40.34,0.05,14.13,Cash on Delivery,44,anna.khan782@example.com
+1705.0,08-30-2024,  Li Chen  ,Nort,Brazil,sports,Dumbbell Set,3.0,57.87,0.05,12.15,cash on delivery,54,li.chen584@example.com
+1207.0,16-Oct-2024,Lucas Hassan,East,Spain,Electronics,USB-C Cable,3.0,177.92,0.0,8.68,PayPal,56,lucas.hassan557@example.com
+1769.0,2024-08-20,Isabella Smith,central,UK,Books,Self-Help Guide,3.0,17.95,0.0,,Debit Card,28,isabella.smith98@example.com
+1612.0,,Maria Smith,Wets,Spain,CLOTHING,Running Shoes,4.0,46.01,0.0,,Bank Transfer,40,maria.smith226@example.com
+1362.0,11/04/2024,Priya Brown,EAST,Netherlands,clothing,Cotton T-Shirt,1.0,52.12,0.0,5.54,Bank_Transfer,43,priya.brown759@example.com
+1205.0,06-28-2024,Isabella Khan,Wets,Spain,Electronic,Power Bank,2.0,155.51,0.0,7.32,Bank Transfer,53,isabella.khan582@example.com
+1028.0,09-12-2024,Sophie Wilson,Sout,Canada,electronics,USB-C Cable,1.0,200.65,0.05,13.25,bank transfer,39,sophie.wilson557@example.com
+2150.0,2024/08/16,OMAR WANG,SOUTH,UK,Electronics,Wireless Mouse,1.0,64.75,0.0,9.17,PAYPAL,47,omar.wang248@example.com
+1010.0,2024/04/19,Michael Khan,Sout,Canada,BEAUTY,Hair Dryer,-5.0,15.07,0.1,4.74,DEBIT CARD,49,michael.khan930@example.com
+2403.0,07-08-2024,Li Sharma,Central,Italy,beauty,Moisturizer,2.0,$60.72,0.2,13.56,cash on delivery,59,li.sharma363@example.com
+2087.0,2024/11/10,Elena Ferrari, East,Brazil,Sport,Yoga Mat,2.0,14.9,0.05,3.46,Bank_Transfer,54,elena.ferrari379@example.com
+2321.0,15-Apr-2024,Elena Brown,North ,France,Toy,Building Blocks,4.0,43.18,0.1,3.57,Debit Card,42,elena.brown130@example.com
+1817.0,2024-08-22,DANIEL BROWN,North,Italy,Beauty,Hair Dryer,-2.0,42.79,0.0,3.82,Pay Pal,44,daniel.brown365@example.com
+2316.0,2024/11/18,LUCAS HASSAN,EAST,Netherlands,Cloths,Cotton T-Shirt,1.0,12.99,0.15,14.58,Debit Card,41,lucas.hassan289@example.com
+1877.0,2024/06/17,Chen Rossi,WEST,France,Books,Biography,3.0,27.45,0.05,7.52,DEBIT CARD,44,chen.rossi326@example.com
+2268.0,2024-08-28,Fatima Rossi,Nort,Italy,Cloths,Baseball Cap,2.0,85.59,0.0,11.49,Bank Transfer,51,fatima.rossi501@example.com
+1703.0,23-May-2024,Emma Wilson,west,Netherlands,Cloths,Cotton T-Shirt,1.0,23.88,0.2,13.52,Credit Card,59,emma.wilson633@example.com
+1519.0,2024-06-20,Ahmed Sharma,East,Spain,Sports,Resistance Bands,3.0,29.94,0.0,10.29,bank transfer,46,ahmed.sharma401@example.com
+2470.0,2024-07-13,Isabella Rossi,CENTRAL,Brazil,Electronics,Noise Cancelling Headphones,2.0,149.76,0.1,4.76,Credit_Card,58,isabella.rossi718@example.com
+1349.0,01/05/2024,SOPHIE DUBOIS,CENTRAL,Italy,Sports,Cycling Helmet,3.0,76.1,0.05,,CREDIT CARD,48,sophie.dubois570@example.com
+1814.0,05/07/2024,Anna Ibrahim,central,Poland,beauty,Face Serum,1.0,34.33,0.0,,debit card,31,anna.ibrahim508@example.com
+2203.0,2024-01-25,Chen Garcia, East,France,Toy,Plush Toy,1.0,16.53,0.2,11.22,bank transfer,33,chen.garcia772@example.com
+2271.0,14/08/2024,Lucas Petrov,Centeral,Germany,BOOKS,Fiction Novel,4.0,23.56,0.0,13.32,Credit_Card,65,lucas.petrov25@example.com
+1667.0,17/10/2024,Anna Hassan,Centeral,Brazil,Electronics,Smartwatch,3.0,,0.1,12.61,cash on delivery,61,anna.hassan445@example.com
+1620.0,2024-04-29,Anna Petrov,south,Germany,clothing,Denim Jeans,3.0,68.73,0.2,8.22,Debit Card,65,anna.petrov285@example.com
+1314.0,17-Feb-2024,Ali Ibrahim,Wets,Poland,sports,Resistance Bands,4.0,95.7,0.2,14.21,Debit Card,27,ali.ibrahim957@example.com
+1168.0,07-13-2024,Olivia Clark,North ,France,Home & Kitchen,Coffee Maker,5.0,67.3,0.0,8.0,Cash on Delivery,62,olivia.clark146@example.com
+1359.0,05-Apr-2024,Fatima Khan,South,Netherlands,Electroncis,Laptop Stand,2.0,176.68,0.0,10.68,Bank_Transfer,40,fatima.khan303@example.com
+1869.0,2024-06-04,Olivia Rossi,WEST,Italy,Electronic,Noise Cancelling Headphones,1.0,230.58,0.0,2.77,COD,26,olivia.rossi257@example.com
+1018.0,08-Dec-2024,Laura Muller,West,France,sports,Tennis Racket,2.0,93.26,0.0,11.74,Debit Card,59,laura.muller981@example.com
+2014.0,2024-04-16,David Hassan,North,Canada,beauty,Shampoo,2.0,19.33,0.2,8.69,debit card,58,david.hassan85@example.com
+2172.0,2024/03/23,James Dubois,SOUTH,Netherlands,CLOTHING,Denim Jeans,3.0,27.15,0.2,2.03,CREDIT CARD,41,james.dubois667@example.com
+1906.0,2024-03-27,AHMED HASSAN,CENTRAL,Canada,Home&Kitchen,Coffee Maker,5.0,78.72,0.0,5.27,DEBIT CARD,41,ahmed.hassan178@example.com
+1755.0,2024-11-04,Yusuf Johnson,west,Netherlands,toys,Action Figure,3.0,31.34,0.0,4.35,Cash on Delivery,58,yusuf.johnson756@example.com
+1119.0,2024-01-24,Emma Rossi,CENTRAL,France,Cloths,Denim Jeans,1.0,31.75,0.0,14.76,Credit_Card,55,emma.rossi583@example.com
+1976.0,20/03/2024,James Dubois,west,Germany,Cloths,Winter Jacket,5.0,51.36,0.2,12.46,DEBIT CARD,64,james.dubois458@example.com
+2438.0,19/11/2024,Olivia Rossi,NORTH,Italy,beauty,Hair Dryer,3.0,50.52,0.15,4.86,paypal,56,olivia.rossi297@example.com
+2073.0,2024/08/23,EMMA SMITH,north,Netherlands,Sport,Resistance Bands,4.0,54.39,0.0,4.51,Debit Card,20,emma.smith155@example.com
+1416.0,2024-08-14,ANNA DUBOIS,south,UK,home & kitchen,Coffee Maker,1.0,80.24,0.05,10.15,Bank_Transfer,34,anna.dubois373@example.com
+1263.0,2024/12/11,Daniel Rossi,Nort,Spain,Cloths,Summer Dress,5.0,51.48,0.0,7.06,paypal,31,daniel.rossi838@example.com
+1511.0,09-01-2024,Noah Muller,south,UK,sports,Yoga Mat,2.0,112.58,0.15,2.56,CREDIT CARD,33,noah.muller405@example.com
+2211.0,2024/08/28,Lucas Muller,north,USA,books,Children's Storybook,1.0,23.96,0.15,5.26,paypal,58,lucas.muller215@example.com
+2465.0,13/07/2024,Carlos Ibrahim, East,Germany,ELECTRONICS,Bluetooth Speaker,5.0,107.39,0.15,8.3,DEBIT CARD,48,carlos.ibrahim470@example.com
+2055.0,11-01-2024,Yusuf Chen,Wets,UK,home & kitchen,Air Fryer,1.0,58.39,0.0,14.3,Pay Pal,20,
+1743.0,2024/04/21,Noah Hassan,East,Spain,Sport,Yoga Mat,5.0,39.59,0.0,4.81,PAYPAL,42,noah.hassan104@example.com
+1448.0,05-11-2024,Sophie Sharma,Nort,Brazil,Bookss,Cookbook,2.0,13.96,0.1,12.63,credit card,54,sophie.sharma864@example.com
+1873.0,2024/04/22,Chen Chen,WEST,Netherlands,BEAUTY,Moisturizer,2.0,74.56,0.15,13.29,CREDIT CARD,48,chen.chen284@example.com
+1024.0,12/11/2024,Priya Martin,Centeral,Spain,Sports,Cycling Helmet,1.0,25.59,0.0,2.42,DEBIT CARD,47,priya.martin240@example.com
+1242.0,22-Sep-2024,Noah Hassan,Wets,USA,electronics,Webcam,4.0,180.56,0.1,13.08,DEBIT CARD,36,noah.hassan157@example.com
+1490.0,2024-10-04,Isabella Clark,CENTRAL,France,Toys,RC Car,4.0,$5.22,0.05,9.05,COD,68,isabella.clark343@example.com
+2167.0,12-Aug-2024,Noah Petrov,North,Poland,electronics,Bluetooth Speaker,4.0,92.81,0.0,11.15,PAYPAL,46,noah.petrov167@example.com
+1507.0,07-10-2024,Maria Rossi,EAST,Canada,beauty,Shampoo,1.0,,0.0,11.5,COD,50,maria.rossi851@example.com
+1253.0,2024-03-04,Maria Sharma,north,Germany,Bookss,Fiction Novel,3.0,23.52,0.2,,bank transfer,68,maria.sharma636@example.com
+2324.0,01-Dec-2024,Ali Wilson,east,Germany,beauty,Face Serum,5.0,74.64,0.05,7.06,COD,49,ali.wilson735@example.com
+1187.0,2024-01-22,Lucas Johnson,EAST,Spain,Clothing,Winter Jacket,5.0,69.93,0.15,2.11,Bank Transfer,51,lucas.johnson457@example.com
+2275.0,2024-03-17,  Anna Ibrahim  ,East,Italy,Electronic,Noise Cancelling Headphones,5.0,110.43,0.05,3.16,CREDIT CARD,46,
+2082.0,2024-11-05,Olivia Brown,South,France,BOOKS,Biography,3.0,19.64,0.0,,COD,70,
+2119.0,17/01/2024,Anna Ahmed,SOUTH,Canada,electronics,Smartwatch,2.0,22.11,0.15,12.68,debit card,68,anna.ahmed302@example.com
+1397.0,2024/09/02,Maria Sharma,west,Spain,Bookss,Fiction Novel,1.0,7.22,0.2,3.97,DEBIT CARD,30,maria.sharma449@example.com
+2209.0,03-15-2024,  James Rossi  ,North ,Italy,Books,Fiction Novel,3.0,13.61,0.15,6.79,Cash on Delivery,56,james.rossi517@example.com
+2417.0,01-01-2024,LI ROSSI,west,Spain,SPORTS,Cycling Helmet,3.0,70.29,0.05,,Bank Transfer,57,li.rossi704@example.com
+2479.0,06-May-2024,ELENA CLARK,NORTH,USA,toys,Action Figure,4.0,46.81,0.0,14.09,PAYPAL,65,elena.clark175@example.com
+2128.0,05-22-2024,Mia Petrov,south,UK,ELECTRONICS,Webcam,3.0,99.78,0.0,13.52,Credit_Card,,mia.petrov978@example.com
+1014.0,11-15-2024,Li Ibrahim, East,Spain,sports,Tennis Racket,4.0,69.37,0.05,7.74,cash on delivery,68,li.ibrahim816@example.com
+1109.0,26-Jan-2024,Michael Smith,EAST,Poland,Toys,Puzzle 1000pc,2.0,9.91,0.05,11.87,CC,68,michael.smith319@example.com
+2269.0,15-Jun-2024,Isabella Muller,Sout,Netherlands,CLOTHING,Running Shoes,2.0,67.98,0.0,14.09,CREDIT CARD,35,
+1393.0,2024/10/26,Li Ferrari,north,Poland,Electronics,Webcam,2.0,153.5,0.1,12.47,Bank Transfer,34,li.ferrari616@example.com
+1919.0,03-18-2024,PRIYA IBRAHIM,SOUTH,Italy,toys,RC Car,2.0,18.72,0.0,6.54,DEBIT CARD,34,priya.ibrahim998@example.com
+1982.0,14-Jul-2024,Elena Rossi,CENTRAL,USA,sports,Resistance Bands,5.0,35.16,0.05,3.19,paypal,65,elena.rossi18@example.com
+1035.0,2024-12-01,Mia Wilson,east,Poland,home & kitchen,Air Fryer,3.0,147.01,0.15,4.76,Credit Card,68,mia.wilson129@example.com
+1370.0,2024/03/02,Lucas Johnson,WEST,Netherlands,clothing,Running Shoes,3.0,10.85,0.0,,DEBIT CARD,48,lucas.johnson713@example.com
+1099.0,2024-03-06,ELENA WANG,Sout,Netherlands,Home&Kitchen,Toaster,4.0,52.78,0.1,8.23,Bank Transfer,44,elena.wang906@example.com
+2468.0,13-May-2024,Elena Brown,CENTRAL,USA,SPORTS,Football,-4.0,11.95,0.0,10.43,Cash on Delivery,55,elena.brown124@example.com
+2038.0,2024-06-16,Laura Chen,Central,Italy,electronics,Noise Cancelling Headphones,3.0,145.19,0.15,2.58,cash on delivery,37,laura.chen714@example.com
+1288.0,06-19-2024,DAVID DUBOIS,Sout,France,Beauty,Shampoo,5.0,57.53,0.0,6.13,PAYPAL,69,david.dubois992@example.com
+1526.0,05/11/2024,Isabella Wilson,EAST,USA,Cloths,Baseball Cap,5.0,61.78,0.05,3.19,Pay Pal,46,isabella.wilson201@example.com
+2090.0,12-08-2024,Lucas Petrov,North,Italy,Home & Kitchen,Air Fryer,5.0,98.55,0.0,14.89,cash on delivery,30,lucas.petrov103@example.com
+1446.0,11-Feb-2024,Ahmed Hassan,Wets,USA,Sports,Dumbbell Set,4.0,14.33,0.0,4.85,paypal,50,ahmed.hassan397@example.com
+1508.0,18/06/2024,Daniel Garcia,East,Spain,clothing,Denim Jeans,3.0,56.97,0.05,8.84,CC,21,daniel.garcia204@example.com
+1286.0,05-07-2024,Chen Ibrahim,Centeral,Italy,Home and Kitchen,Cutlery Set,5.0,21.04,0.1,6.67,cash on delivery,22,chen.ibrahim267@example.com
+1325.0,01-21-2024,AHMED HASSAN,EAST,Italy,beauty,Face Serum,5.0,42.0,0.0,2.38,credit card,24,ahmed.hassan883@example.com
+2375.0,28-Oct-2024,Yusuf Khan,WEST,Brazil,electronics,Laptop Stand,2.0,199.1,0.2,6.88,Pay Pal,32,
+1692.0,24/12/2024,Omar Rossi,Central,Netherlands,Clothing,Winter Jacket,5.0,76.44,0.0,14.7,DEBIT CARD,65,
+1025.0,2024/11/16,Fatima Wilson,SOUTH,USA,electronics,Noise Cancelling Headphones,5.0,148.76,0.0,13.56,cash on delivery,19,fatima.wilson985@example.com
+1111.0,2024/03/24,Fatima Brown, East,Canada,Electronics,Webcam,2.0,156.27,0.0,7.97,DEBIT CARD,51,fatima.brown407@example.com
+1016.0,2024-08-25,Li Martin,CENTRAL,Poland,Sport,Cycling Helmet,4.0,35.69,0.0,11.28,debit card,52,li.martin155@example.com
+1103.0,20-Oct-2024,ALI CLARK,central,Brazil,Electronic,USB-C Cable,3.0,70.93,0.0,4.73,debit card,68,
+1914.0,23-Apr-2024,David Garcia,East,France,Beauty,Perfume,2.0,28.31,0.2,,CC,35,david.garcia626@example.com
+1716.0,2024-10-30,Priya Wang,west,Germany,sports,Yoga Mat,2.0,119.36,0.2,9.73,PAYPAL,39,priya.wang697@example.com
+1758.0,11-Jun-2024,Maria Johnson,west,Canada,Cloths,Winter Jacket,1.0,52.99,0.2,3.98,Debit Card,30,maria.johnson455@example.com
+1148.0,02/10/2024,Yusuf Johnson,West,Netherlands,Sport,Resistance Bands,2.0,76.58,0.15,5.79,bank transfer,46,yusuf.johnson962@example.com
+2040.0,01/07/2024,Mia Sharma,WEST,Spain,books,Fiction Novel,5.0,31.61,0.0,10.09,Bank Transfer,,mia.sharma47@example.com
+1431.0,07-10-2024,Anna Hassan, East,Germany,ELECTRONICS,USB-C Cable,4.0,116.47,0.15,7.22,paypal,44,anna.hassan252@example.com
+1229.0,2024-03-19,Daniel Hassan,Central,Italy,Bookss,Self-Help Guide,5.0,23.07,0.0,14.55,Credit Card,31,daniel.hassan799@example.com
+2356.0,06/05/2024,Omar Ferrari,NORTH,Brazil,Home&Kitchen,Coffee Maker,1.0,74.47,0.0,7.28,CC,57,omar.ferrari524@example.com
+2422.0,2024-02-06,Emma Hassan, East,Germany,TOYS,RC Car,4.0,5.36,0.0,7.3,CREDIT CARD,30,emma.hassan452@example.com
+2314.0,2024-03-22,Omar Ferrari,north,Italy,BEAUTY,Lipstick Set,1.0,68.74,0.0,7.66,Bank_Transfer,62,omar.ferrari799@example.com
+1186.0,30-Jul-2024,Laura Rossi,East,Spain,Beauty,Face Serum,2.0,22.52,0.05,2.15,bank transfer,61,laura.rossi543@example.com
+2401.0,05-31-2024,Yusuf Johnson,Central,Germany,Electroncis,Wireless Mouse,4.0,97.27,0.05,,Cash on Delivery,54,yusuf.johnson164@example.com
+1706.0,06/01/2024,Yusuf Ferrari,Sout,Canada,SPORTS,Resistance Bands,4.0,81.12,0.0,8.26,PayPal,43,yusuf.ferrari241@example.com
+2166.0,2024/08/13,Chen Ferrari,north,Spain,Toy,Plush Toy,5.0,33.67,0.2,14.33,DEBIT CARD,44,chen.ferrari712@example.com
+1922.0,17-Mar-2024,Chen Chen,South,Spain,beauty,Hair Dryer,1.0,58.08,0.05,14.1,DEBIT CARD,20,chen.chen391@example.com
+1100.0,2024/05/07,Priya Johnson,EAST,Netherlands,Clothing,Winter Jacket,5.0,72.28,0.15,5.13,credit card,54,priya.johnson817@example.com
+1005.0,11-16-2024,Chen Rossi,South,Brazil,Clothing,Cotton T-Shirt,3.0,34.6,0.2,3.63,Cash on Delivery,34,chen.rossi622@example.com
+2308.0,23/02/2024,Olivia Muller,North ,Poland,BEAUTY,Lipstick Set,4.0,67.32,0.1,13.41,Pay Pal,57,olivia.muller231@example.com
+1047.0,2024/12/20,CARLOS MARTIN,Sout,Brazil,CLOTHING,Denim Jeans,5.0,72.75,0.1,8.86,paypal,34,carlos.martin493@example.com
+2331.0,,Priya Rossi,WEST,USA,TOYS,Building Blocks,3.0,43.74,0.0,9.74,paypal,47,priya.rossi949@example.com
+1670.0,05-14-2024,Laura Brown,Sout,Spain,electronics,Smartwatch,4.0,84.24,0.0,10.17,debit card,,laura.brown682@example.com
+1194.0,10-30-2024,Ali Hassan, East,Netherlands,clothing,Wool Sweater,1.0,58.96,0.0,10.05,COD,32,ali.hassan642@example.com
+1748.0,06-03-2024,Chen Clark,north,UK,CLOTHING,Wool Sweater,4.0,76.92,0.1,5.88,paypal,50,chen.clark63@example.com
+2237.0,2024-09-11,  Carlos Rossi  ,Wets,Spain,clothing,Baseball Cap,2.0,56.6,0.0,13.37,Bank Transfer,20,carlos.rossi192@example.com
+1190.0,06-Dec-2024,Daniel Petrov,Centeral,Poland,Home & Kitchen,Cutlery Set,-2.0,80.08,0.15,3.18,Debit Card,47,daniel.petrov297@example.com
+1027.0,2024/07/25,John Ferrari,CENTRAL,Brazil,BEAUTY,Perfume,1.0,14.11,0.1,2.18,PayPal,47,john.ferrari664@example.com
+2396.0,04-Jan-2024,Fatima Johnson,East,France,books,Children's Storybook,2.0,6.06,0.2,11.48,paypal,60,fatima.johnson606@example.com
+2050.0,27-Oct-2024,James Chen,Centeral,France,Electroncis,Smartwatch,5.0,236.31,0.0,14.91,debit card,21,james.chen206@example.com
+2395.0,20/03/2024,John Khan,north,Germany,Toys,Action Figure,-3.0,17.99,0.05,4.04,debit card,21,john.khan586@example.com
+2181.0,16/06/2024,Mia Sharma,Central,USA,electronics,Smartwatch,3.0,15.22,0.05,13.56,cash on delivery,22,mia.sharma207@example.com
+1834.0,23/09/2024,ISABELLA ROSSI,EAST,Germany,ELECTRONICS,Power Bank,4.0,26.1,0.0,5.87,paypal,68,isabella.rossi518@example.com
+1923.0,2024/07/23,Carlos Sharma,Nort,USA,Beauty,Face Serum,5.0,39.36,0.15,,Cash on Delivery,21,carlos.sharma619@example.com
+1811.0,21-Aug-2024,Mia Rossi,south,Spain,Beauty,Face Serum,5.0,78.98,0.0,14.44,CC,22,mia.rossi250@example.com
+1830.0,11-02-2024,James Hassan,NORTH,Brazil,toys,Puzzle 1000pc,4.0,17.6,0.0,6.01,CREDIT CARD,59,james.hassan149@example.com
+1472.0,12/09/2024,Fatima Khan,East,Brazil,Bookss,Children's Storybook,3.0,30.96,0.15,12.32,PayPal,32,fatima.khan259@example.com
+2105.0,29/03/2024,Isabella Wang,North ,Brazil,BEAUTY,Shampoo,3.0,70.8,0.0,14.32,Bank Transfer,22,isabella.wang621@example.com
+1717.0,2024-09-05,John Ibrahim,SOUTH,USA,beauty,Shampoo,4.0,32.32,0.2,12.61,Pay Pal,59,john.ibrahim1@example.com
+1329.0,2024/07/22,Elena Garcia,Nort,Netherlands,electronics,Power Bank,2.0,139.45,0.0,5.1,Debit Card,57,elena.garcia415@example.com
+1114.0,01-Mar-2024,Lucas Clark,west,Canada,Electronic,Noise Cancelling Headphones,4.0,215.75,0.2,3.05,PAYPAL,58,lucas.clark463@example.com
+2168.0,02/12/2024,FATIMA MULLER,central,Canada,CLOTHING,Baseball Cap,2.0,23.97,0.15,10.15,Debit Card,70,fatima.muller590@example.com
+1052.0,2024-08-05,Carlos Ferrari,EAST,Spain,Home&Kitchen,Coffee Maker,4.0,62.6,0.0,8.67,PayPal,27,carlos.ferrari695@example.com
+2085.0,2024-01-26,Noah Martin,South,France,Sport,Resistance Bands,5.0,30.66,0.1,12.63,Debit Card,31,noah.martin246@example.com
+1250.0,11-16-2024,David Brown,NORTH,Poland,books,Fiction Novel,2.0,27.16,0.0,2.85,credit card,34,david.brown877@example.com
+1849.0,2024-12-25,Olivia Chen, East,Spain,Electroncis,Noise Cancelling Headphones,1.0,97.61,0.0,14.87,Cash on Delivery,50,olivia.chen184@example.com
+1501.0,13-Oct-2024,Lucas Clark,North ,USA,sports,Dumbbell Set,2.0,35.05,0.0,12.77,Bank Transfer,26,lucas.clark226@example.com
+2024.0,23-Aug-2024,Noah Wang,West,USA,ELECTRONICS,Wireless Mouse,2.0,206.79,0.15,2.58,Debit Card,38,noah.wang227@example.com
+2385.0,07/05/2024,Fatima Hassan,Sout,UK,ELECTRONICS,USB-C Cable,3.0,245.45,0.1,13.52,Bank Transfer,,fatima.hassan203@example.com
+1287.0,24-Mar-2024,Sophie Wilson,South,Spain,books,Biography,3.0,16.37,0.0,3.62,cash on delivery,22,sophie.wilson92@example.com
+2011.0,11-Nov-2024,Omar Ibrahim, East,Italy,Home&Kitchen,Vacuum Cleaner,4.0,,0.2,2.52,paypal,21,omar.ibrahim999@example.com
+1260.0,2024-07-02,Chen Chen,east,France,ELECTRONICS,Wireless Mouse,5.0,61.21,0.2,11.31,Debit Card,67,chen.chen843@example.com
+1946.0,2024/06/25,Omar Martin,central,Brazil,Toy,Action Figure,3.0,42.52,0.05,14.52,Pay Pal,27,omar.martin403@example.com
+2059.0,2024-04-05,MICHAEL WILSON,east,Netherlands,Sports,Yoga Mat,3.0,75.99,0.2,13.59,debit card,40,michael.wilson4@example.com
+1737.0,08-07-2024,Li Ferrari,Centeral,Spain,Sport,Tennis Racket,5.0,116.7,0.0,,CC,29,li.ferrari618@example.com
+1651.0,2024/03/03,NOAH KHAN,central,Brazil,BOOKS,Cookbook,3.0,8.03,0.0,6.26,Debit Card,63,noah.khan411@example.com
+2486.0,2024-12-04,Elena Muller,East,France,Beauty,Lipstick Set,3.0,$35.61,0.1,12.76,DEBIT CARD,43,elena.muller37@example.com
+2146.0,2024/02/19,Emma Petrov,Sout,Poland,sports,Tennis Racket,4.0,57.71,0.05,14.19,bank transfer,45,emma.petrov913@example.com
+1165.0,02-01-2024,John Ferrari, East,USA,Electronic,Laptop Stand,4.0,50.9,0.2,3.8,Cash on Delivery,45,john.ferrari789@example.com
+1279.0,03/05/2024,Ali Khan,north,Italy,BOOKS,Cookbook,3.0,28.87,0.1,11.96,debit card,63,ali.khan743@example.com
+2493.0,27/04/2024,Li Smith,central,France,Toys,Plush Toy,3.0,52.38,0.1,3.76,Pay Pal,37,li.smith344@example.com
+1208.0,06-10-2024,DANIEL JOHNSON,South,USA,Home and Kitchen,Air Fryer,4.0,44.41,0.2,8.92,Credit_Card,47,daniel.johnson120@example.com
+1276.0,2024-03-26,Priya Wang,central,Poland,Home & Kitchen,Non-stick Pan,1.0,121.54,0.0,14.12,DEBIT CARD,45,priya.wang699@example.com
+1841.0,01-23-2024,Olivia Muller,west,USA,Home and Kitchen,Vacuum Cleaner,1.0,75.26,0.05,8.84,COD,34,olivia.muller489@example.com
+1682.0,2024/11/28,Carlos Ibrahim,North ,Canada,toys,RC Car,5.0,38.04,0.0,2.61,Credit_Card,48,carlos.ibrahim782@example.com
+1285.0,2024/10/11,CHEN HASSAN,Central,UK,Books,Cookbook,5.0,7.63,0.0,14.74,DEBIT CARD,28,chen.hassan968@example.com
+2322.0,2024/12/02,Laura Wilson,North ,Italy,Home&Kitchen,Blender,5.0,73.87,0.0,10.6,bank transfer,48,laura.wilson114@example.com
+2000.0,2024/01/03,Olivia Dubois,west,Canada,ELECTRONICS,Laptop Stand,4.0,32.08,0.0,7.2,debit card,39,olivia.dubois277@example.com
+1021.0,22-May-2024,Laura Clark,Nort,Italy,electronics,Smartwatch,3.0,221.88,0.15,8.19,Bank Transfer,23,laura.clark415@example.com
+1799.0,29/05/2024,DAVID JOHNSON,SOUTH,Italy,books,Cookbook,4.0,20.87,0.0,4.14,cash on delivery,63,
+1465.0,06-Aug-2024,Omar Wilson,South,Italy,Beauty,Face Serum,1.0,,0.0,14.7,debit card,33,omar.wilson634@example.com
+2098.0,2024-10-13,LI AHMED,south,France,clothing,Denim Jeans,3.0,67.22,0.05,12.84,PayPal,26,li.ahmed960@example.com
+1398.0,2024/10/20,Sophie Ferrari,north,France,TOYS,RC Car,4.0,58.43,0.0,3.55,bank transfer,69,sophie.ferrari542@example.com
+1417.0,14-May-2024,David Petrov,SOUTH,UK,BEAUTY,Shampoo,1.0,65.54,0.1,12.67,DEBIT CARD,21,david.petrov449@example.com
+2263.0,01-07-2024,Li Smith,Wets,Brazil,Home and Kitchen,Blender,4.0,124.53,0.2,6.3,PAYPAL,70,li.smith284@example.com
+1729.0,2024/01/22,Mia Ferrari,central,Germany,Books,History Book,5.0,10.99,0.05,6.92,cash on delivery,53,mia.ferrari49@example.com
+2254.0,11/05/2024,David Petrov, East,Poland,home & kitchen,Blender,2.0,130.32,0.0,5.34,Bank Transfer,58,david.petrov643@example.com
+2492.0,,Sophie Hassan,South,Germany,Home&Kitchen,Non-stick Pan,2.0,,0.1,7.68,cash on delivery,61,sophie.hassan326@example.com
+2409.0,15-Aug-2024,Isabella Khan,NORTH,France,Sport,Yoga Mat,2.0,$57.44,0.0,8.83,Debit Card,30,isabella.khan691@example.com
+2062.0,20/05/2024,Li Chen, East,Netherlands,BEAUTY,Hair Dryer,1.0,48.14,0.0,11.64,CREDIT CARD,18,li.chen781@example.com
+2204.0,2024-10-20,Sophie Wang, East,Poland,electronics,USB-C Cable,1.0,18.12,0.1,10.53,DEBIT CARD,37,sophie.wang15@example.com
+2047.0,09-Aug-2024,  Fatima Ahmed  ,Wets,France,Clothing,Cotton T-Shirt,1.0,18.5,0.0,11.86,COD,18,fatima.ahmed885@example.com
+1379.0,04-18-2024,Elena Sharma,EAST,Netherlands,beauty,Face Serum,3.0,39.87,0.2,12.49,Pay Pal,61,elena.sharma498@example.com
+1129.0,2024/05/11,John Chen,Centeral,Poland,electronics,Smartwatch,5.0,37.55,0.2,3.35,Bank_Transfer,70,john.chen765@example.com
+1903.0,2024-08-15,Ahmed Garcia,East,USA,Sport,Dumbbell Set,2.0,110.62,0.2,3.86,PAYPAL,35,ahmed.garcia807@example.com
+,,,,,,,,,,,,,
+2195.0,2024-10-03,James Clark,west,France,sports,Resistance Bands,1.0,16.8,0.05,7.11,cash on delivery,48,james.clark76@example.com
+1331.0,09/02/2024,John Rossi,Nort,UK,Home & Kitchen,Air Fryer,1.0,85.91,0.15,6.56,bank transfer,41,john.rossi848@example.com
+1789.0,10-09-2024,Omar Johnson,North ,Spain,Electronics,Power Bank,5.0,148.11,0.05,6.31,Pay Pal,66,omar.johnson455@example.com
+2496.0,2024-03-24,Anna Clark,north,Netherlands,Sport,Yoga Mat,5.0,117.49,0.15,9.38,bank transfer,48,
+1152.0,2024-04-06,Yusuf Wang, East,UK,clothing,Cotton T-Shirt,5.0,32.57,0.2,12.39,Bank_Transfer,68,yusuf.wang83@example.com
+2456.0,03-06-2024,Yusuf Ferrari,north,Italy,TOYS,Building Blocks,4.0,$47.11,0.15,12.09,COD,60,yusuf.ferrari82@example.com
+1327.0,22-Oct-2024,Sophie Petrov,NORTH,Spain,beauty,Moisturizer,2.0,9.52,0.0,6.43,COD,38,sophie.petrov320@example.com
+1708.0,17/07/2024,Ahmed Johnson,North ,Italy,Toys,Building Blocks,2.0,23.4,0.05,2.27,debit card,66,ahmed.johnson35@example.com
+2344.0,2024/05/03,John Smith, East,Germany,BEAUTY,Hair Dryer,4.0,32.97,0.0,10.26,Cash on Delivery,21,john.smith16@example.com
+1949.0,06-16-2024,EMMA SMITH,North,Canada,ELECTRONICS,Noise Cancelling Headphones,2.0,221.12,0.15,,PAYPAL,61,emma.smith839@example.com
+1948.0,25/09/2024,Lucas Martin,EAST,Canada,clothing,Cotton T-Shirt,4.0,45.94,0.05,9.97,Pay Pal,38,lucas.martin640@example.com
+2425.0,06/11/2024,Mia Ibrahim,north,France,beauty,Hair Dryer,3.0,18.92,0.0,14.2,Pay Pal,40,mia.ibrahim540@example.com
+2289.0,10/12/2024,Maria Martin,South,Canada,beauty,Face Serum,3.0,16.63,0.0,,credit card,59,maria.martin505@example.com
+1427.0,2024-02-25,PRIYA ROSSI,north,Netherlands,Sport,Resistance Bands,2.0,$117.14,0.2,14.36,debit card,30,priya.rossi58@example.com
+2299.0,18/12/2024,Emma Khan,WEST,Spain,beauty,Shampoo,3.0,36.91,0.05,13.97,credit card,51,emma.khan965@example.com
+1730.0,23/07/2024,Li Wang, East,USA,ELECTRONICS,Laptop Stand,5.0,174.36,0.15,13.59,PayPal,46,li.wang297@example.com
+1675.0,2024/05/09,Michael Rossi,South,Netherlands,beauty,Lipstick Set,1.0,$46.28,0.0,5.99,cash on delivery,50,michael.rossi515@example.com
+2198.0,11-Sep-2024,Ahmed Brown, East,Netherlands,toys,Action Figure,2.0,41.11,0.2,14.44,cash on delivery,55,ahmed.brown195@example.com
+1852.0,2024/07/15,Isabella Petrov,SOUTH,Germany,SPORTS,Dumbbell Set,5.0,76.18,0.05,12.49,bank transfer,38,isabella.petrov616@example.com
+2238.0,2024-06-26,Omar Clark,East,Brazil,Cloths,Wool Sweater,3.0,23.81,0.1,14.92,PayPal,30,omar.clark427@example.com
+1636.0,2024/03/10,John Martin,Centeral,Netherlands,SPORTS,Yoga Mat,4.0,95.57,0.2,9.42,CC,30,john.martin822@example.com
+1542.0,2024/11/30,Mia Ahmed,West,UK,beauty,Face Serum,5.0,20.54,0.05,11.78,CC,67,mia.ahmed92@example.com
+1056.0,2024-05-25,Lucas Ferrari,Central,Canada,sports,Dumbbell Set,5.0,100.43,0.2,9.44,Credit_Card,58,lucas.ferrari658@example.com
+2361.0,07-Dec-2024,Ahmed Wang,East,USA,Clothing,Running Shoes,3.0,89.52,0.05,10.76,CREDIT CARD,30,ahmed.wang911@example.com
+1913.0,2024/03/21,Maria Brown,NORTH,USA,CLOTHING,Cotton T-Shirt,1.0,10.76,0.15,12.13,paypal,41,maria.brown158@example.com
+2465.0,13/07/2024,Carlos Ibrahim, East,Germany,ELECTRONICS,Bluetooth Speaker,5.0,107.39,0.15,8.3,DEBIT CARD,48,carlos.ibrahim470@example.com
+1352.0,04-18-2024,Ali Chen,Sout,Brazil,electronics,Power Bank,1.0,240.28,0.2,2.67,COD,46,ali.chen200@example.com
+1347.0,2024/03/11,Olivia Ferrari,South,UK,BEAUTY,Perfume,1.0,,0.05,7.0,Pay Pal,29,olivia.ferrari546@example.com
+1904.0,2024-12-28,Priya Clark,South,Netherlands,sports,Dumbbell Set,3.0,42.22,0.05,13.2,COD,39,priya.clark491@example.com
+1171.0,20-Aug-2024,MIA ROSSI,east,Germany,Electronics,Smartwatch,1.0,22.62,0.15,10.99,Cash on Delivery,47,mia.rossi369@example.com
+1596.0,05-10-2024,Laura Wilson,east,UK,SPORTS,Yoga Mat,3.0,26.92,0.0,12.22,DEBIT CARD,53,laura.wilson273@example.com
+2189.0,23/01/2024,DANIEL SMITH,Nort,Poland,Books,Biography,4.0,5.38,0.2,10.91,debit card,48,daniel.smith182@example.com
+2368.0,2024/09/10,SOPHIE HASSAN,Sout,Brazil,Bookss,Children's Storybook,3.0,29.17,0.0,5.48,COD,61,sophie.hassan520@example.com
+1309.0,01-05-2024,Priya Chen,east,France,Clothing,Wool Sweater,2.0,48.16,0.0,13.5,paypal,50,priya.chen747@example.com
+1265.0,07/05/2024,Olivia Wilson,South,Netherlands,Beauty,Shampoo,2.0,59.18,0.0,2.99,debit card,46,olivia.wilson213@example.com
+1739.0,09-30-2024,Maria Muller,Central,Spain,Beauty,Face Serum,4.0,20.93,0.1,2.12,debit card,23,maria.muller276@example.com
+2221.0,24/01/2024,Mia Sharma,south,Canada,BOOKS,Fiction Novel,2.0,,0.0,14.81,Debit Card,36,mia.sharma672@example.com
+1514.0,2024-01-28,  Laura Smith  ,East,Spain,clothing,Cotton T-Shirt,4.0,23.25,0.2,10.54,COD,65,laura.smith695@example.com
+1502.0,2024/02/15,Laura Khan,NORTH,Poland,ELECTRONICS,Smartwatch,1.0,17.71,0.1,3.05,Bank Transfer,46,laura.khan552@example.com
+2099.0,09/05/2024,James Martin,Wets,Germany,clothing,Wool Sweater,2.0,62.89,0.0,14.63,bank transfer,26,james.martin460@example.com
+1547.0,06-27-2024,Carlos Brown,SOUTH,Poland,Home & Kitchen,Non-stick Pan,5.0,31.56,0.0,11.92,Pay Pal,51,carlos.brown14@example.com
+1499.0,01-Feb-2024,Anna Garcia,SOUTH,Spain,Toy,Puzzle 1000pc,1.0,51.36,0.0,4.0,paypal,35,anna.garcia731@example.com
+2248.0,06-Oct-2024,Omar Rossi,SOUTH,USA,electronics,Laptop Stand,5.0,76.96,0.0,14.94,COD,40,omar.rossi103@example.com
+1908.0,2024-05-19,Chen Hassan,North,Spain,home & kitchen,Air Fryer,4.0,62.99,0.15,7.18,debit card,65,chen.hassan962@example.com
+1411.0,06-23-2024,Maria Sharma,Wets,Brazil,Electronic,Noise Cancelling Headphones,2.0,35.81,0.0,10.29,DEBIT CARD,64,maria.sharma258@example.com
+,,,,,,,,,,,,,
+2282.0,2024-05-24,SOPHIE DUBOIS,north,Italy,electronics,Smartwatch,3.0,35.28,0.0,6.48,COD,40,sophie.dubois136@example.com
+1214.0,09-Sep-2024,Emma Hassan,East,Germany,Books,Children's Storybook,4.0,26.18,0.15,7.06,COD,49,emma.hassan702@example.com
+1839.0,19-Jul-2024,  James Ahmed  ,North,Poland,Home & Kitchen,Toaster,3.0,54.9,0.0,8.23,bank transfer,42,james.ahmed579@example.com
+2170.0,04-30-2024,PRIYA ROSSI,west,UK,Clothing,Cotton T-Shirt,3.0,39.95,0.2,13.29,paypal,30,priya.rossi33@example.com
+2495.0,06-Aug-2024,Mia Chen,West,Germany,home & kitchen,Blender,1.0,26.24,0.0,2.71,Pay Pal,42,mia.chen728@example.com
+1341.0,07-Feb-2024,Mia Smith,Wets,USA,books,Cookbook,3.0,$7.58,0.0,4.65,CREDIT CARD,67,mia.smith560@example.com
+1780.0,04-12-2024,Olivia Petrov,South,UK,Clothing,Running Shoes,1.0,63.7,0.05,3.29,Credit_Card,25,olivia.petrov139@example.com
+1702.0,03-Jul-2024,Ahmed Hassan,north,Brazil,Electronics,Laptop Stand,2.0,,0.0,,Cash on Delivery,47,ahmed.hassan39@example.com
+1200.0,24/10/2024,Ali Brown,Centeral,Spain,ELECTRONICS,Smartwatch,4.0,138.77,0.2,14.72,Pay Pal,23,ali.brown920@example.com
+1772.0,2024/05/15,James Ahmed,CENTRAL,UK,Home&Kitchen,Toaster,4.0,104.35,0.2,3.2,bank transfer,41,james.ahmed577@example.com
+1368.0,2024/05/10,EMMA AHMED,SOUTH,USA,Clothing,Denim Jeans,5.0,36.41,0.0,2.03,PayPal,69,emma.ahmed147@example.com
+2280.0,2024/11/19,Mia Martin,South,Italy,Beauty,Perfume,1.0,73.12,0.0,5.41,Pay Pal,34,mia.martin354@example.com
+2325.0,19/05/2024,  Lucas Wilson  ,Wets,Brazil,sports,Tennis Racket,4.0,94.27,0.05,9.84,Credit_Card,40,lucas.wilson508@example.com
+1464.0,29/05/2024,Lucas Petrov,WEST,UK,Home and Kitchen,Cutlery Set,4.0,49.09,0.05,7.91,cash on delivery,50,lucas.petrov204@example.com
+1217.0,2024/02/08,Sophie Garcia,South,Brazil,ELECTRONICS,Noise Cancelling Headphones,1.0,139.8,0.05,7.23,Bank_Transfer,66,
+1661.0,18-Jan-2024,Ahmed Wang,Central,Canada,Home & Kitchen,Toaster,4.0,126.19,0.0,9.4,Credit_Card,18,ahmed.wang314@example.com
+1254.0,2024-06-22,Elena Clark,Central,Brazil,Beauty,Moisturizer,2.0,23.24,0.15,11.81,Cash on Delivery,27,elena.clark618@example.com
+1153.0,2024-03-15,Priya Khan, East,Germany,electronics,Power Bank,4.0,248.72,0.0,10.18,COD,25,priya.khan654@example.com
+1195.0,2024-05-21,Anna Hassan,North,Italy,CLOTHING,Winter Jacket,3.0,46.25,0.0,11.38,debit card,30,anna.hassan920@example.com
+2444.0,01-Feb-2024,Lucas Brown,central,France,Clothing,Cotton T-Shirt,1.0,12.03,0.05,2.79,bank transfer,47,lucas.brown695@example.com
+2293.0,26/03/2024,Priya Garcia,WEST,USA,beauty,Shampoo,2.0,12.91,0.1,5.84,Debit Card,39,priya.garcia619@example.com
+1899.0,2024/10/11,David Martin,Centeral,Netherlands,Home&Kitchen,Air Fryer,-1.0,142.14,0.0,12.96,Bank Transfer,20,david.martin182@example.com
+1069.0,27/04/2024,Anna Dubois,North,Netherlands,Sports,Dumbbell Set,2.0,105.69,0.2,2.73,Debit Card,70,anna.dubois590@example.com
+1131.0,12-Aug-2024,Emma Smith,Sout,Canada,clothing,Winter Jacket,3.0,79.98,0.15,13.75,Bank_Transfer,50,emma.smith189@example.com
+1345.0,17-Jul-2024,James Wilson,North ,Italy,Cloths,Running Shoes,1.0,10.8,0.0,12.56,Pay Pal,29,james.wilson322@example.com
+2228.0,2024/10/22,Elena Chen,SOUTH,France,ELECTRONICS,Smartwatch,4.0,230.54,0.1,14.59,Cash on Delivery,28,elena.chen777@example.com
+1301.0,18-Oct-2024,CARLOS IBRAHIM,Sout,Brazil,electronics,Bluetooth Speaker,4.0,,0.2,2.18,credit card,33,carlos.ibrahim275@example.com
+2207.0,2024-04-24,Omar Chen,Wets,Poland,home & kitchen,Toaster,5.0,45.74,0.0,8.55,paypal,61,omar.chen215@example.com
+2273.0,02-Jan-2024,Noah Garcia,central,Germany,Home and Kitchen,Toaster,5.0,118.0,0.0,14.15,debit card,54,noah.garcia804@example.com
+1745.0,22-Jul-2024,DANIEL HASSAN,central,USA,CLOTHING,Cotton T-Shirt,3.0,33.21,0.0,7.21,COD,52,daniel.hassan992@example.com
+1371.0,2024-05-20,John Hassan,west,Poland,BEAUTY,Moisturizer,1.0,70.32,0.15,11.24,cash on delivery,30,
+1504.0,13/05/2024,LUCAS PETROV,east,Netherlands,Clothing,Denim Jeans,4.0,28.23,0.15,2.51,Bank Transfer,33,lucas.petrov877@example.com
+1241.0,2024/10/24,Lucas Ferrari,EAST,Brazil,BEAUTY,Perfume,5.0,39.07,0.05,13.55,Bank Transfer,41,lucas.ferrari413@example.com
+1588.0,2024/04/04,Carlos Clark,SOUTH,Italy,Toys,Building Blocks,1.0,40.05,0.0,5.16,Credit Card,42,carlos.clark226@example.com
+2466.0,2024/01/28,Laura Muller,Central,Germany,Electronic,Laptop Stand,3.0,87.24,0.0,12.15,debit card,33,laura.muller796@example.com
+1188.0,05-25-2024,JOHN ROSSI,South,France,Electroncis,USB-C Cable,4.0,226.48,0.0,12.0,debit card,28,john.rossi284@example.com
+1736.0,2024-06-03,Noah Petrov,Nort,Spain,beauty,Shampoo,1.0,28.95,0.1,10.28,Bank_Transfer,37,noah.petrov415@example.com
+2126.0,11-17-2024,Daniel Chen,WEST,UK,Toys,RC Car,3.0,$8.6,0.0,2.67,Pay Pal,46,daniel.chen927@example.com
+2063.0,10-10-2024,Li Petrov,SOUTH,Spain,Home and Kitchen,Non-stick Pan,2.0,70.75,0.2,6.32,CC,66,li.petrov680@example.com
+1618.0,2024-03-10,Fatima Ibrahim,west,France,electronics,Webcam,5.0,189.24,0.0,11.24,cash on delivery,42,fatima.ibrahim983@example.com
+2006.0,27/05/2024,Lucas Brown,south,UK,Home&Kitchen,Toaster,3.0,89.9,0.15,8.14,DEBIT CARD,53,lucas.brown747@example.com
+1303.0,26/05/2024,Emma Sharma,Nort,USA,books,Fiction Novel,3.0,10.34,0.15,7.53,DEBIT CARD,70,emma.sharma897@example.com
+1284.0,2024-07-11,Lucas Sharma,East,France,Electronics,Webcam,5.0,152.91,0.0,9.43,CC,29,
+2151.0,03/08/2024,Daniel Ibrahim,WEST,France,CLOTHING,Summer Dress,2.0,49.61,0.05,7.15,DEBIT CARD,70,daniel.ibrahim936@example.com
+1631.0,2024/10/28,Mia Dubois,south,France,Beauty,Face Serum,2.0,5.16,0.0,9.07,Credit Card,38,mia.dubois335@example.com
+2124.0,2024-07-17,Sophie Smith,NORTH,Netherlands,Cloths,Cotton T-Shirt,1.0,50.37,0.1,4.11,DEBIT CARD,58,sophie.smith366@example.com
+1532.0,2024-11-25,ALI KHAN,Wets,Brazil,Home & Kitchen,Toaster,5.0,127.71,0.2,6.53,PAYPAL,53,ali.khan829@example.com
+2366.0,2024-08-27,John Wilson,SOUTH,Brazil,sports,Football,4.0,77.37,0.0,2.95,credit card,43,john.wilson156@example.com
+1110.0,25/07/2024,CHEN CLARK,South,UK,Electronics,Smartwatch,2.0,208.52,0.1,9.17,DEBIT CARD,62,chen.clark29@example.com
+2328.0,2024/02/24,Laura Rossi,EAST,France,books,Fiction Novel,2.0,17.97,0.0,4.82,Debit Card,53,laura.rossi739@example.com
+1123.0,25-Mar-2024,Daniel Wilson,South,Netherlands,clothing,Summer Dress,3.0,84.13,0.05,2.06,cash on delivery,55,daniel.wilson521@example.com
+1451.0,2024/12/25,Olivia Muller,West,Germany,Home&Kitchen,Vacuum Cleaner,2.0,,0.0,14.52,Bank Transfer,59,olivia.muller577@example.com
+1281.0,10/06/2024,Yusuf Brown,CENTRAL,USA,BEAUTY,Face Serum,5.0,48.05,0.0,14.75,paypal,62,yusuf.brown946@example.com
+1673.0,12-Oct-2024,James Ferrari,north,Poland,Beauty,Perfume,4.0,31.33,0.0,14.43,bank transfer,52,james.ferrari877@example.com
+1685.0,2024-07-02,John Martin,West,Italy,Home and Kitchen,Air Fryer,4.0,104.72,0.05,5.85,DEBIT CARD,38,john.martin688@example.com
+1929.0,2024-09-16,James Sharma,north,UK,Sport,Cycling Helmet,5.0,70.37,0.2,9.17,debit card,37,james.sharma149@example.com
+1757.0,08-11-2024,Laura Garcia,Wets,Italy,Home&Kitchen,Air Fryer,5.0,40.79,0.2,12.47,PayPal,38,
+1512.0,2024/01/24,Li Muller,north,Germany,home & kitchen,Blender,4.0,117.97,0.2,4.84,Debit Card,70,li.muller564@example.com
+1548.0,12-09-2024,ANNA CLARK,East,Poland,Electroncis,Wireless Mouse,4.0,72.93,0.0,4.59,credit card,,anna.clark446@example.com
+2302.0,07-Nov-2024,Ali Rossi,WEST,USA,TOYS,Puzzle 1000pc,1.0,$48.73,0.0,8.74,COD,62,
+1611.0,01/05/2024,Emma Clark,east,France,Sport,Football,3.0,79.34,0.2,2.31,bank transfer,36,emma.clark468@example.com
+1336.0,2024/11/13,Yusuf Garcia,West,Poland,Toy,Building Blocks,1.0,31.48,0.15,8.64,paypal,53,yusuf.garcia508@example.com
+1700.0,04/10/2024,Elena Wilson,west,Germany,beauty,Perfume,4.0,63.51,0.0,9.22,Debit Card,66,elena.wilson188@example.com
+1653.0,2024/05/02,Carlos Johnson,Nort,Spain,Clothing,Summer Dress,2.0,47.72,0.0,13.88,Cash on Delivery,42,carlos.johnson263@example.com
+2459.0,,NOAH FERRARI,Central,Germany,Beauty,Face Serum,3.0,60.21,0.0,13.81,Credit_Card,22,noah.ferrari880@example.com
+1068.0,2024-01-31,Omar Garcia,Sout,Italy,Bookss,Children's Storybook,4.0,21.12,0.0,12.85,debit card,61,omar.garcia435@example.com
+1652.0,2024/06/24,Priya Sharma,SOUTH,Canada,beauty,Moisturizer,2.0,45.84,0.0,10.23,PayPal,59,priya.sharma396@example.com
+1573.0,2024-06-18,Maria Wilson,Wets,Spain,Electronics,Power Bank,3.0,35.34,0.1,12.63,DEBIT CARD,48,
+1563.0,14/07/2024,Carlos Wilson,Nort,Italy,SPORTS,Dumbbell Set,-1.0,21.26,0.05,11.02,Bank Transfer,66,carlos.wilson69@example.com
+1695.0,21/12/2024,Ali Brown,Sout,USA,sports,Yoga Mat,5.0,33.82,0.1,2.75,cash on delivery,38,ali.brown627@example.com
+1833.0,2024/10/30,Noah Khan,Wets,Poland,Electronics,Smartwatch,2.0,175.37,0.0,5.31,credit card,18,noah.khan662@example.com
+2253.0,,Daniel Dubois,west,Spain,electronics,Webcam,3.0,184.36,0.0,3.49,Bank Transfer,65,daniel.dubois185@example.com
+1390.0,09-24-2024,Michael Clark,SOUTH,Poland,BEAUTY,Lipstick Set,2.0,52.76,0.0,6.73,cash on delivery,48,michael.clark175@example.com
+2080.0,2024-11-30,Yusuf Ferrari,North,Brazil,Cloths,Running Shoes,3.0,43.33,0.0,2.04,Debit Card,43,yusuf.ferrari270@example.com
+1921.0,22-Aug-2024,Elena Garcia,Centeral,Canada,Toy,Action Figure,4.0,56.33,0.0,3.02,Bank_Transfer,24,elena.garcia751@example.com
+1373.0,2024/02/14,Ahmed Wang,north,Italy,Sports,Dumbbell Set,1.0,35.63,0.0,6.04,Debit Card,35,ahmed.wang324@example.com
+1958.0,2024/07/25,Carlos Wilson,EAST,UK,CLOTHING,Baseball Cap,3.0,41.28,0.0,14.41,COD,21,carlos.wilson621@example.com
+1792.0,02/05/2024,Anna Rossi,EAST,USA,Books,Self-Help Guide,5.0,16.77,0.1,3.18,bank transfer,28,anna.rossi850@example.com
+1319.0,2024/11/19,Ali Dubois,east,France,Electronic,Wireless Mouse,5.0,160.25,0.0,5.12,Debit Card,52,ali.dubois744@example.com
+1965.0,05-09-2024,Laura Wilson,Nort,USA,BEAUTY,Hair Dryer,2.0,67.93,0.1,,Debit Card,19,laura.wilson164@example.com
+2217.0,2024-02-23,CHEN WILSON,West,Germany,Electronic,Wireless Mouse,3.0,19.13,0.2,3.74,Credit Card,44,chen.wilson504@example.com
+1684.0,26/02/2024,Ahmed Martin,north,UK,Sport,Cycling Helmet,1.0,,0.0,12.23,debit card,45,ahmed.martin480@example.com
+1559.0,01-Aug-2024,Omar Hassan,North ,USA,BEAUTY,Moisturizer,5.0,69.97,0.0,7.38,credit card,38,omar.hassan942@example.com
+1133.0,,David Brown,EAST,USA,beauty,Perfume,4.0,11.15,0.15,13.52,Credit Card,50,david.brown833@example.com
+2132.0,2024/11/01,Sophie Brown,NORTH,Poland,Electronics,Webcam,5.0,95.97,0.2,2.65,paypal,48,sophie.brown988@example.com
+1665.0,2024/10/19,Ali Ahmed,south,Italy,BOOKS,History Book,3.0,17.31,0.15,13.12,paypal,65,ali.ahmed703@example.com
+1810.0,12/02/2024,Anna Dubois, East,UK,Toys,RC Car,4.0,48.1,0.1,10.2,DEBIT CARD,57,anna.dubois791@example.com
+1493.0,2024-03-16,Elena Wilson, East,UK,toys,Puzzle 1000pc,4.0,29.06,0.2,13.56,Bank_Transfer,36,elena.wilson114@example.com
+2307.0,2024/08/23,Anna Brown,West,USA,Sports,Dumbbell Set,3.0,31.24,0.0,13.29,cash on delivery,51,anna.brown833@example.com
+1718.0,30/05/2024,ANNA IBRAHIM,WEST,Canada,BEAUTY,Moisturizer,4.0,35.01,0.0,6.58,bank transfer,33,anna.ibrahim284@example.com
+1466.0,2024/05/16,DAVID MULLER,south,Netherlands,Clothing,Denim Jeans,1.0,87.93,0.0,,debit card,55,david.muller870@example.com
+2039.0,2024-08-16,Anna Garcia,north,Netherlands,sports,Yoga Mat,3.0,81.34,0.0,4.86,Credit Card,69,anna.garcia285@example.com
+1126.0,2024-08-19,Emma Ferrari,Centeral,UK,Home and Kitchen,Toaster,1.0,146.74,0.2,7.76,DEBIT CARD,52,emma.ferrari202@example.com
+2369.0,2024/08/19,Carlos Sharma,North,Netherlands,TOYS,Building Blocks,3.0,50.71,0.0,11.55,PayPal,59,carlos.sharma964@example.com
+2500.0,2024-06-13,David Ferrari,Central,UK,Home and Kitchen,Cutlery Set,4.0,143.45,0.15,14.75,paypal,,david.ferrari108@example.com
+1749.0,12-21-2024,Isabella Rossi,CENTRAL,France,Clothing,Wool Sweater,4.0,48.05,0.0,9.22,debit card,57,isabella.rossi14@example.com
+1809.0,05-Oct-2024,John Ferrari,South,Poland,Beauty,Moisturizer,2.0,13.7,0.15,8.25,Bank Transfer,18,
+2052.0,2024/03/27,Isabella Dubois,Centeral,Italy,TOYS,RC Car,1.0,31.51,0.15,8.94,Cash on Delivery,29,isabella.dubois124@example.com
+1387.0,01-12-2024,Carlos Clark,East,Brazil,Toy,Action Figure,5.0,56.54,0.0,4.69,Pay Pal,33,carlos.clark997@example.com
+1290.0,2024-06-09,Ahmed Brown,North,Spain,Sport,Yoga Mat,4.0,$84.73,0.2,11.7,COD,40,ahmed.brown757@example.com
+2352.0,01-Dec-2024,Priya Martin,South,Netherlands,Sport,Yoga Mat,1.0,84.26,0.2,4.12,debit card,38,priya.martin24@example.com
+1888.0,18-Jan-2024,Daniel Rossi,East,Netherlands,books,Fiction Novel,3.0,12.5,0.05,15.0,DEBIT CARD,51,daniel.rossi47@example.com
+1871.0,26/01/2024,John Garcia,EAST,Brazil,home & kitchen,Blender,2.0,62.2,0.2,10.35,Pay Pal,19,john.garcia45@example.com
+1054.0,2024-04-12,Ahmed Martin,NORTH,Italy,BEAUTY,Moisturizer,3.0,64.53,0.2,8.42,cash on delivery,47,ahmed.martin565@example.com
+1598.0,25/04/2024,Fatima Garcia,NORTH,Canada,Home & Kitchen,Blender,3.0,138.68,0.2,14.87,Debit Card,41,fatima.garcia448@example.com
+1621.0,2024-04-17,Carlos Brown, East,USA,clothing,Winter Jacket,2.0,$46.68,0.0,14.45,PAYPAL,21,carlos.brown60@example.com
+1831.0,04-May-2024,Maria Muller,South,UK,CLOTHING,Winter Jacket,3.0,58.51,0.1,13.06,Debit Card,45,maria.muller382@example.com
+1756.0,2024-10-06,Noah Ferrari,North ,USA,Toys,Plush Toy,-4.0,7.59,0.1,9.21,Cash on Delivery,32,noah.ferrari724@example.com
+1041.0,07-31-2024,Chen Wang,Centeral,Canada,Beauty,Shampoo,4.0,62.31,0.0,6.94,COD,60,chen.wang74@example.com
+1340.0,2024/09/16,Daniel Petrov,Centeral,France,electronics,Laptop Stand,1.0,132.37,0.15,13.6,Bank Transfer,21,
+1732.0,2024-06-18,Maria Sharma,NORTH,Germany,Electroncis,Bluetooth Speaker,4.0,16.88,0.15,2.37,CC,34,maria.sharma706@example.com
+2347.0,02-17-2024,John Smith,NORTH,Italy,Electronic,Laptop Stand,2.0,51.2,0.05,12.89,Cash on Delivery,61,john.smith872@example.com
+2142.0,03-13-2024,Priya Garcia,Central,Netherlands,Electronic,Noise Cancelling Headphones,4.0,238.01,0.05,14.56,bank transfer,54,priya.garcia621@example.com
+1994.0,04-08-2024,ISABELLA AHMED,Sout,Netherlands,Home and Kitchen,Toaster,1.0,44.38,0.0,6.17,credit card,64,
+1084.0,2024-10-27,Laura Rossi,East,USA,clothing,Winter Jacket,1.0,50.87,0.0,9.21,paypal,38,laura.rossi635@example.com
+1116.0,28-May-2024,Mia Chen,SOUTH,Poland,clothing,Denim Jeans,4.0,88.79,0.15,5.33,CC,21,mia.chen670@example.com
+2179.0,06-08-2024,Chen Smith,EAST,Brazil,Cloths,Baseball Cap,5.0,39.88,0.0,12.7,Bank_Transfer,41,chen.smith331@example.com
+1354.0,2024-06-09,James Chen,south,Poland,Electronics,Power Bank,3.0,182.17,0.1,13.94,Debit Card,43,james.chen248@example.com
+1452.0,2024/08/10,Omar Brown,EAST,France,Sport,Tennis Racket,5.0,24.32,0.0,11.98,Bank_Transfer,52,omar.brown985@example.com
+1800.0,27/07/2024,James Clark, East,Canada,Books,Cookbook,1.0,27.19,0.1,12.11,Debit Card,22,james.clark113@example.com
+1694.0,26/10/2024,Carlos Johnson,South,USA,Clothing,Cotton T-Shirt,2.0,74.43,0.15,,Bank_Transfer,50,carlos.johnson828@example.com
+1271.0,2024-09-08,Maria Muller,south,UK,Home&Kitchen,Toaster,4.0,38.82,0.0,14.36,Bank Transfer,48,maria.muller518@example.com
+1962.0,06-07-2024,Michael Clark,West,USA,Electroncis,Laptop Stand,5.0,164.19,0.0,13.3,COD,33,
+2276.0,01-22-2024,Yusuf Garcia,south,Poland,Electroncis,Wireless Mouse,4.0,200.56,0.15,4.93,paypal,43,yusuf.garcia144@example.com
+2292.0,2024-08-25,Maria Ahmed,North,UK,BEAUTY,Hair Dryer,-5.0,$36.55,0.0,3.18,paypal,38,maria.ahmed870@example.com
+2140.0,02-14-2024,Fatima Khan,central,UK,Toys,Building Blocks,1.0,23.87,0.0,4.0,Debit Card,35,fatima.khan624@example.com
+1378.0,08-Dec-2024,Daniel Brown,SOUTH,USA,Home and Kitchen,Blender,4.0,105.43,0.1,12.7,Bank Transfer,59,daniel.brown512@example.com
+1926.0,02-25-2024,OMAR MULLER,East,USA,BOOKS,Self-Help Guide,3.0,24.97,0.0,9.38,Bank Transfer,51,omar.muller139@example.com
+1097.0,07/03/2024,Elena Sharma, East,Spain,clothing,Denim Jeans,5.0,45.97,0.0,4.05,Cash on Delivery,31,elena.sharma336@example.com
+2246.0,2024/08/28,Ali Garcia,South,France,Toy,Building Blocks,1.0,46.71,0.15,4.78,DEBIT CARD,33,ali.garcia32@example.com
+1485.0,2024/07/18,  Carlos Ferrari  ,West,Italy,Sport,Yoga Mat,1.0,83.24,0.0,6.02,COD,22,carlos.ferrari160@example.com
+2393.0,13/05/2024,  Li Ferrari  ,Centeral,Spain,Home & Kitchen,Toaster,2.0,98.58,0.05,8.86,CREDIT CARD,29,li.ferrari890@example.com
+1582.0,26-Apr-2024,Lucas Ibrahim,NORTH,Italy,Electronic,Noise Cancelling Headphones,1.0,$120.51,0.0,13.73,Credit_Card,58,
+1049.0,12-Mar-2024,JOHN KHAN,Sout,France,Beauty,Lipstick Set,1.0,72.89,0.0,,Debit Card,54,john.khan681@example.com
+1805.0,2024-10-22,LUCAS KHAN,South,Italy,Home and Kitchen,Non-stick Pan,2.0,28.91,0.1,10.31,Bank_Transfer,38,lucas.khan459@example.com
+2138.0,08-Jul-2024,Omar Martin, East,Netherlands,Home and Kitchen,Vacuum Cleaner,4.0,105.61,0.0,2.92,DEBIT CARD,57,omar.martin507@example.com
+2075.0,04-Aug-2024,Fatima Rossi,NORTH,USA,Clothing,Cotton T-Shirt,4.0,74.03,0.0,6.54,DEBIT CARD,67,fatima.rossi633@example.com
+1154.0,2024-07-03,Fatima Wang,north,Spain,Sport,Dumbbell Set,1.0,25.36,0.2,10.13,PayPal,26,fatima.wang325@example.com
+1238.0,02-13-2024,Ali Wilson,Sout,UK,Electronic,Power Bank,4.0,238.68,0.0,6.09,Pay Pal,21,ali.wilson38@example.com
+1055.0,2024-02-14,Daniel Hassan,Central,USA,Books,Children's Storybook,4.0,17.98,0.0,8.74,PAYPAL,63,daniel.hassan971@example.com
+1395.0,2024/06/06,Ali Chen,central,Brazil,beauty,Shampoo,2.0,76.75,0.0,4.97,debit card,27,ali.chen745@example.com
+1124.0,2024/03/31,Anna Wang, East,Netherlands,books,Self-Help Guide,4.0,13.97,0.15,11.58,paypal,31,anna.wang298@example.com
+1356.0,2024-05-23,OMAR PETROV,Centeral,Spain,Cloths,Baseball Cap,2.0,85.6,0.0,3.54,Bank Transfer,28,omar.petrov940@example.com
+1432.0,07-Mar-2024,Ali Rossi,North,France,Electronics,Wireless Mouse,3.0,88.62,0.2,7.81,PAYPAL,37,ali.rossi576@example.com
+1135.0,15-Mar-2024,Maria Brown,EAST,UK,electronics,Smartwatch,4.0,121.84,0.1,9.41,bank transfer,55,maria.brown856@example.com
+1269.0,2024/02/22,Noah Rossi, East,USA,Cloths,Baseball Cap,4.0,,0.2,13.66,Bank Transfer,57,noah.rossi141@example.com
+1386.0,12-06-2024,Isabella Sharma,WEST,Poland,electronics,Power Bank,-3.0,210.02,0.0,10.05,COD,23,isabella.sharma750@example.com
+1098.0,30/12/2024,PRIYA CHEN,South,Netherlands,toys,Building Blocks,4.0,15.9,0.0,9.57,Credit Card,22,priya.chen662@example.com
+1221.0,2024/06/11,Emma Brown,SOUTH,Poland,beauty,Face Serum,5.0,55.37,0.2,10.91,Pay Pal,,emma.brown984@example.com
+1042.0,,Ahmed Petrov,WEST,France,Home and Kitchen,Coffee Maker,5.0,73.96,0.0,6.33,COD,25,ahmed.petrov199@example.com
+1220.0,12/03/2024,Olivia Chen,CENTRAL,Poland,toys,Action Figure,1.0,56.45,0.0,7.71,Cash on Delivery,49,olivia.chen717@example.com
+1541.0,2024-07-20,Ali Garcia,east,Netherlands,SPORTS,Yoga Mat,4.0,89.53,0.2,14.05,DEBIT CARD,19,ali.garcia204@example.com
+2003.0,2024/01/17,Fatima Wilson,north,Spain,TOYS,Action Figure,3.0,49.58,0.0,13.39,PAYPAL,34,fatima.wilson767@example.com
+1766.0,23/11/2024,Laura Sharma,NORTH,Brazil,electronics,Smartwatch,1.0,189.59,0.0,13.38,paypal,52,laura.sharma235@example.com
+1862.0,2024/02/10,Mia Chen,East,France,SPORTS,Cycling Helmet,2.0,16.57,0.15,7.31,CREDIT CARD,64,mia.chen598@example.com
+1688.0,2024/06/16,James Dubois, East,Poland,Electronic,Webcam,4.0,95.9,0.05,4.73,Pay Pal,64,james.dubois62@example.com
+1916.0,2024/01/09,Lucas Garcia,West,Spain,CLOTHING,Wool Sweater,4.0,35.99,0.1,3.87,Credit_Card,46,lucas.garcia831@example.com
+1013.0,2024/06/28,Isabella Petrov,east,Brazil,BOOKS,Fiction Novel,1.0,$10.7,0.1,14.03,PAYPAL,45,isabella.petrov681@example.com
+2039.0,2024-08-16,Anna Garcia,north,Netherlands,sports,Yoga Mat,3.0,81.34,0.0,4.86,Credit Card,69,anna.garcia285@example.com
+1594.0,2024-12-15,Mia Brown,WEST,Netherlands,Books,History Book,5.0,29.39,0.0,6.92,paypal,25,mia.brown30@example.com
+2079.0,,Michael Dubois,East,Netherlands,Clothing,Running Shoes,5.0,18.66,0.15,14.08,CC,19,michael.dubois36@example.com
+2464.0,2024-10-12,John Khan,SOUTH,Poland,clothing,Summer Dress,5.0,75.54,0.1,,DEBIT CARD,59,john.khan131@example.com
+1610.0,07/02/2024,Ali Wilson,Wets,Netherlands,Electroncis,Webcam,2.0,115.2,0.05,14.47,COD,57,ali.wilson558@example.com
+2279.0,13/12/2024,Michael Garcia, East,Netherlands,BOOKS,Children's Storybook,2.0,10.17,0.1,6.61,cash on delivery,49,michael.garcia39@example.com
+1666.0,2024-03-16,Elena Smith,North,Germany,Electroncis,Power Bank,2.0,189.79,0.0,3.58,Credit Card,55,elena.smith871@example.com
+1955.0,2024-06-15,Priya Smith, East,Germany,Beauty,Lipstick Set,2.0,33.2,0.15,2.91,COD,55,
+1331.0,09/02/2024,John Rossi,Nort,UK,Home & Kitchen,Air Fryer,1.0,85.91,0.15,6.56,bank transfer,41,john.rossi848@example.com
+1681.0,08-21-2024,Omar Smith,East,Netherlands,Sports,Dumbbell Set,5.0,106.28,0.2,3.89,Bank Transfer,31,omar.smith48@example.com
+1984.0,05-16-2024,Ali Johnson,west,UK,books,Children's Storybook,4.0,11.55,0.0,11.69,paypal,53,ali.johnson947@example.com
+1638.0,07-23-2024,Maria Smith,CENTRAL,Italy,home & kitchen,Non-stick Pan,5.0,104.87,0.05,5.4,CC,40,maria.smith887@example.com
+2354.0,2024/06/11,Daniel Martin,West,USA,Electronics,Wireless Mouse,4.0,190.71,0.1,8.48,Pay Pal,51,daniel.martin658@example.com
+1870.0,04-Mar-2024,James Chen,Nort,Italy,Bookss,Cookbook,4.0,28.99,0.0,6.49,debit card,26,james.chen565@example.com
+2383.0,01/04/2024,Mia Ibrahim,East,Brazil,Cloths,Baseball Cap,5.0,39.03,0.1,12.86,bank transfer,62,mia.ibrahim57@example.com
+1604.0,06-26-2024,Chen Sharma,central,Brazil,beauty,Shampoo,3.0,56.22,0.2,7.76,paypal,18,chen.sharma874@example.com
+1518.0,03-02-2024,Ali Dubois,CENTRAL,Canada,Clothing,Baseball Cap,1.0,70.19,0.0,12.84,Cash on Delivery,22,ali.dubois198@example.com
+1225.0,27-May-2024,James Ahmed,east,Netherlands,electronics,Wireless Mouse,3.0,70.34,0.05,10.93,Bank_Transfer,56,james.ahmed98@example.com
+1337.0,11/12/2024,Yusuf Smith,South,France,Electroncis,Bluetooth Speaker,5.0,63.01,0.2,13.02,COD,46,yusuf.smith632@example.com
+1233.0,2024-06-03,  John Ahmed  ,South,UK,home & kitchen,Toaster,2.0,40.77,0.15,7.79,Credit_Card,55,john.ahmed302@example.com
+1587.0,03-May-2024,Daniel Muller,SOUTH,Spain,SPORTS,Dumbbell Set,-1.0,25.6,0.0,14.81,Pay Pal,29,daniel.muller471@example.com
+1649.0,06-02-2024,Li Dubois,west,Canada,Books,Fiction Novel,2.0,7.46,0.05,12.85,DEBIT CARD,18,li.dubois24@example.com
+1821.0,2024/06/06,  Maria Johnson  ,central,Spain,clothing,Wool Sweater,4.0,37.97,0.15,13.4,Credit Card,59,maria.johnson856@example.com
+1469.0,2024-07-05,AHMED ROSSI,NORTH,France,Home and Kitchen,Vacuum Cleaner,2.0,138.65,0.15,12.18,PAYPAL,53,ahmed.rossi434@example.com
+2091.0,12-Jul-2024,  Chen Ferrari  ,CENTRAL,UK,BEAUTY,Hair Dryer,3.0,69.36,0.0,12.94,Credit Card,51,chen.ferrari518@example.com
+1770.0,2024-03-19,Omar Garcia,east,Germany,Electronic,Power Bank,2.0,188.94,0.15,4.29,PayPal,24,omar.garcia757@example.com
+1659.0,31/08/2024,Sophie Clark,East,Poland,toys,Puzzle 1000pc,3.0,$34.35,0.1,7.61,PayPal,,sophie.clark560@example.com
+1298.0,2024-09-14,Sophie Muller,north,Netherlands,Home & Kitchen,Coffee Maker,4.0,69.11,0.2,8.67,cash on delivery,37,sophie.muller304@example.com
+1896.0,05/10/2024,Laura Smith,east,France,Sport,Resistance Bands,2.0,$23.75,0.05,6.77,credit card,56,laura.smith792@example.com
+2089.0,03-Mar-2024,Carlos Muller,Wets,Canada,Home & Kitchen,Air Fryer,2.0,128.94,0.05,11.42,Cash on Delivery,47,carlos.muller76@example.com
+1474.0,10-14-2024,Chen Ahmed,Wets,Italy,beauty,Lipstick Set,5.0,61.89,0.15,9.36,Pay Pal,39,chen.ahmed451@example.com
+1714.0,03-Jan-2024,Lucas Dubois,East,France,Cloths,Baseball Cap,5.0,82.1,0.1,14.71,Debit Card,46,
+1206.0,11/03/2024,  Priya Ibrahim  ,EAST,Poland,Sport,Dumbbell Set,1.0,79.29,0.15,5.18,debit card,22,priya.ibrahim371@example.com
+1004.0,2024-02-16,Anna Rossi,Nort,Netherlands,Sport,Cycling Helmet,3.0,84.35,0.05,2.04,DEBIT CARD,66,anna.rossi935@example.com
+2016.0,13/11/2024,John Petrov,west,Brazil,Home and Kitchen,Cutlery Set,2.0,90.07,0.15,10.74,PayPal,62,john.petrov244@example.com
+1531.0,12-26-2024,SOPHIE GARCIA,WEST,France,CLOTHING,Cotton T-Shirt,3.0,27.33,0.2,7.54,Credit Card,57,sophie.garcia867@example.com
+1733.0,08-23-2024,Daniel Rossi,central,Netherlands,Electroncis,Power Bank,1.0,242.25,0.0,2.57,COD,36,daniel.rossi948@example.com
+2402.0,2024/01/30,Daniel Wilson,south,Netherlands,ELECTRONICS,Bluetooth Speaker,4.0,115.55,0.05,7.48,Cash on Delivery,54,daniel.wilson949@example.com
+2365.0,09-16-2024,Omar Garcia,SOUTH,Canada,Sports,Football,3.0,100.85,0.0,10.46,PAYPAL,31,omar.garcia282@example.com
+1778.0,2024-07-18,ALI CLARK,SOUTH,Brazil,Electronics,Laptop Stand,2.0,243.43,0.0,2.59,Debit Card,64,ali.clark73@example.com
+2260.0,2024-08-03,David Wilson,East,Italy,Home & Kitchen,Toaster,2.0,38.33,0.05,10.66,DEBIT CARD,56,david.wilson226@example.com
+1740.0,05-Mar-2024,Laura Petrov,Central,UK,sports,Yoga Mat,-1.0,31.91,0.0,8.41,paypal,22,laura.petrov744@example.com
+1415.0,04/07/2024,Elena Smith,CENTRAL,Canada,Sport,Cycling Helmet,1.0,53.32,0.0,12.99,DEBIT CARD,54,elena.smith332@example.com
+1674.0,11-15-2024,Ahmed Rossi,East,Germany,Home & Kitchen,Air Fryer,5.0,146.43,0.15,11.8,credit card,23,ahmed.rossi653@example.com
+1641.0,06-14-2024,James Hassan,south,USA,Electronics,Smartwatch,2.0,164.27,0.0,6.84,bank transfer,28,james.hassan844@example.com
+1709.0,19/01/2024,Laura Dubois,south,Germany,Home&Kitchen,Toaster,2.0,134.83,0.1,10.35,Cash on Delivery,67,laura.dubois521@example.com
+1826.0,04/11/2024,Daniel Martin,west,Brazil,Cloths,Summer Dress,1.0,15.07,0.0,,PayPal,37,daniel.martin233@example.com
+1158.0,16/11/2024,Isabella Wilson,CENTRAL,Poland,beauty,Face Serum,2.0,49.99,0.2,6.83,Bank_Transfer,38,isabella.wilson577@example.com
+2477.0,2024/11/09,Yusuf Chen,North,Italy,beauty,Hair Dryer,2.0,$60.08,0.0,5.95,Debit Card,24,
+1463.0,05-18-2024,David Petrov,south,Italy,books,Self-Help Guide,5.0,29.07,0.15,6.7,Debit Card,69,david.petrov533@example.com
+1161.0,2024-09-25,Noah Muller,South,Netherlands,Books,Cookbook,4.0,7.55,0.0,11.91,Pay Pal,43,noah.muller201@example.com
+1306.0,01/03/2024,John Wilson,Central,Poland,toys,Building Blocks,2.0,15.03,0.0,8.11,Bank_Transfer,,john.wilson114@example.com
+1396.0,10-Jun-2024,  Noah Sharma  ,West,Netherlands,clothing,Running Shoes,3.0,26.69,0.0,12.37,bank transfer,24,noah.sharma165@example.com
+1400.0,2024-06-18,Noah Petrov,West,Netherlands,Sports,Cycling Helmet,4.0,32.96,0.1,14.03,Cash on Delivery,30,noah.petrov212@example.com
+2171.0,05-16-2024,Daniel Wang,east,Spain,toys,Building Blocks,1.0,40.28,0.1,11.34,debit card,33,daniel.wang921@example.com
+1622.0,07-30-2024,Isabella Martin,Wets,Italy,Toy,Building Blocks,5.0,34.79,0.15,8.1,Cash on Delivery,29,
+2048.0,2024-07-20,Priya Dubois,NORTH,Brazil,Sports,Football,4.0,113.12,0.15,7.13,paypal,47,priya.dubois313@example.com
+2277.0,06-04-2024,Chen Wang,south,Italy,ELECTRONICS,USB-C Cable,3.0,164.47,0.0,6.64,Cash on Delivery,35,chen.wang894@example.com
+2371.0,15/06/2024,Lucas Garcia,South,Brazil,beauty,Shampoo,4.0,52.53,0.05,5.73,Bank Transfer,29,lucas.garcia528@example.com
+1783.0,14/06/2024,  Omar Ibrahim  ,EAST,Poland,Beauty,Hair Dryer,4.0,31.92,0.0,,CC,58,omar.ibrahim349@example.com
+2017.0,2024/10/31,Noah Wilson,North,USA,CLOTHING,Running Shoes,4.0,51.92,0.2,5.87,cash on delivery,33,noah.wilson598@example.com
+1565.0,16/08/2024,James Dubois,West,USA,Beauty,Face Serum,2.0,30.93,0.1,6.55,PAYPAL,34,james.dubois180@example.com
+1458.0,30/11/2024,Maria Ibrahim,Centeral,UK,BEAUTY,Face Serum,1.0,42.21,0.0,10.25,Bank Transfer,35,maria.ibrahim719@example.com
+1996.0,2024-12-09,Daniel Martin,Sout,UK,Electronic,Webcam,1.0,154.54,0.2,5.22,Credit Card,49,daniel.martin698@example.com
+1479.0,2024/07/01,  Carlos Ibrahim  ,Central,Germany,sports,Dumbbell Set,4.0,101.73,0.0,10.37,Credit_Card,56,
+2180.0,24-Apr-2024,Sophie Ferrari,east,Italy,electronics,Smartwatch,5.0,113.54,0.1,11.77,cash on delivery,54,sophie.ferrari868@example.com
+2131.0,21-Dec-2024,Olivia Johnson,Central,France,Electronic,Webcam,2.0,83.08,0.0,14.57,PayPal,45,olivia.johnson365@example.com
+2411.0,2024/06/16,Priya Brown,North ,Canada,TOYS,Puzzle 1000pc,5.0,10.72,0.0,13.57,Debit Card,50,priya.brown39@example.com
+2455.0,18/12/2024,Yusuf Petrov,East,Germany,CLOTHING,Winter Jacket,3.0,48.78,0.05,2.6,paypal,40,yusuf.petrov554@example.com
+2084.0,2024-02-03,  Chen Smith  ,central,Netherlands,Toys,Action Figure,3.0,59.71,0.0,6.48,cash on delivery,47,chen.smith872@example.com
+2239.0,07-22-2024,Ahmed Petrov,WEST,UK,electronics,USB-C Cable,3.0,196.84,0.05,2.94,Debit Card,67,ahmed.petrov616@example.com
+1348.0,2024-06-05,Michael Smith,EAST,Brazil,Clothing,Winter Jacket,5.0,68.34,0.1,8.03,COD,34,michael.smith391@example.com
+1447.0,,Ali Ibrahim,West,Germany,Clothing,Denim Jeans,2.0,66.15,0.15,10.1,DEBIT CARD,42,ali.ibrahim207@example.com
+2364.0,07-20-2024,Omar Muller,central,Spain,Electronics,Power Bank,4.0,201.18,0.1,5.22,Debit Card,25,omar.muller130@example.com
+1380.0,09-Dec-2024,Maria Ibrahim,North ,Poland,Home&Kitchen,Toaster,3.0,$39.14,0.15,9.67,COD,47,maria.ibrahim476@example.com
+2320.0,2024/06/02,  NOAH IBRAHIM  , East,Italy,TOYS,Board Game,2.0,32.67,0.0,8.22,bank transfer,69,noah.ibrahim586@example.com
+1639.0,17-Mar-2024,  JOHN GARCIA  , East,Netherlands,Electroncis,Smartwatch,2.0,242.54,0.0,7.62,cash on delivery,64,john.garcia670@example.com
+1807.0,01-22-2024,Elena Ferrari,East,Brazil,Cloths,Running Shoes,2.0,86.15,0.0,3.23,bank transfer,53,elena.ferrari698@example.com
+1232.0,06-01-2024,Laura Martin,south,USA,Electroncis,Noise Cancelling Headphones,1.0,19.21,0.0,10.04,DEBIT CARD,61,laura.martin692@example.com
+1383.0,20-Apr-2024,Daniel Rossi,Centeral,USA,beauty,Face Serum,4.0,64.27,0.0,2.83,cash on delivery,55,daniel.rossi610@example.com
+1699.0,01-04-2024,OMAR HASSAN,west,UK,toys,Action Figure,5.0,30.7,0.0,13.48,cash on delivery,65,omar.hassan197@example.com
+1073.0,17/06/2024,David Hassan,EAST,Poland,Bookss,Children's Storybook,2.0,33.72,0.0,14.29,Credit_Card,26,david.hassan237@example.com
+1071.0,30-Jul-2024,Anna Sharma,Nort,Italy,electronics,Wireless Mouse,3.0,157.17,0.0,,PayPal,65,anna.sharma491@example.com
+1701.0,05-Dec-2024,Yusuf Martin,CENTRAL,USA,Sports,Dumbbell Set,2.0,74.53,0.05,2.52,CREDIT CARD,39,yusuf.martin54@example.com
+1603.0,07-07-2024,EMMA GARCIA,west,USA,electronics,Smartwatch,4.0,237.16,0.1,12.48,Bank Transfer,20,emma.garcia203@example.com
+1172.0,02-17-2024,Priya Khan,NORTH,Poland,ELECTRONICS,Smartwatch,5.0,64.31,0.2,14.82,cash on delivery,34,priya.khan639@example.com
+1169.0,26-Nov-2024,Chen Wang,central,Netherlands,Home&Kitchen,Non-stick Pan,2.0,134.14,0.0,3.48,Debit Card,51,chen.wang745@example.com
+1494.0,03-13-2024,James Smith,North ,Poland,clothing,Running Shoes,2.0,48.15,0.0,14.82,PayPal,35,james.smith535@example.com
+2481.0,20-May-2024,PRIYA IBRAHIM,Centeral,Poland,SPORTS,Dumbbell Set,4.0,60.07,0.05,14.33,debit card,48,priya.ibrahim168@example.com
+1586.0,18/02/2024,Elena Rossi,CENTRAL,Italy,Beauty,Lipstick Set,5.0,$41.52,0.2,9.12,Bank_Transfer,46,elena.rossi46@example.com
+1273.0,2024/06/06,Maria Wang,Sout,Spain,BEAUTY,Lipstick Set,5.0,36.8,0.15,10.79,PAYPAL,56,maria.wang698@example.com
+1961.0,12-09-2024,Yusuf Rossi,north,USA,books,Self-Help Guide,4.0,16.04,0.0,13.87,Credit_Card,25,yusuf.rossi76@example.com
+1421.0,2024/10/17,Ahmed Rossi,south,Italy,electronics,Smartwatch,5.0,118.56,0.2,14.23,debit card,24,ahmed.rossi185@example.com
+1095.0,2024/02/09,Chen Garcia,Nort,France,TOYS,RC Car,3.0,18.34,0.2,4.54,paypal,18,chen.garcia25@example.com
+2043.0,,Emma Martin,south,France,toys,Plush Toy,5.0,34.55,0.0,7.55,paypal,30,emma.martin929@example.com
+2498.0,01-19-2024,Michael Wilson,North ,Brazil,Beauty,Shampoo,3.0,$52.68,0.1,3.53,CREDIT CARD,57,michael.wilson216@example.com
+1043.0,06-27-2024,Lucas Muller,south,Brazil,Electronics,USB-C Cable,4.0,147.48,0.05,2.89,debit card,55,lucas.muller520@example.com
+1057.0,04/09/2024,Emma Sharma,north,Poland,Home&Kitchen,Coffee Maker,3.0,114.12,0.05,3.59,PayPal,21,emma.sharma394@example.com
+2218.0,05-27-2024,David Muller,north,Spain,electronics,Laptop Stand,3.0,74.75,0.0,4.2,CREDIT CARD,58,david.muller32@example.com
+1931.0,2024/02/17,Olivia Wang,central,Italy,Toy,Plush Toy,5.0,8.49,0.0,11.82,CC,58,olivia.wang10@example.com
+1654.0,26-Dec-2024,Li Rossi,east,Italy,SPORTS,Tennis Racket,3.0,70.74,0.0,7.49,Cash on Delivery,34,li.rossi693@example.com
+1039.0,03-Mar-2024,Emma Wilson,EAST,Italy,Electroncis,Laptop Stand,2.0,67.7,0.2,10.08,Cash on Delivery,56,emma.wilson850@example.com
+1307.0,2024-11-24,Carlos Chen,Wets,Canada,beauty,Moisturizer,5.0,33.32,0.05,4.39,COD,22,carlos.chen480@example.com
+2077.0,02-26-2024,DAVID MULLER,central,Poland,Clothing,Denim Jeans,4.0,78.47,0.0,5.26,Debit Card,44,david.muller143@example.com
+1643.0,2024/06/26,Emma Petrov,CENTRAL,USA,beauty,Shampoo,3.0,38.65,0.0,6.01,bank transfer,37,emma.petrov236@example.com
+1409.0,08-Nov-2024,Sophie Garcia, East,Canada,Bookss,Children's Storybook,3.0,23.39,0.05,3.82,paypal,43,sophie.garcia662@example.com
+1167.0,01/09/2024,Mia Hassan,Wets,Poland,electronics,Laptop Stand,1.0,242.67,0.05,13.27,debit card,33,
+1535.0,2024-04-03,Yusuf Chen,Centeral,USA,home & kitchen,Vacuum Cleaner,4.0,54.51,0.0,5.74,CC,31,yusuf.chen178@example.com
+1902.0,09-27-2024,John Wilson,central,Netherlands,Electroncis,USB-C Cable,4.0,$126.94,0.1,9.35,Pay Pal,32,john.wilson604@example.com
+2449.0,,Ali Smith,Centeral,Spain,Home and Kitchen,Non-stick Pan,3.0,128.39,0.0,7.97,COD,54,ali.smith504@example.com
+2088.0,20/01/2024,David Ferrari, East,Canada,Electronic,Smartwatch,2.0,213.13,0.0,3.48,Bank_Transfer,60,david.ferrari298@example.com
+2439.0,2024/01/16,Ahmed Ferrari,Wets,Canada,Books,Biography,5.0,30.62,0.2,6.7,cash on delivery,43,ahmed.ferrari651@example.com
+1721.0,2024/01/26,Sophie Rossi,south,Brazil,electronics,Power Bank,1.0,225.75,0.0,14.44,PayPal,36,sophie.rossi578@example.com
+1650.0,2024/11/12,Carlos Wang,EAST,USA,Sport,Tennis Racket,5.0,81.58,0.0,11.99,paypal,61,carlos.wang765@example.com
+1317.0,2024-10-05,Chen Clark,west,UK,BEAUTY,Perfume,1.0,,0.0,12.17,DEBIT CARD,34,chen.clark925@example.com
+2433.0,21/12/2024,Chen Wilson,Sout,Poland,toys,Puzzle 1000pc,2.0,35.33,0.05,3.09,PAYPAL,21,chen.wilson289@example.com
+2458.0,2024/10/02,Carlos Clark,East,Brazil,Sport,Football,5.0,55.13,0.1,2.19,cash on delivery,38,
+1517.0,2024/03/13,Elena Smith,Sout,Brazil,BEAUTY,Hair Dryer,2.0,$35.52,0.05,3.28,paypal,69,elena.smith586@example.com
+1761.0,24/03/2024,Yusuf Khan,East,Canada,Cloths,Wool Sweater,2.0,11.92,0.0,6.49,DEBIT CARD,36,yusuf.khan944@example.com
+1534.0,12-Feb-2024,  John Muller  ,North,USA,TOYS,Plush Toy,2.0,59.52,0.0,2.07,CC,31,john.muller436@example.com
+1867.0,29/01/2024,Ahmed Dubois,south,Spain,Books,Biography,5.0,32.71,0.0,8.14,Credit Card,36,ahmed.dubois91@example.com
+2154.0,14-Jan-2024,Emma Clark,North ,Poland,sports,Resistance Bands,3.0,114.5,0.1,6.01,Bank_Transfer,,emma.clark991@example.com
+2475.0,2024-06-28,Lucas Ahmed,East,Spain,BEAUTY,Lipstick Set,5.0,79.38,0.0,13.59,Debit Card,20,lucas.ahmed917@example.com
+1549.0,2024/09/29,Laura Wilson,West,UK,Electronics,Smartwatch,2.0,203.86,0.05,12.7,Cash on Delivery,51,laura.wilson142@example.com
+1454.0,25/03/2024,Elena Hassan, East,Canada,beauty,Shampoo,5.0,,0.2,14.6,Bank Transfer,22,elena.hassan314@example.com
+2245.0,2024/10/16,Li Clark,WEST,Netherlands,sports,Football,5.0,23.55,0.0,3.6,COD,66,li.clark989@example.com
+1599.0,08-29-2024,Olivia Rossi,Nort,UK,books,Fiction Novel,2.0,32.51,0.0,4.41,PAYPAL,68,olivia.rossi590@example.com
+2094.0,2024-08-01,David Clark,Nort,Brazil,BOOKS,Fiction Novel,4.0,9.96,0.05,2.88,cash on delivery,45,david.clark850@example.com
+1571.0,2024-03-15,Li Smith,North,France,beauty,Perfume,4.0,70.09,0.1,3.09,debit card,68,li.smith64@example.com
+1669.0,05-08-2024,Daniel Dubois,South,France,electronics,Noise Cancelling Headphones,1.0,180.99,0.0,3.94,PayPal,51,daniel.dubois909@example.com
+1062.0,12-14-2024,Fatima Brown,EAST,UK,beauty,Lipstick Set,4.0,55.75,0.2,3.9,CREDIT CARD,46,fatima.brown766@example.com
+2054.0,29-May-2024,Lucas Wilson,Wets,Germany,clothing,Running Shoes,2.0,47.96,0.0,,bank transfer,20,lucas.wilson547@example.com
+1537.0,10-14-2024,Priya Muller,east,Brazil,Electronic,Power Bank,5.0,39.03,0.05,12.23,COD,55,priya.muller980@example.com
+1182.0,2024-07-02,John Brown, East,Netherlands,home & kitchen,Toaster,2.0,139.81,0.0,3.87,Bank Transfer,23,john.brown826@example.com
+2042.0,2024-10-25,Fatima Ahmed,SOUTH,Spain,Sport,Yoga Mat,3.0,106.38,0.05,11.4,Credit_Card,19,fatima.ahmed395@example.com
+1245.0,2024-01-10,Isabella Rossi,south,Brazil,Home and Kitchen,Vacuum Cleaner,5.0,74.0,0.0,5.71,credit card,37,isabella.rossi695@example.com
+1026.0,2024/10/21,Ali Dubois,Sout,Canada,beauty,Shampoo,5.0,29.08,0.15,14.29,Cash on Delivery,47,ali.dubois259@example.com
+1223.0,2024-12-21,Lucas Rossi,South,Netherlands,Cloths,Winter Jacket,5.0,51.31,0.05,13.36,PAYPAL,69,lucas.rossi87@example.com
+1956.0,09-10-2024,Li Wang,Centeral,Brazil,toys,Board Game,1.0,17.12,0.1,10.8,PAYPAL,64,li.wang967@example.com
+1106.0,02-29-2024,Omar Hassan,Centeral,USA,CLOTHING,Winter Jacket,2.0,47.2,0.1,7.38,PayPal,42,omar.hassan429@example.com
+1972.0,08-28-2024,Mia Hassan,east,Brazil,Home&Kitchen,Toaster,3.0,66.78,0.05,5.69,Pay Pal,36,mia.hassan813@example.com
+1510.0,2024/03/06,John Brown,WEST,Spain,Toys,Plush Toy,4.0,53.72,0.2,8.84,Debit Card,52,john.brown237@example.com
+1132.0,09/05/2024,Emma Clark,Centeral,Canada,Electronics,Noise Cancelling Headphones,1.0,151.44,0.0,10.01,Cash on Delivery,54,emma.clark828@example.com
+2034.0,09-08-2024,Ahmed Johnson,south,France,Beauty,Lipstick Set,2.0,67.34,0.0,9.8,Bank Transfer,24,ahmed.johnson870@example.com
+1445.0,01-27-2024,Michael Muller,Central,Netherlands,Sport,Dumbbell Set,3.0,92.73,0.0,3.82,paypal,23,michael.muller996@example.com
+1672.0,2024-07-10,James Wilson,EAST,Netherlands,beauty,Hair Dryer,2.0,33.71,0.0,8.49,PAYPAL,49,james.wilson266@example.com
+1509.0,16/02/2024,Anna Sharma,Nort,Germany,Beauty,Moisturizer,5.0,,0.0,,CC,24,anna.sharma425@example.com
+,,,,,,,,,,,,,
+1076.0,2024/05/23,Maria Rossi,south,Netherlands,BOOKS,Cookbook,5.0,34.65,0.0,2.7,CREDIT CARD,56,maria.rossi978@example.com
+1037.0,2024/07/04,Laura Chen,CENTRAL,Poland,Sports,Yoga Mat,4.0,57.68,0.1,9.13,COD,36,laura.chen620@example.com
+2346.0,06-25-2024,John Johnson,East,Italy,Toys,Building Blocks,2.0,$46.84,0.0,14.78,CC,58,
+1058.0,02/08/2024,Carlos Petrov,south,Poland,Bookss,Children's Storybook,3.0,13.44,0.15,8.12,Credit_Card,26,carlos.petrov745@example.com
+1197.0,2024/05/31,Lucas Rossi,central,France,Home&Kitchen,Air Fryer,2.0,113.55,0.0,13.88,Bank Transfer,20,lucas.rossi752@example.com
+2264.0,28/07/2024,Omar Clark,west,Canada,Electronics,Smartwatch,1.0,128.96,0.0,6.15,debit card,26,omar.clark28@example.com
+1738.0,07/09/2024,Anna Rossi,south,Brazil,Bookss,Self-Help Guide,3.0,31.87,0.1,10.49,bank transfer,33,anna.rossi727@example.com
+2153.0,01-24-2024,Anna Wilson,Centeral,Germany,sports,Tennis Racket,2.0,30.44,0.0,9.9,CREDIT CARD,54,anna.wilson137@example.com
+2306.0,2024-05-13,CHEN MARTIN,east,Italy,ELECTRONICS,USB-C Cable,3.0,219.43,0.1,12.41,Pay Pal,36,chen.martin187@example.com
+1478.0,08-Sep-2024,Priya Wilson,central,Italy,ELECTRONICS,Power Bank,1.0,34.34,0.0,2.03,PAYPAL,41,priya.wilson941@example.com
+1087.0,06-14-2024,Sophie Chen,north,Netherlands,BOOKS,Biography,2.0,9.27,0.05,7.88,Credit_Card,50,sophie.chen712@example.com
+1562.0,2024/05/20,James Hassan,WEST,USA,ELECTRONICS,Smartwatch,4.0,130.16,0.1,,paypal,68,james.hassan819@example.com
+1335.0,15/12/2024,James Ferrari, East,Canada,Electronic,Bluetooth Speaker,2.0,178.12,0.0,14.45,PAYPAL,68,james.ferrari525@example.com
+2476.0,29/02/2024,John Dubois,central,Poland,clothing,Denim Jeans,3.0,70.16,0.0,8.62,CC,67,john.dubois267@example.com
+2051.0,21-Jul-2024,Ali Johnson,EAST,Canada,Home&Kitchen,Vacuum Cleaner,5.0,74.75,0.0,13.23,PAYPAL,19,ali.johnson248@example.com
+2009.0,2024/09/04,Maria Rossi,north,Canada,home & kitchen,Cutlery Set,2.0,23.53,0.2,2.18,Bank Transfer,66,maria.rossi864@example.com
+2183.0,2024/12/20,LI ROSSI,West,UK,clothing,Cotton T-Shirt,5.0,,0.1,13.93,Bank_Transfer,52,li.rossi163@example.com
+2188.0,2024-10-26,Ahmed Johnson,Centeral,Poland,SPORTS,Football,4.0,62.66,0.0,11.73,Pay Pal,49,ahmed.johnson658@example.com
+1539.0,09/09/2024,  Priya Ibrahim  ,EAST,Spain,Sport,Cycling Helmet,1.0,57.15,0.1,8.09,Bank_Transfer,25,priya.ibrahim725@example.com
+2482.0,07/09/2024,Noah Muller,Centeral,Poland,toys,Action Figure,2.0,14.12,0.0,8.79,PAYPAL,29,noah.muller223@example.com
+2327.0,2024-09-25,Ali Ibrahim,south,Poland,clothing,Baseball Cap,4.0,70.63,0.1,9.97,PAYPAL,44,ali.ibrahim41@example.com
+1419.0,27/07/2024,  Emma Clark  ,Central,Italy,Sports,Cycling Helmet,1.0,75.37,0.0,6.31,Bank_Transfer,62,emma.clark397@example.com
+2394.0,2024/06/10,Ahmed Khan,South,Netherlands,Cloths,Cotton T-Shirt,4.0,23.4,0.2,2.9,PAYPAL,22,ahmed.khan889@example.com
+2427.0,11-05-2024,Emma Smith,CENTRAL,Spain,clothing,Running Shoes,5.0,86.48,0.1,7.08,cash on delivery,51,emma.smith579@example.com
+2404.0,25/02/2024,Priya Ibrahim,Wets,Spain,Home and Kitchen,Vacuum Cleaner,2.0,62.65,0.2,14.54,PAYPAL,47,priya.ibrahim902@example.com
+1574.0,14/10/2024,Isabella Ahmed,Centeral,USA,Home&Kitchen,Air Fryer,1.0,85.21,0.0,6.73,cash on delivery,29,isabella.ahmed865@example.com
+2377.0,14-Dec-2024,James Ahmed, East,Poland,Electroncis,Power Bank,1.0,78.72,0.1,8.72,Bank_Transfer,52,james.ahmed517@example.com
+2294.0,10-20-2024,  Ahmed Rossi  , East,Poland,Beauty,Hair Dryer,3.0,64.98,0.0,3.95,cash on delivery,48,ahmed.rossi56@example.com
+1333.0,18-Jun-2024,Sophie Ibrahim,East,Netherlands,BEAUTY,Lipstick Set,3.0,44.24,0.0,,credit card,36,sophie.ibrahim127@example.com
+1859.0,19-Jul-2024,Daniel Garcia,Centeral,Poland,CLOTHING,Baseball Cap,3.0,62.01,0.2,5.3,credit card,48,daniel.garcia430@example.com
+1575.0,20-Aug-2024,Mia Brown,Sout,Italy,home & kitchen,Vacuum Cleaner,1.0,117.74,0.1,6.09,bank transfer,47,mia.brown93@example.com
+2309.0,27-Feb-2024,Olivia Ferrari,North ,Germany,sports,Tennis Racket,1.0,68.87,0.0,4.57,Bank_Transfer,69,olivia.ferrari127@example.com
+2118.0,04-Mar-2024,Emma Petrov,CENTRAL,Spain,beauty,Hair Dryer,1.0,79.76,0.15,10.12,CREDIT CARD,57,emma.petrov873@example.com
+2261.0,04/07/2024,  Elena Ferrari  ,west,Germany,Beauty,Shampoo,5.0,76.29,0.15,13.62,COD,44,elena.ferrari966@example.com
+2391.0,11-10-2024,Fatima Petrov,Central,Canada,Toy,Building Blocks,5.0,$57.74,0.05,8.65,DEBIT CARD,60,fatima.petrov268@example.com
+2233.0,16-Mar-2024,John Martin,Wets,France,home & kitchen,Toaster,-3.0,39.09,0.1,10.18,bank transfer,43,john.martin886@example.com
+1975.0,2024-12-20,Chen Johnson,CENTRAL,Netherlands,BEAUTY,Moisturizer,5.0,31.77,0.15,7.9,DEBIT CARD,,
+2196.0,22-Mar-2024,Elena Clark,south,Poland,sports,Resistance Bands,5.0,32.5,0.0,11.62,Bank_Transfer,39,elena.clark851@example.com
+1009.0,2024-09-17,AHMED ROSSI,West,Brazil,Clothing,Wool Sweater,1.0,51.82,0.0,14.08,Credit_Card,57,ahmed.rossi103@example.com
+1964.0,2024-07-29,Carlos Brown,Sout,Brazil,electronics,USB-C Cable,1.0,,0.15,2.87,credit card,20,carlos.brown599@example.com
+2348.0,25-Jan-2024,Michael Wilson,West,USA,Clothing,Denim Jeans,4.0,59.25,0.2,4.47,bank transfer,61,michael.wilson87@example.com
+2125.0,26/09/2024,James Hassan,south,Italy,Beauty,Shampoo,4.0,36.37,0.0,2.15,bank transfer,66,james.hassan264@example.com
+1305.0,2024/09/09,DAVID SHARMA,central,France,Clothing,Denim Jeans,1.0,20.69,0.2,13.09,Bank Transfer,31,david.sharma58@example.com
+2152.0,,Lucas Brown,east,USA,Sport,Resistance Bands,3.0,28.61,0.1,10.24,Pay Pal,59,lucas.brown497@example.com
+1829.0,2024-07-16,Anna Khan, East,USA,beauty,Face Serum,2.0,54.13,0.1,5.04,Bank Transfer,19,anna.khan241@example.com
+1075.0,10-Jul-2024,David Brown,North,France,Home&Kitchen,Cutlery Set,4.0,82.48,0.0,4.99,cash on delivery,35,david.brown77@example.com
+2019.0,08-10-2024,Omar Garcia,north,France,electronics,Webcam,2.0,103.37,0.15,4.66,bank transfer,54,omar.garcia67@example.com
+1523.0,2024-03-23,Noah Ferrari,SOUTH,Canada,Bookss,Cookbook,5.0,29.79,0.0,13.02,debit card,19,noah.ferrari587@example.com
+1336.0,2024/11/13,Yusuf Garcia,West,Poland,Toy,Building Blocks,1.0,31.48,0.15,8.64,paypal,53,yusuf.garcia508@example.com
+1570.0,11/07/2024,Ahmed Rossi,east,Spain,electronics,Laptop Stand,5.0,$137.54,0.0,14.27,PayPal,63,ahmed.rossi947@example.com
+1591.0,14-Sep-2024,Michael Petrov,CENTRAL,Brazil,BEAUTY,Perfume,2.0,79.43,0.1,13.16,Bank_Transfer,27,michael.petrov596@example.com
+1089.0,01-Jan-2024,Daniel Muller,East,Italy,Cloths,Summer Dress,2.0,68.08,0.1,,Debit Card,45,daniel.muller490@example.com
+2471.0,06-Dec-2024,Priya Ibrahim,North ,Spain,Electroncis,Power Bank,3.0,30.83,0.05,2.26,bank transfer,21,priya.ibrahim644@example.com
+1218.0,2024/12/26,Noah Hassan,WEST,Canada,Toy,Action Figure,1.0,28.95,0.0,13.0,DEBIT CARD,28,noah.hassan616@example.com
+2103.0,01-Aug-2024,  Ahmed Brown  ,EAST,France,SPORTS,Cycling Helmet,3.0,73.26,0.0,9.96,CC,44,ahmed.brown706@example.com
+1174.0,02-28-2024,  Olivia Clark  ,south,Italy,Toy,Board Game,1.0,48.12,0.0,9.34,COD,19,olivia.clark702@example.com
+2405.0,2024/03/28,John Muller,NORTH,UK,home & kitchen,Blender,3.0,105.8,0.2,12.91,Cash on Delivery,67,john.muller543@example.com
+1222.0,05-10-2024,Ali Brown,Sout,Italy,Toy,Building Blocks,3.0,44.46,0.15,5.39,Bank_Transfer,64,ali.brown756@example.com
+1320.0,07-12-2024,Sophie Khan,Central,France,Home & Kitchen,Non-stick Pan,2.0,$81.72,0.15,2.99,bank transfer,58,sophie.khan828@example.com
+2330.0,03-15-2024,Lucas Ibrahim,Sout,USA,Home&Kitchen,Air Fryer,4.0,104.91,0.05,4.15,debit card,68,lucas.ibrahim942@example.com
+2367.0,2024/12/03,Sophie Dubois,central,Poland,Sport,Yoga Mat,4.0,114.06,0.05,7.26,paypal,45,
+2437.0,2024/06/10,Yusuf Brown,EAST,USA,SPORTS,Football,1.0,31.6,0.0,13.45,PayPal,20,yusuf.brown279@example.com
+1267.0,01-06-2024,  Michael Rossi  ,central,Poland,BEAUTY,Moisturizer,1.0,62.53,0.05,,PayPal,32,michael.rossi99@example.com
+1007.0,04-May-2024,FATIMA WANG,Wets,Poland,Toys,Plush Toy,1.0,12.71,0.0,7.76,Cash on Delivery,21,fatima.wang554@example.com
+2028.0,08-17-2024,Priya Sharma,Sout,USA,BEAUTY,Shampoo,1.0,41.78,0.15,2.83,credit card,60,priya.sharma799@example.com
+1139.0,2024-07-08,James Brown,WEST,Brazil,Toys,Board Game,2.0,,0.1,,PAYPAL,44,james.brown159@example.com
+1164.0,12-03-2024,John Ibrahim,Sout,Canada,Books,Self-Help Guide,4.0,12.42,0.05,,debit card,58,john.ibrahim514@example.com
+2258.0,2024-07-02,Maria Martin,NORTH,Canada,electronics,Smartwatch,2.0,176.64,0.0,11.95,COD,52,maria.martin472@example.com
+1595.0,10-04-2024,Priya Sharma,South,Netherlands,Home & Kitchen,Blender,4.0,128.59,0.0,3.09,bank transfer,41,priya.sharma596@example.com
+2441.0,25-Jan-2024,FATIMA CLARK,EAST,Poland,books,History Book,2.0,24.06,0.1,10.49,Credit Card,22,fatima.clark776@example.com
+2349.0,2024/06/10,Sophie Johnson,NORTH,Germany,BEAUTY,Lipstick Set,1.0,45.06,0.0,14.68,paypal,18,sophie.johnson830@example.com
+2199.0,05-11-2024,JAMES SHARMA,Centeral,Italy,Sports,Resistance Bands,1.0,46.83,0.15,14.65,DEBIT CARD,66,
+2451.0,2024-12-25,Lucas Rossi,south,Canada,Beauty,Perfume,2.0,63.07,0.15,11.04,credit card,19,lucas.rossi590@example.com
+1524.0,12-Jan-2024,Noah Ferrari,Nort,Poland,beauty,Perfume,2.0,62.34,0.0,10.18,PayPal,43,noah.ferrari676@example.com
+1884.0,10-25-2024,Maria Hassan,SOUTH,France,Cloths,Wool Sweater,4.0,63.12,0.0,5.13,DEBIT CARD,52,maria.hassan178@example.com
+1987.0,22/05/2024,Maria Hassan,CENTRAL,UK,electronics,Wireless Mouse,2.0,72.56,0.0,6.63,CREDIT CARD,53,
+1579.0,01-Apr-2024,Li Khan,NORTH,UK,Bookss,Fiction Novel,5.0,19.52,0.15,3.13,DEBIT CARD,63,li.khan301@example.com
+1928.0,2024/02/21,Priya Rossi, East,Germany,electronics,Laptop Stand,1.0,225.71,0.0,8.74,Debit Card,51,priya.rossi170@example.com
+1020.0,2024/06/03,Noah Garcia,East,Canada,Sports,Tennis Racket,4.0,87.22,0.1,12.07,cash on delivery,38,noah.garcia851@example.com
+1719.0,23-Jul-2024,  Fatima Muller  ,Wets,Brazil,BEAUTY,Perfume,3.0,73.35,0.0,4.42,paypal,44,
+1634.0,2024/02/02,Daniel Smith,Wets,France,beauty,Hair Dryer,3.0,69.22,0.1,7.78,Bank_Transfer,62,daniel.smith994@example.com
+2461.0,04-20-2024,David Ibrahim,west,Canada,Sport,Resistance Bands,3.0,94.38,0.05,12.99,COD,32,david.ibrahim671@example.com
+1619.0,2024-11-30,Omar Martin,east,Germany,Cloths,Cotton T-Shirt,2.0,76.78,0.2,6.38,paypal,30,omar.martin157@example.com
+1883.0,2024/05/05,Elena Clark,WEST,Netherlands,BEAUTY,Face Serum,4.0,20.77,0.15,8.4,Bank_Transfer,29,
+1656.0,27/12/2024,Ali Petrov,Sout,France,home & kitchen,Non-stick Pan,4.0,121.49,0.0,14.31,Cash on Delivery,50,ali.petrov562@example.com
+1983.0,09-Aug-2024,Yusuf Muller,Wets,USA,Home and Kitchen,Coffee Maker,4.0,18.92,0.05,14.61,Credit_Card,29,yusuf.muller234@example.com
+1858.0,2024/11/17,Chen Rossi,south,France,sports,Dumbbell Set,2.0,91.19,0.2,6.65,Bank Transfer,61,chen.rossi140@example.com
+1138.0,2024/11/15,Olivia Petrov,north,Netherlands,Home & Kitchen,Non-stick Pan,2.0,126.58,0.2,3.53,PayPal,67,olivia.petrov442@example.com
+1558.0,31-Dec-2024,Fatima Hassan,east,UK,ELECTRONICS,Smartwatch,5.0,109.14,0.1,3.27,credit card,62,fatima.hassan29@example.com
+1698.0,02-18-2024,Ali Muller,east,Germany,Home&Kitchen,Vacuum Cleaner,5.0,146.47,0.15,12.64,DEBIT CARD,52,ali.muller605@example.com
+2252.0,10/10/2024,ANNA SMITH,North,Germany,ELECTRONICS,USB-C Cable,5.0,171.93,0.2,11.89,bank transfer,24,anna.smith804@example.com
+1747.0,18-Jun-2024,Chen Sharma, East,Italy,electronics,Noise Cancelling Headphones,4.0,16.34,0.0,2.93,debit card,24,chen.sharma914@example.com
+1894.0,05/10/2024,Priya Muller,Wets,Poland,Beauty,Hair Dryer,4.0,43.71,0.1,4.89,Pay Pal,37,priya.muller815@example.com
+2355.0,27/12/2024,Anna Wilson,Centeral,Germany,Clothing,Winter Jacket,3.0,17.87,0.15,6.4,debit card,56,anna.wilson989@example.com
+1369.0,01-01-2024,Maria Muller,WEST,Spain,Home & Kitchen,Coffee Maker,5.0,62.92,0.15,12.84,Bank_Transfer,46,maria.muller808@example.com
+2436.0,12-10-2024,CHEN PETROV,central,Spain,ELECTRONICS,Smartwatch,3.0,97.56,0.2,9.69,Bank Transfer,39,chen.petrov2@example.com
+1801.0,12-02-2024,Carlos Muller,Wets,Canada,Books,Self-Help Guide,3.0,24.66,0.15,9.94,debit card,53,carlos.muller970@example.com
+1328.0,01/12/2024,Li Muller,west,Netherlands,ELECTRONICS,Power Bank,2.0,238.6,0.05,10.6,Debit Card,53,li.muller442@example.com
+1318.0,,JAMES GARCIA,EAST,Italy,Electroncis,Power Bank,2.0,106.97,0.05,13.75,Bank Transfer,24,james.garcia130@example.com
+2490.0,2024-04-16,JAMES IBRAHIM,South,Germany,Home and Kitchen,Toaster,2.0,$16.26,0.2,7.6,DEBIT CARD,25,james.ibrahim272@example.com
+2127.0,2024/03/07,Fatima Dubois,CENTRAL,Germany,toys,Plush Toy,4.0,$27.66,0.0,4.25,Bank Transfer,28,fatima.dubois125@example.com
+1529.0,06/05/2024,Olivia Clark,south,Canada,Books,Self-Help Guide,4.0,19.5,0.0,14.59,Cash on Delivery,62,olivia.clark543@example.com
+1527.0,02/12/2024,Mia Martin,Central,Poland,Home&Kitchen,Vacuum Cleaner,5.0,83.28,0.15,2.5,DEBIT CARD,,mia.martin659@example.com
+1088.0,07-Jul-2024,ELENA CLARK,Nort,Italy,Toy,Puzzle 1000pc,4.0,51.88,0.0,3.29,Bank Transfer,25,elena.clark162@example.com
+1480.0,22/06/2024,Laura Johnson,Wets,UK,beauty,Hair Dryer,3.0,70.64,0.0,12.01,Cash on Delivery,63,laura.johnson420@example.com
+1339.0,12-Mar-2024,LAURA DUBOIS,central,Italy,Bookss,History Book,1.0,28.55,0.0,13.91,bank transfer,56,laura.dubois590@example.com
+1782.0,2024/05/02,Ahmed Garcia,Central,Netherlands,Electroncis,Noise Cancelling Headphones,2.0,50.66,0.05,14.56,Credit_Card,53,ahmed.garcia353@example.com
+1658.0,2024-04-29,Olivia Johnson,EAST,France,Electronic,Noise Cancelling Headphones,1.0,52.5,0.15,14.01,DEBIT CARD,,olivia.johnson748@example.com
+1149.0,2024/10/27,  James Rossi  ,SOUTH,France,CLOTHING,Cotton T-Shirt,1.0,53.87,0.05,6.02,debit card,58,james.rossi540@example.com
+2301.0,28-May-2024,  David Wang  ,West,Poland,SPORTS,Tennis Racket,4.0,9.53,0.05,5.98,PAYPAL,62,david.wang671@example.com
+2410.0,02-Mar-2024,Anna Wilson, East,Netherlands,books,Fiction Novel,4.0,29.74,0.05,13.32,PayPal,59,anna.wilson406@example.com
+1029.0,13/06/2024,David Clark,West,Italy,BEAUTY,Perfume,4.0,14.47,0.0,8.84,Pay Pal,59,david.clark77@example.com
+1247.0,11/10/2024,JAMES MARTIN,south,Italy,sports,Dumbbell Set,5.0,99.02,0.05,5.55,bank transfer,58,james.martin861@example.com
+1366.0,2024-08-12,James Hassan,west,Canada,Home & Kitchen,Blender,1.0,106.35,0.0,12.44,DEBIT CARD,56,james.hassan474@example.com
+1784.0,27-Jun-2024,Michael Chen,Sout,France,Home&Kitchen,Vacuum Cleaner,2.0,49.96,0.0,3.45,Bank_Transfer,59,michael.chen432@example.com
+1846.0,26/12/2024,Priya Garcia,SOUTH,Italy,clothing,Summer Dress,5.0,35.12,0.15,6.39,CC,45,priya.garcia314@example.com
+2213.0,2024/02/18,Elena Johnson,central,Italy,sports,Yoga Mat,3.0,11.13,0.0,,Bank_Transfer,70,elena.johnson975@example.com
+1199.0,06-Feb-2024,ELENA CHEN,east,France,SPORTS,Resistance Bands,1.0,50.89,0.1,11.22,Debit Card,52,elena.chen490@example.com
+2379.0,02-03-2024,Ali Chen,central,Canada,ELECTRONICS,Power Bank,3.0,166.0,0.15,4.18,PayPal,41,ali.chen419@example.com
+2303.0,11-13-2024,John Petrov,East,Brazil,clothing,Wool Sweater,1.0,22.27,0.0,7.54,CC,40,john.petrov37@example.com
+1405.0,01-Oct-2024,Mia Smith,east,Italy,beauty,Moisturizer,1.0,14.74,0.05,5.67,paypal,34,mia.smith676@example.com
+2266.0,10-31-2024,Michael Martin,CENTRAL,Spain,CLOTHING,Cotton T-Shirt,4.0,24.49,0.0,8.7,Bank Transfer,68,michael.martin636@example.com
+1484.0,10-23-2024,John Chen,west,Netherlands,Electronics,Bluetooth Speaker,3.0,226.38,0.05,14.86,cash on delivery,67,john.chen241@example.com
+1159.0,2024/07/11,Sophie Johnson,West,Germany,Books,History Book,2.0,25.69,0.1,9.42,Credit Card,47,sophie.johnson142@example.com
+1316.0,21-Aug-2024,Michael Ferrari,East,USA,Home and Kitchen,Coffee Maker,5.0,129.09,0.0,12.48,CC,44,michael.ferrari768@example.com
+1257.0,2024-05-14,Emma Muller,NORTH,UK,clothing,Winter Jacket,3.0,88.17,0.0,8.92,DEBIT CARD,45,emma.muller251@example.com
+1008.0,17/02/2024,Omar Hassan,north,Netherlands,Electronic,Noise Cancelling Headphones,4.0,178.7,0.0,11.72,cash on delivery,50,omar.hassan544@example.com
+2212.0,06-25-2024,Ali Martin,West,Brazil,books,Fiction Novel,5.0,26.05,0.0,13.27,Bank Transfer,40,ali.martin594@example.com
+1385.0,2024/03/26,  James Wilson  , East,UK,clothing,Running Shoes,5.0,41.66,0.1,7.31,Bank_Transfer,35,james.wilson372@example.com
+2372.0,08-31-2024,Ahmed Johnson,Sout,USA,Toys,Board Game,3.0,19.72,0.05,10.58,COD,42,ahmed.johnson270@example.com
+1178.0,06-Aug-2024,Mia Clark,WEST,Spain,clothing,Summer Dress,5.0,71.15,0.2,8.05,paypal,57,mia.clark373@example.com
+1985.0,01-12-2024,Sophie Garcia,EAST,Italy,CLOTHING,Wool Sweater,5.0,27.83,0.1,8.99,DEBIT CARD,44,sophie.garcia885@example.com
+1315.0,2024-06-11,Emma Wilson,west,Poland,Sports,Yoga Mat,2.0,75.31,0.0,,DEBIT CARD,70,emma.wilson717@example.com
+1358.0,2024-05-22,Ahmed Brown,CENTRAL,Spain,Home & Kitchen,Toaster,3.0,110.19,0.15,2.1,Bank Transfer,61,ahmed.brown482@example.com
+1299.0,2024-10-09,  Maria Ferrari  ,SOUTH,USA,Clothing,Summer Dress,2.0,19.29,0.0,7.31,Debit Card,58,maria.ferrari844@example.com
+1456.0,2024-06-28,Omar Sharma,WEST,Poland,Bookss,Fiction Novel,4.0,7.82,0.1,,DEBIT CARD,67,omar.sharma463@example.com
+1544.0,2024-05-25,Emma Sharma,East,Brazil,Beauty,Shampoo,5.0,32.5,0.15,,PAYPAL,26,emma.sharma598@example.com
+1663.0,11-24-2024,David Muller,WEST,Canada,electronics,Noise Cancelling Headphones,3.0,99.39,0.2,3.18,cash on delivery,66,david.muller751@example.com
+1597.0,2024/02/21,Lucas Garcia,Central,Brazil,books,Biography,2.0,21.79,0.15,14.55,Bank Transfer,41,lucas.garcia374@example.com
+1876.0,05-05-2024,James Chen, East,Poland,Bookss,History Book,1.0,14.76,0.0,5.0,Credit_Card,38,james.chen701@example.com
+2358.0,2024/07/27,David Rossi,Centeral,USA,ELECTRONICS,Power Bank,5.0,58.88,0.0,4.61,CREDIT CARD,67,david.rossi421@example.com
+1937.0,2024-12-14,Olivia Brown,NORTH,Brazil,BEAUTY,Moisturizer,2.0,76.79,0.05,4.81,debit card,62,olivia.brown280@example.com
+1528.0,16/11/2024,Daniel Dubois, East,Netherlands,beauty,Hair Dryer,4.0,63.38,0.05,7.99,PAYPAL,70,daniel.dubois302@example.com
+2278.0,2024/10/08,James Hassan,NORTH,Germany,beauty,Face Serum,4.0,6.04,0.1,13.84,credit card,58,james.hassan389@example.com
+1160.0,25/10/2024,Yusuf Khan,South,Italy,Beauty,Perfume,5.0,33.62,0.05,7.41,PayPal,58,yusuf.khan392@example.com
+1968.0,2024/12/22,Elena Hassan,Nort,France,Electroncis,Webcam,2.0,51.44,0.2,6.91,Credit Card,39,elena.hassan505@example.com
+1361.0,05-Aug-2024,Maria Dubois,NORTH,Poland,home & kitchen,Cutlery Set,2.0,97.45,0.0,13.86,Cash on Delivery,59,maria.dubois216@example.com
+2345.0,2024/12/01,Carlos Martin,South,Germany,Clothing,Baseball Cap,1.0,$86.07,0.05,6.0,Cash on Delivery,50,carlos.martin3@example.com
+1203.0,25/06/2024,Isabella Rossi,Nort,Poland,beauty,Lipstick Set,-2.0,40.54,0.0,12.39,bank transfer,62,isabella.rossi491@example.com
+1947.0,25-Aug-2024,Carlos Johnson,south,UK,Electronics,Wireless Mouse,3.0,73.57,0.0,14.5,PayPal,20,carlos.johnson700@example.com
+1803.0,2024/12/12,Sophie Muller,central,UK,books,Children's Storybook,4.0,19.96,0.0,6.96,DEBIT CARD,36,sophie.muller898@example.com
+1113.0,2024/01/19,Noah Ahmed,Centeral,Italy,home & kitchen,Air Fryer,5.0,49.92,0.0,4.9,bank transfer,41,noah.ahmed302@example.com
+2133.0,2024-09-11,Priya Hassan,south,Germany,ELECTRONICS,Webcam,5.0,$97.0,0.2,,debit card,69,priya.hassan418@example.com
+1308.0,30-Nov-2024,Carlos Garcia,SOUTH,France,ELECTRONICS,Smartwatch,1.0,53.25,0.0,14.7,cash on delivery,20,carlos.garcia96@example.com
+1875.0,2024-11-23,Elena Brown,West,Canada,CLOTHING,Baseball Cap,5.0,73.97,0.0,13.34,PayPal,66,elena.brown540@example.com
+1423.0,2024/10/21,Ali Ferrari,Sout,UK,CLOTHING,Running Shoes,4.0,49.3,0.0,8.86,CREDIT CARD,55,ali.ferrari585@example.com
+1818.0,23-Feb-2024,James Hassan,Wets,Netherlands,toys,Plush Toy,5.0,41.67,0.2,12.17,Bank Transfer,55,james.hassan436@example.com
+2300.0,2024-06-27,Elena Rossi,Wets,Italy,Electronic,Noise Cancelling Headphones,4.0,59.26,0.15,12.68,Pay Pal,59,elena.rossi230@example.com
+1981.0,2024/09/08,Isabella Hassan,Wets,France,Cloths,Winter Jacket,5.0,$42.11,0.1,10.85,PayPal,28,isabella.hassan536@example.com
+1460.0,09-25-2024,John Ibrahim,Sout,UK,Electronic,Webcam,4.0,55.52,0.05,8.67,Cash on Delivery,33,john.ibrahim424@example.com
+2018.0,2024-11-11,John Brown,Sout,Netherlands,Electronics,Smartwatch,3.0,109.1,0.1,5.76,cash on delivery,38,john.brown293@example.com
+2319.0,2024/11/25,Ali Rossi,central,USA,Home & Kitchen,Air Fryer,1.0,100.42,0.15,4.04,DEBIT CARD,23,ali.rossi273@example.com
+1763.0,2024/03/06,Anna Ferrari,south,Germany,Toy,Plush Toy,3.0,11.41,0.0,9.8,bank transfer,45,anna.ferrari2@example.com
+2398.0,15-Dec-2024,Maria Khan,South,Spain,Home & Kitchen,Air Fryer,1.0,148.03,0.15,5.74,CC,24,maria.khan937@example.com
+1954.0,07/06/2024,David Johnson,EAST,Brazil,Toys,RC Car,3.0,42.43,0.0,2.24,debit card,44,david.johnson453@example.com
+1450.0,20/04/2024,OLIVIA JOHNSON,NORTH,Germany,TOYS,Puzzle 1000pc,3.0,57.38,0.0,2.19,Pay Pal,55,olivia.johnson280@example.com
+2194.0,,Yusuf Smith,south,Poland,clothing,Baseball Cap,2.0,66.76,0.0,12.91,COD,62,yusuf.smith14@example.com
+1680.0,17-Aug-2024,Li Smith,North ,Italy,beauty,Moisturizer,1.0,15.12,0.05,9.61,Bank_Transfer,60,li.smith565@example.com
+1693.0,2024/01/01,James Ibrahim,WEST,Netherlands,Toys,Puzzle 1000pc,1.0,7.56,0.2,14.28,PayPal,35,james.ibrahim587@example.com
+2147.0,24/10/2024,Noah Muller,north,France,Clothing,Denim Jeans,3.0,29.96,0.0,13.59,Bank Transfer,31,noah.muller853@example.com
+1081.0,20-Dec-2024,Michael Ferrari,north,Italy,Electroncis,Wireless Mouse,5.0,174.21,0.1,10.94,debit card,47,michael.ferrari603@example.com
+2334.0,01-Jan-2024,Chen Sharma,Centeral,Netherlands,ELECTRONICS,Bluetooth Speaker,3.0,142.48,0.0,6.41,DEBIT CARD,33,chen.sharma725@example.com
+2026.0,2024/02/16,Noah Clark,East,Italy,Clothing,Summer Dress,5.0,42.94,0.1,14.32,paypal,66,noah.clark982@example.com
+1934.0,26-Mar-2024,Laura Johnson,Central,Italy,Home&Kitchen,Coffee Maker,1.0,87.07,0.05,,debit card,36,laura.johnson410@example.com
+1216.0,2024-12-18,Li Petrov,Nort,Netherlands,Sport,Football,1.0,51.71,0.1,12.55,PAYPAL,41,li.petrov207@example.com
+1993.0,2024/03/25,Daniel Ahmed,North,Spain,SPORTS,Cycling Helmet,1.0,80.21,0.0,3.52,COD,20,daniel.ahmed72@example.com
+1031.0,15/03/2024,Noah Rossi,west,Poland,books,Cookbook,4.0,7.22,0.0,10.31,debit card,37,noah.rossi394@example.com
+1243.0,06-05-2024,Omar Smith,Centeral,Germany,BOOKS,Self-Help Guide,2.0,14.29,0.05,8.18,Cash on Delivery,66,omar.smith652@example.com
+2023.0,07/11/2024,David Ibrahim, East,Brazil,Clothing,Denim Jeans,1.0,75.8,0.05,7.55,Cash on Delivery,31,david.ibrahim266@example.com
+1642.0,30/09/2024,Omar Khan,east,France,Electroncis,Wireless Mouse,1.0,107.68,0.15,14.61,bank transfer,52,omar.khan750@example.com
+1697.0,08-04-2024,Anna Chen,West,USA,BEAUTY,Perfume,1.0,60.64,0.0,4.16,DEBIT CARD,32,
+1210.0,2024-08-28,  Maria Khan  ,North,Brazil,clothing,Denim Jeans,3.0,69.7,0.0,3.29,CC,31,maria.khan988@example.com
+1863.0,09-Dec-2024,ANNA ROSSI,SOUTH,Netherlands,Cloths,Cotton T-Shirt,5.0,67.47,0.2,2.23,Bank_Transfer,33,anna.rossi433@example.com
+1771.0,2024-01-24,Fatima Dubois,Central,UK,clothing,Winter Jacket,2.0,19.34,0.0,5.96,debit card,57,
+1753.0,2024-11-24,Chen Khan,east,Netherlands,TOYS,Action Figure,3.0,30.31,0.1,8.53,paypal,32,chen.khan848@example.com
+2329.0,12-12-2024,Chen Chen,west,Spain,SPORTS,Yoga Mat,-2.0,96.52,0.0,6.65,debit card,30,chen.chen455@example.com
+1436.0,12-Feb-2024,Ahmed Petrov,north,France,clothing,Winter Jacket,1.0,72.31,0.15,14.55,DEBIT CARD,24,ahmed.petrov58@example.com
+2337.0,2024-06-15,OLIVIA IBRAHIM,east,Brazil,BOOKS,Cookbook,4.0,8.72,0.05,14.73,Bank_Transfer,34,olivia.ibrahim971@example.com
+2429.0,2024/02/16,  Li Dubois  ,west,Canada,Books,Cookbook,3.0,,0.15,,paypal,69,li.dubois178@example.com
+2115.0,2024-12-13,Lucas Garcia,Central,Poland,home & kitchen,Blender,4.0,53.14,0.0,5.19,debit card,62,lucas.garcia381@example.com
+2392.0,19/05/2024,Omar Muller,Sout,Poland,Bookss,Cookbook,5.0,14.13,0.0,2.61,Bank_Transfer,49,omar.muller790@example.com
+1689.0,30/03/2024,Li Khan,Wets,Brazil,Electronic,Bluetooth Speaker,4.0,198.17,0.0,14.22,Cash on Delivery,31,li.khan826@example.com
+1552.0,10-19-2024,Carlos Petrov,CENTRAL,Brazil,Sports,Cycling Helmet,4.0,106.94,0.05,12.66,PayPal,23,carlos.petrov862@example.com
+1545.0,2024-01-09,Laura Wang,EAST,Canada,Cloths,Baseball Cap,2.0,85.32,0.0,8.23,Debit Card,28,laura.wang63@example.com
+2064.0,08-12-2024,Ali Martin,EAST,Brazil,TOYS,RC Car,1.0,$31.54,0.15,5.71,DEBIT CARD,36,ali.martin318@example.com
+2071.0,18-Jun-2024,Lucas Muller,Sout,Brazil,BEAUTY,Moisturizer,4.0,43.95,0.0,9.5,paypal,35,lucas.muller503@example.com
+1693.0,2024/01/01,James Ibrahim,WEST,Netherlands,Toys,Puzzle 1000pc,1.0,7.56,0.2,14.28,PayPal,35,james.ibrahim587@example.com
+1715.0,2024/11/18,Lucas Khan,central,Brazil,books,Biography,3.0,20.23,0.1,4.39,Debit Card,22,lucas.khan3@example.com
+1404.0,08/12/2024,LI ROSSI,WEST,Spain,Sports,Yoga Mat,3.0,53.66,0.0,13.66,Credit Card,48,li.rossi426@example.com
+2286.0,2024-06-12,Li Sharma,north,UK,Home & Kitchen,Air Fryer,1.0,108.57,0.15,13.62,Cash on Delivery,41,li.sharma267@example.com
+1363.0,2024-02-13,OLIVIA WILSON,central,France,beauty,Shampoo,5.0,39.42,0.05,3.21,cash on delivery,48,olivia.wilson720@example.com
+1272.0,09/08/2024,Omar Smith,NORTH,Brazil,sports,Football,4.0,,0.1,11.49,bank transfer,43,omar.smith383@example.com
+1467.0,19/04/2024,Ahmed Wilson,Wets,Germany,SPORTS,Dumbbell Set,4.0,64.85,0.2,11.09,Bank Transfer,31,ahmed.wilson415@example.com
+2362.0,2024-05-14,James Smith,CENTRAL,UK,BEAUTY,Moisturizer,4.0,74.9,0.0,4.13,COD,68,james.smith169@example.com
+2122.0,2024-07-03,Yusuf Ahmed,north,USA,clothing,Summer Dress,5.0,57.8,0.0,7.56,Bank_Transfer,34,yusuf.ahmed744@example.com
+2431.0,2024/11/10,John Rossi, East,Poland,ELECTRONICS,Laptop Stand,4.0,241.49,0.0,13.77,credit card,51,john.rossi919@example.com
+1278.0,15-Jun-2024,Omar Sharma, East,Poland,Books,Biography,4.0,8.84,0.15,14.95,Bank Transfer,46,omar.sharma494@example.com
+2360.0,17-May-2024,Olivia Hassan,South,Italy,electronics,Smartwatch,5.0,234.47,0.2,12.06,Credit Card,65,olivia.hassan643@example.com
+2447.0,29/08/2024,LUCAS AHMED,east,France,home & kitchen,Vacuum Cleaner,2.0,137.43,0.15,2.17,COD,45,lucas.ahmed81@example.com
+2139.0,2024/10/30,Anna Martin,south,Germany,Home and Kitchen,Toaster,1.0,87.39,0.2,8.23,Bank Transfer,55,anna.martin167@example.com
+1442.0,08-Jul-2024,Elena Brown,WEST,Canada,Cloths,Summer Dress,2.0,72.53,0.0,6.07,Bank Transfer,57,elena.brown542@example.com
+1723.0,2024/02/22,Isabella Rossi,Central,Italy,home & kitchen,Non-stick Pan,1.0,15.38,0.2,11.94,Debit Card,37,isabella.rossi962@example.com
+1787.0,04-Jan-2024,Lucas Johnson,North ,Poland,Home & Kitchen,Coffee Maker,5.0,28.81,0.2,3.64,CREDIT CARD,36,lucas.johnson420@example.com
+2173.0,27/09/2024,Omar Clark,South,Italy,books,Self-Help Guide,3.0,33.5,0.15,12.74,PAYPAL,31,omar.clark838@example.com
+1443.0,11-04-2024,Priya Ahmed,SOUTH,Germany,home & kitchen,Toaster,1.0,34.73,0.15,4.45,Cash on Delivery,36,priya.ahmed754@example.com
+1300.0,23/05/2024,John Ferrari,Central,Netherlands,BOOKS,Biography,5.0,9.67,0.0,3.93,Bank Transfer,47,john.ferrari884@example.com
+1977.0,01-03-2024,David Martin,CENTRAL,Poland,books,Fiction Novel,3.0,29.97,0.2,7.56,COD,57,david.martin555@example.com
+1376.0,2024/08/12,Noah Wilson,SOUTH,Italy,Sport,Resistance Bands,4.0,108.9,0.0,4.13,DEBIT CARD,62,noah.wilson204@example.com
+2463.0,2024-12-15,SOPHIE FERRARI,Central,Poland,SPORTS,Football,5.0,102.27,0.05,6.51,Credit_Card,60,sophie.ferrari22@example.com
+2141.0,05-09-2024,Chen Ahmed,central,Canada,Home & Kitchen,Toaster,2.0,138.37,0.1,6.62,cash on delivery,60,chen.ahmed476@example.com
+2415.0,2024/05/07,OMAR FERRARI,Sout,Brazil,SPORTS,Resistance Bands,5.0,25.39,0.05,9.44,Debit Card,70,omar.ferrari605@example.com
+2110.0,06-12-2024,James Chen,west,Spain,Electroncis,Wireless Mouse,4.0,151.0,0.1,6.31,Cash on Delivery,67,james.chen653@example.com
+2027.0,2024-07-06,Daniel Wang,central,UK,Toys,Puzzle 1000pc,3.0,19.59,0.05,13.35,bank transfer,41,daniel.wang358@example.com
+1473.0,26-Aug-2024,Fatima Martin,south,France,Clothing,Winter Jacket,4.0,79.77,0.0,6.58,Cash on Delivery,18,fatima.martin150@example.com
+2242.0,2024-09-15,Emma Johnson,west,Germany,Home and Kitchen,Cutlery Set,5.0,136.7,0.0,4.91,DEBIT CARD,45,emma.johnson992@example.com
+1564.0,2024-02-23,DANIEL WANG,CENTRAL,Canada,BEAUTY,Perfume,-1.0,78.65,0.0,4.25,debit card,68,daniel.wang954@example.com
+2384.0,10-22-2024,Carlos Wilson,EAST,Spain,ELECTRONICS,Noise Cancelling Headphones,5.0,36.48,0.0,13.31,COD,66,carlos.wilson378@example.com
+1751.0,03-12-2024,Mia Smith,South,UK,Electronic,Webcam,4.0,117.64,0.15,8.79,CC,51,mia.smith133@example.com
+1389.0,18-Sep-2024,Li Wang,Central,USA,Cloths,Denim Jeans,2.0,17.77,0.05,6.3,DEBIT CARD,35,li.wang780@example.com
+1023.0,2024/12/28,Maria Garcia,Sout,France,TOYS,Board Game,4.0,27.04,0.0,12.54,credit card,25,maria.garcia427@example.com
+2489.0,2024-01-19,Yusuf Chen,CENTRAL,USA,Electroncis,Webcam,3.0,168.43,0.15,2.93,DEBIT CARD,29,yusuf.chen291@example.com
+2202.0,18/08/2024,Ahmed Sharma,CENTRAL,Spain,Bookss,Biography,2.0,14.92,0.1,12.41,Bank Transfer,38,ahmed.sharma508@example.com
+1125.0,10/12/2024,Lucas Rossi,East,Italy,Sport,Resistance Bands,5.0,10.83,0.0,10.88,CREDIT CARD,31,lucas.rossi34@example.com
+1424.0,11-24-2024,ISABELLA SMITH,SOUTH,Canada,Electronic,USB-C Cable,5.0,179.31,0.15,9.97,Bank Transfer,62,
+1774.0,27/07/2024,Ali Clark,south,Spain,CLOTHING,Running Shoes,5.0,47.99,0.0,6.21,debit card,53,ali.clark768@example.com
+2370.0,06/02/2024,Omar Petrov,Centeral,France,Toy,RC Car,1.0,21.92,0.2,8.78,Bank Transfer,,omar.petrov124@example.com
+1471.0,10-20-2024,Laura Rossi,South,France,books,Fiction Novel,3.0,33.86,0.1,9.51,bank transfer,51,laura.rossi171@example.com
+1722.0,,Chen Clark,Centeral,USA,Electroncis,Power Bank,3.0,105.18,0.0,8.74,PayPal,54,chen.clark437@example.com
+2049.0,2024-03-29,Priya Clark,EAST,Brazil,Books,Biography,3.0,25.44,0.2,14.55,paypal,64,
+,,,,,,,,,,,,,
+1143.0,2024-09-16,Chen Ibrahim,CENTRAL,Canada,TOYS,Plush Toy,4.0,$30.34,0.0,6.97,paypal,69,chen.ibrahim979@example.com
+1051.0,02-Feb-2024,Fatima Garcia,EAST,Canada,Home&Kitchen,Blender,1.0,120.41,0.05,6.41,bank transfer,69,fatima.garcia821@example.com
+1864.0,2024-03-20,Michael Khan,Wets,Germany,Cloths,Running Shoes,2.0,17.22,0.0,6.26,Credit Card,65,michael.khan171@example.com
+2424.0,2024/08/10,Olivia Garcia,North ,Poland,BEAUTY,Moisturizer,1.0,27.94,0.0,13.8,Bank_Transfer,21,olivia.garcia162@example.com
+2065.0,01-Aug-2024,Olivia Wang,CENTRAL,Netherlands,beauty,Face Serum,2.0,38.78,0.0,12.17,Pay Pal,27,olivia.wang407@example.com
+1624.0,26-Jan-2024,Maria Brown,CENTRAL,Italy,ELECTRONICS,Bluetooth Speaker,4.0,$56.24,0.0,3.88,Bank_Transfer,38,maria.brown267@example.com
+2453.0,2024/01/11,Omar Ibrahim,Sout,Canada,Cloths,Wool Sweater,4.0,$61.07,0.0,8.84,Pay Pal,48,omar.ibrahim229@example.com
+1082.0,03-18-2024,Omar Wang,North,USA,Cloths,Running Shoes,2.0,$17.81,0.0,10.8,paypal,53,omar.wang574@example.com
+1704.0,2024-12-30,Yusuf Muller,WEST,Spain,TOYS,Building Blocks,2.0,54.19,0.2,5.26,Cash on Delivery,70,yusuf.muller439@example.com
+1483.0,2024/11/09,Ali Garcia,CENTRAL,Canada,Bookss,Fiction Novel,3.0,32.42,0.0,12.85,debit card,59,ali.garcia837@example.com
+1322.0,2024/12/28,Laura Hassan,SOUTH,USA,ELECTRONICS,Power Bank,1.0,195.12,0.1,3.4,PAYPAL,41,laura.hassan840@example.com
+2274.0,06-16-2024,John Petrov,Wets,USA,Clothing,Winter Jacket,1.0,74.25,0.1,7.82,Bank_Transfer,36,john.petrov804@example.com
+1506.0,02-Feb-2024,Anna Khan,east,Canada,SPORTS,Tennis Racket,3.0,49.24,0.0,8.01,bank transfer,58,anna.khan364@example.com
+2450.0,2024/04/23,PRIYA SHARMA,Sout,Germany,Electronics,Smartwatch,1.0,202.07,0.0,4.91,bank transfer,27,priya.sharma606@example.com
+1842.0,2024/10/24,Mia Garcia,South,Poland,ELECTRONICS,Power Bank,3.0,98.65,0.15,12.41,debit card,33,mia.garcia418@example.com
+1067.0,2024/02/01,Fatima Clark,Centeral,France,BEAUTY,Moisturizer,4.0,39.26,0.05,,PayPal,20,fatima.clark718@example.com
+2305.0,02/01/2024,Michael Wilson,West,Spain,ELECTRONICS,USB-C Cable,4.0,131.22,0.0,,Debit Card,20,michael.wilson245@example.com
+2178.0,2024/04/27,David Petrov,north,Canada,CLOTHING,Wool Sweater,4.0,59.39,0.2,4.23,cash on delivery,26,david.petrov680@example.com
+2351.0,06/08/2024,John Johnson,South,Canada,Beauty,Shampoo,2.0,48.56,0.0,3.29,Bank Transfer,,john.johnson520@example.com
+1802.0,14/03/2024,Lucas Muller,EAST,France,beauty,Perfume,4.0,15.55,0.0,2.88,PayPal,70,lucas.muller51@example.com
+2222.0,2024/03/06,Chen Petrov,NORTH,Canada,Toys,RC Car,5.0,8.26,0.1,10.98,Credit_Card,25,chen.petrov258@example.com
+1032.0,24/02/2024,Michael Clark,Nort,Spain,Electronics,Webcam,3.0,69.08,0.0,13.74,debit card,20,michael.clark750@example.com
+1796.0,01-30-2024,  OMAR WILSON  ,central,Canada,ELECTRONICS,Webcam,5.0,170.61,0.05,2.31,Bank_Transfer,45,omar.wilson252@example.com
+1418.0,2024-08-11,Carlos Smith,NORTH,Poland,toys,Building Blocks,3.0,31.99,0.0,10.6,debit card,32,carlos.smith897@example.com
+1882.0,2024/11/24,OLIVIA SHARMA,Nort,Italy,Electroncis,Bluetooth Speaker,5.0,122.18,0.0,10.74,DEBIT CARD,52,olivia.sharma778@example.com
+1633.0,19-Apr-2024,Olivia Khan,Centeral,USA,Home & Kitchen,Coffee Maker,4.0,146.37,0.0,10.75,PAYPAL,29,olivia.khan615@example.com
+2343.0,12/11/2024,SOPHIE JOHNSON,Nort,Brazil,CLOTHING,Wool Sweater,4.0,82.48,0.0,11.81,Credit_Card,42,sophie.johnson300@example.com
+2095.0,06-20-2024,Fatima Ahmed,north,Canada,Clothing,Winter Jacket,4.0,54.15,0.0,11.59,paypal,23,fatima.ahmed884@example.com
+1065.0,2024-04-05,Yusuf Clark,Centeral,Netherlands,Home & Kitchen,Vacuum Cleaner,1.0,48.49,0.0,5.4,PayPal,60,yusuf.clark315@example.com
+1140.0,10-26-2024,Isabella Wilson,west,Netherlands,Sport,Dumbbell Set,3.0,94.71,0.2,11.09,Pay Pal,68,isabella.wilson564@example.com
+2229.0,2024/11/24,Lucas Rossi,Central,Brazil,Toys,Plush Toy,5.0,15.63,0.0,7.92,CC,38,lucas.rossi414@example.com
+2241.0,2024/01/18,Li Garcia,SOUTH,Canada,BEAUTY,Perfume,5.0,12.29,0.15,2.98,debit card,46,li.garcia795@example.com
+1078.0,2024/10/12,LI SMITH,CENTRAL,Netherlands,Electronic,Power Bank,1.0,146.49,0.0,7.65,Bank Transfer,41,li.smith253@example.com
+1492.0,04-Mar-2024,MIA HASSAN,central,Spain,BEAUTY,Shampoo,5.0,60.87,0.0,9.47,Credit Card,44,mia.hassan212@example.com
+2076.0,19/06/2024,Daniel Rossi,North,Spain,clothing,Cotton T-Shirt,3.0,$48.72,0.0,3.41,bank transfer,39,daniel.rossi206@example.com
+2158.0,26/11/2024,Omar Rossi,Central,France,Beauty,Shampoo,1.0,52.04,0.0,5.15,PayPal,36,omar.rossi608@example.com
+1533.0,2024-08-01,Ali Clark,Wets,Spain,clothing,Denim Jeans,4.0,88.65,0.2,11.26,paypal,37,ali.clark933@example.com
+1066.0,2024/12/17,Daniel Ibrahim,EAST,Brazil,clothing,Running Shoes,2.0,39.89,0.1,13.35,Bank_Transfer,63,daniel.ibrahim940@example.com
+2286.0,2024-06-12,Li Sharma,north,UK,Home & Kitchen,Air Fryer,1.0,108.57,0.15,13.62,Cash on Delivery,41,li.sharma267@example.com
+1944.0,25/03/2024,Mia Wilson,CENTRAL,UK,Toy,Plush Toy,5.0,$17.14,0.0,6.17,CREDIT CARD,38,mia.wilson609@example.com
+2281.0,13/09/2024,James Rossi,East,Brazil,Beauty,Shampoo,4.0,50.22,0.0,11.57,Pay Pal,60,james.rossi722@example.com
+1297.0,2024-11-04,Lucas Ahmed,North,Canada,SPORTS,Resistance Bands,4.0,29.47,0.0,13.63,Credit_Card,22,lucas.ahmed537@example.com
+1592.0,2024/03/29,Yusuf Garcia,south,Poland,Electronics,USB-C Cable,5.0,84.22,0.0,10.51,COD,25,yusuf.garcia998@example.com
+1420.0,14-Jul-2024,ELENA ROSSI,WEST,Poland,ELECTRONICS,Power Bank,2.0,246.62,0.0,,Cash on Delivery,18,
+1768.0,20/09/2024,Chen Johnson,Centeral,UK,electronics,Bluetooth Speaker,3.0,30.26,0.05,3.27,Bank_Transfer,51,chen.johnson309@example.com
+1893.0,23-May-2024,Sophie Sharma,NORTH,Canada,clothing,Winter Jacket,3.0,18.9,0.0,8.09,Cash on Delivery,44,sophie.sharma495@example.com
+1439.0,2024-08-16,Emma Khan,East,Brazil,Cloths,Running Shoes,3.0,$49.98,0.05,13.44,bank transfer,47,emma.khan146@example.com
+1262.0,05-Jan-2024,Michael Petrov,WEST,Italy,Sports,Dumbbell Set,2.0,110.34,0.05,4.45,cash on delivery,58,michael.petrov96@example.com
+2012.0,09/11/2024,Anna Sharma,east,Italy,books,Cookbook,1.0,6.18,0.05,8.69,PAYPAL,47,anna.sharma491@example.com
+1725.0,09/04/2024,Fatima Ibrahim,EAST,Poland,Clothing,Baseball Cap,3.0,,0.2,8.12,Cash on Delivery,68,fatima.ibrahim35@example.com
+2413.0,2024/11/24,David Dubois,WEST,Poland,home & kitchen,Toaster,4.0,124.34,0.05,12.53,CC,22,david.dubois920@example.com
+1282.0,01-Apr-2024,Yusuf Rossi, East,Poland,Bookss,Children's Storybook,1.0,27.57,0.2,14.15,paypal,46,yusuf.rossi299@example.com
+1627.0,20/10/2024,YUSUF WANG,west,Germany,ELECTRONICS,Smartwatch,5.0,117.43,0.0,7.61,DEBIT CARD,,yusuf.wang685@example.com
+2257.0,2024-07-12,Daniel Rossi,South,Brazil,Home&Kitchen,Blender,4.0,117.88,0.0,2.8,Bank Transfer,63,daniel.rossi812@example.com
+2074.0,2024/12/16,Sophie Martin,South,UK,Clothing,Wool Sweater,5.0,11.74,0.0,10.14,paypal,63,sophie.martin889@example.com
+2478.0,30-Jul-2024,Elena Chen,Nort,Italy,Sport,Cycling Helmet,4.0,26.95,0.1,,Bank_Transfer,48,elena.chen104@example.com
+1189.0,14-Jul-2024,Maria Dubois,West,Poland,books,History Book,4.0,26.46,0.1,11.46,Credit_Card,27,maria.dubois1@example.com
+2227.0,17/01/2024,Sophie Smith,West,Germany,Home & Kitchen,Blender,1.0,72.96,0.15,8.54,Bank_Transfer,47,sophie.smith694@example.com
+1252.0,2024-10-19,David Wilson,south,Italy,Clothing,Cotton T-Shirt,4.0,73.78,0.1,12.32,COD,46,david.wilson641@example.com
+1584.0,08-12-2024,Noah Johnson,Sout,Germany,Electronics,Smartwatch,2.0,233.67,0.05,5.67,Bank Transfer,66,noah.johnson196@example.com
+2117.0,2024-11-22,  JOHN MULLER  ,north,Netherlands,sports,Yoga Mat,1.0,37.66,0.15,11.8,cash on delivery,60,john.muller794@example.com
+2381.0,20-Mar-2024,Ahmed Khan,West,Germany,Sport,Resistance Bands,1.0,101.25,0.0,3.34,PAYPAL,28,ahmed.khan420@example.com
+2287.0,2024/06/11,  John Sharma  ,west,UK,beauty,Face Serum,3.0,15.77,0.0,3.36,Pay Pal,59,john.sharma812@example.com
+1515.0,2024-08-21,Yusuf Muller,west,USA,Clothing,Winter Jacket,1.0,55.56,0.0,5.83,bank transfer,54,yusuf.muller961@example.com
+2166.0,2024/08/13,Chen Ferrari,north,Spain,Toy,Plush Toy,5.0,33.67,0.2,14.33,DEBIT CARD,44,chen.ferrari712@example.com
+1986.0,26-Nov-2024,  Priya Petrov  ,EAST,Netherlands,home & kitchen,Coffee Maker,2.0,,0.15,13.04,PAYPAL,38,priya.petrov608@example.com
+2443.0,2024/11/21,Ahmed Petrov,North,Poland,CLOTHING,Running Shoes,3.0,40.22,0.0,6.97,debit card,25,ahmed.petrov50@example.com
+1707.0,,Maria Clark,NORTH,Netherlands,Electronic,Power Bank,1.0,122.07,0.15,14.52,bank transfer,44,maria.clark135@example.com
+1488.0,2024-06-30,Michael Petrov, East,France,Electronics,Bluetooth Speaker,5.0,131.17,0.2,,Credit Card,37,michael.petrov141@example.com
+1664.0,01-Oct-2024,Isabella Wilson,Centeral,USA,CLOTHING,Cotton T-Shirt,1.0,46.49,0.0,8.38,Cash on Delivery,23,isabella.wilson45@example.com
+2157.0,03-27-2024,Mia Dubois,CENTRAL,France,Home&Kitchen,Cutlery Set,3.0,51.86,0.1,2.36,PAYPAL,48,mia.dubois70@example.com
+2165.0,2024-03-07,AHMED ROSSI,Nort,UK,Toys,Building Blocks,5.0,30.8,0.2,3.01,Credit_Card,35,ahmed.rossi962@example.com
+1274.0,2024/05/06,EMMA ROSSI,Wets,Brazil,Books,History Book,2.0,22.58,0.15,13.3,cash on delivery,70,emma.rossi767@example.com
+1686.0,26/01/2024,Elena Dubois,Centeral,USA,toys,Action Figure,5.0,54.08,0.2,12.85,Debit Card,64,elena.dubois943@example.com
+2144.0,06-05-2024,CARLOS MULLER,Wets,UK,sports,Cycling Helmet,2.0,89.96,0.0,2.7,DEBIT CARD,66,carlos.muller291@example.com
+2270.0,26/12/2024,Carlos Rossi,North,Germany,books,Biography,2.0,14.98,0.0,7.53,bank transfer,38,carlos.rossi565@example.com
+1878.0,02-Jul-2024,Li Rossi,west,Germany,Books,History Book,2.0,27.76,0.15,4.02,paypal,51,li.rossi555@example.com
+2070.0,2024/11/27,Emma Rossi,Wets,UK,Home and Kitchen,Cutlery Set,1.0,130.39,0.0,6.99,COD,63,emma.rossi95@example.com
+2376.0,04-14-2024,Mia Smith,Nort,USA,Sports,Cycling Helmet,4.0,13.65,0.0,6.31,Credit Card,47,mia.smith588@example.com
+1449.0,2024-09-18,Fatima Rossi,WEST,Poland,books,Children's Storybook,4.0,30.58,0.0,14.09,Bank_Transfer,54,fatima.rossi100@example.com
+1412.0,17-Jun-2024,SOPHIE JOHNSON,west,Brazil,Home&Kitchen,Toaster,3.0,90.69,0.1,12.9,CC,24,sophie.johnson783@example.com
+1459.0,2024-02-03,Emma Johnson,south,France,Electronics,USB-C Cable,2.0,249.18,0.0,5.9,Bank Transfer,41,
+1377.0,17/10/2024,Elena Garcia,SOUTH,Poland,Home&Kitchen,Non-stick Pan,2.0,39.92,0.0,8.21,Bank_Transfer,61,elena.garcia218@example.com
+2333.0,08-18-2024,  John Hassan  ,Nort,UK,home & kitchen,Air Fryer,5.0,128.6,0.2,12.39,paypal,64,
+1668.0,19/02/2024,Ahmed Wang,North ,Canada,SPORTS,Football,5.0,10.04,0.2,5.11,Credit_Card,38,ahmed.wang589@example.com
+2265.0,2024/11/24,Mia Khan,Wets,UK,Bookss,Children's Storybook,1.0,19.54,0.0,4.66,COD,40,mia.khan826@example.com
+1150.0,2024-01-15,Elena Hassan, East,USA,books,History Book,5.0,19.45,0.0,6.76,Debit Card,18,elena.hassan777@example.com
+2272.0,2024-04-07,James Martin,Central,Italy,home & kitchen,Cutlery Set,4.0,131.78,0.0,14.72,PAYPAL,23,james.martin106@example.com
+,,,,,,,,,,,,,
+1734.0,2024-09-20,John Ferrari,WEST,Italy,Home and Kitchen,Air Fryer,3.0,132.04,0.05,6.94,Bank Transfer,69,john.ferrari143@example.com
+1219.0,2024-05-02,John Brown,Wets,Netherlands,Sports,Dumbbell Set,2.0,69.68,0.0,6.08,Credit_Card,41,john.brown907@example.com
+1240.0,2024/03/05,YUSUF AHMED,CENTRAL,USA,Electroncis,Noise Cancelling Headphones,2.0,86.43,0.0,7.83,Credit_Card,39,yusuf.ahmed825@example.com
+2378.0,20-Apr-2024,Priya Chen,west,Poland,books,Biography,2.0,,0.2,14.93,Pay Pal,46,priya.chen745@example.com
+1868.0,02-12-2024,Michael Johnson,NORTH,UK,Electronics,Noise Cancelling Headphones,3.0,118.62,0.2,6.07,Bank Transfer,65,michael.johnson334@example.com
+1726.0,2024/12/18,Michael Khan,SOUTH,France,CLOTHING,Denim Jeans,3.0,54.67,0.2,7.87,cash on delivery,60,michael.khan617@example.com
+1193.0,2024-06-15,Noah Ferrari,South,Brazil,Electronics,Bluetooth Speaker,3.0,112.56,0.2,4.05,Credit Card,18,noah.ferrari92@example.com
+1793.0,2024-06-03,Isabella Rossi,south,Netherlands,home & kitchen,Vacuum Cleaner,1.0,$116.46,0.2,6.66,Credit_Card,24,isabella.rossi50@example.com
+1192.0,2024/08/22,  Noah Brown  ,Sout,Germany,Home & Kitchen,Coffee Maker,2.0,125.8,0.1,12.39,Pay Pal,39,noah.brown756@example.com
+1971.0,11-27-2024,Emma Garcia,North ,Germany,Electronic,Wireless Mouse,1.0,188.17,0.15,4.99,PayPal,,emma.garcia691@example.com
+1998.0,2024/06/15,Anna Johnson,EAST,Italy,Books,Cookbook,5.0,9.95,0.1,9.29,Bank Transfer,43,anna.johnson862@example.com
+2414.0,23/10/2024,Chen Ferrari,north,Netherlands,Home&Kitchen,Non-stick Pan,2.0,,0.0,7.38,DEBIT CARD,50,chen.ferrari347@example.com
+1963.0,07-16-2024,  Isabella Johnson  ,EAST,Italy,Cloths,Wool Sweater,3.0,26.98,0.0,5.02,Bank Transfer,54,isabella.johnson64@example.com
+1645.0,03-Apr-2024,Chen Hassan,Central,Italy,beauty,Moisturizer,4.0,28.51,0.0,14.05,Bank_Transfer,21,chen.hassan579@example.com
+1360.0,02-27-2024,Laura Petrov,Sout,Italy,beauty,Hair Dryer,4.0,35.9,0.2,7.32,debit card,61,laura.petrov401@example.com
+2174.0,,James Clark,Wets,UK,beauty,Moisturizer,1.0,49.83,0.2,12.05,DEBIT CARD,18,james.clark923@example.com
+2480.0,12/01/2024,ANNA GARCIA,Sout,Canada,books,History Book,2.0,15.07,0.05,3.52,Bank Transfer,55,anna.garcia755@example.com
+1017.0,21/12/2024,Ahmed Wilson,West,UK,Toy,Action Figure,1.0,51.94,0.1,12.4,Bank Transfer,35,ahmed.wilson30@example.com
+1334.0,2024-06-05,EMMA SMITH,east,France,Beauty,Hair Dryer,2.0,23.65,0.0,13.96,Pay Pal,61,emma.smith824@example.com
+2230.0,12-Jan-2024,James Rossi,NORTH,Spain,Electronics,Noise Cancelling Headphones,1.0,101.85,0.1,8.32,COD,28,james.rossi576@example.com
+1583.0,2024-11-03,Li Khan,Centeral,France,Sports,Dumbbell Set,3.0,84.91,0.0,12.63,credit card,18,li.khan683@example.com
+2448.0,2024/07/07,YUSUF BROWN,Wets,USA,electronics,Webcam,1.0,136.39,0.0,13.87,Debit Card,44,yusuf.brown848@example.com
+2121.0,10-14-2024,YUSUF SHARMA,North,Spain,electronics,Smartwatch,3.0,98.24,0.0,12.95,Bank Transfer,46,yusuf.sharma407@example.com
+1840.0,18-Sep-2024,Fatima Sharma,South,Germany,clothing,Running Shoes,5.0,68.31,0.1,3.48,Bank Transfer,42,fatima.sharma229@example.com
+1628.0,19/02/2024,Li Brown,North,Spain,sports,Resistance Bands,2.0,114.37,0.0,11.25,Bank_Transfer,44,li.brown412@example.com
+2418.0,03/02/2024,NOAH CLARK,WEST,France,BEAUTY,Moisturizer,3.0,23.49,0.2,8.59,debit card,46,noah.clark508@example.com
+1324.0,2024/02/22,Mia Khan,WEST,Italy,Electronics,Webcam,4.0,$79.49,0.1,14.84,Debit Card,43,mia.khan547@example.com
+1825.0,11-07-2024,Ali Wilson,SOUTH,Spain,CLOTHING,Wool Sweater,3.0,11.9,0.05,8.03,Credit Card,47,ali.wilson177@example.com
+2250.0,2024/12/15,Elena Brown,SOUTH,Spain,Home&Kitchen,Toaster,4.0,75.09,0.0,11.33,credit card,54,elena.brown736@example.com
+1632.0,18/05/2024,David Ferrari,central,Netherlands,toys,Plush Toy,5.0,46.6,0.1,14.91,COD,42,david.ferrari904@example.com
+2057.0,2024/12/21,John Hassan,WEST,France,Toy,RC Car,1.0,34.2,0.0,5.31,debit card,31,john.hassan887@example.com
+2200.0,2024/02/29,  Ahmed Muller  ,West,Canada,BEAUTY,Shampoo,4.0,5.05,0.15,4.79,Credit Card,,ahmed.muller935@example.com
+1779.0,2024/09/09,Ahmed Dubois,West,Spain,Sports,Yoga Mat,1.0,12.33,0.1,14.99,CC,56,ahmed.dubois299@example.com
+2297.0,2024-05-15,John Wilson,East,Canada,Clothing,Denim Jeans,-3.0,88.44,0.0,3.47,Bank Transfer,52,john.wilson93@example.com
+1940.0,2024/02/20,Priya Clark,South,Italy,electronics,Power Bank,-1.0,171.7,0.2,9.61,debit card,67,priya.clark642@example.com
+1856.0,18-Jun-2024,Maria Muller,SOUTH,Poland,home & kitchen,Air Fryer,4.0,24.63,0.2,9.27,Bank Transfer,38,
+1438.0,2024-12-24,Ahmed Ahmed,south,Netherlands,SPORTS,Cycling Helmet,4.0,90.37,0.0,2.8,CC,66,ahmed.ahmed82@example.com
+1120.0,2024/04/02,MICHAEL ROSSI,Sout,Poland,Electronic,Webcam,1.0,168.92,0.1,8.8,Credit_Card,60,michael.rossi494@example.com
+2078.0,11/12/2024,Omar Garcia,North,Germany,TOYS,Plush Toy,4.0,58.43,0.05,13.3,paypal,41,omar.garcia193@example.com
+2035.0,2024-03-17,Olivia Brown,South,Canada,CLOTHING,Cotton T-Shirt,3.0,28.39,0.1,5.52,PayPal,68,olivia.brown931@example.com
+2187.0,2024/07/03,Laura Martin,central,Canada,Clothing,Wool Sweater,5.0,58.27,0.0,12.87,debit card,45,laura.martin330@example.com
+1791.0,11/12/2024,Anna Dubois,North,Spain,electronics,Noise Cancelling Headphones,1.0,95.37,0.05,4.26,Bank Transfer,28,anna.dubois378@example.com
+1342.0,23/06/2024,Olivia Chen,Centeral,Canada,clothing,Baseball Cap,1.0,79.92,0.0,4.91,debit card,63,olivia.chen894@example.com
+1816.0,12-23-2024,Isabella Rossi,North ,UK,ELECTRONICS,Laptop Stand,4.0,35.8,0.15,7.58,cash on delivery,67,isabella.rossi715@example.com
+1003.0,24-Aug-2024,Lucas Ferrari,north,Germany,Toy,RC Car,1.0,55.3,0.1,9.01,Bank_Transfer,43,lucas.ferrari142@example.com
+1230.0,27/11/2024,Omar Wilson,central,Italy,beauty,Moisturizer,2.0,61.74,0.0,8.67,paypal,49,omar.wilson663@example.com
+2145.0,20/05/2024,Yusuf Chen,East,Poland,Clothing,Baseball Cap,5.0,85.33,0.0,2.05,PayPal,19,yusuf.chen13@example.com
+1775.0,2024/12/08,Li Sharma,Centeral,Brazil,Sports,Tennis Racket,1.0,52.09,0.05,12.48,Bank Transfer,48,li.sharma794@example.com
+1077.0,2024-06-16,Laura Hassan,Wets,USA,BEAUTY,Perfume,1.0,33.5,0.0,2.07,debit card,24,laura.hassan192@example.com
+2412.0,09/12/2024,Priya Rossi,West,Poland,CLOTHING,Cotton T-Shirt,5.0,44.71,0.0,9.66,CREDIT CARD,,
+1901.0,01-Sep-2024,LI WANG,Centeral,Netherlands,CLOTHING,Winter Jacket,3.0,37.31,0.0,14.26,PayPal,56,li.wang980@example.com
+2232.0,27/10/2024,DANIEL CLARK,Wets,France,sports,Resistance Bands,-4.0,86.47,0.0,5.82,Credit_Card,61,daniel.clark507@example.com
+1372.0,12-10-2024,Carlos Clark,Nort,Netherlands,Toys,Building Blocks,2.0,15.93,0.2,14.23,cash on delivery,25,carlos.clark582@example.com
+1181.0,2024-11-21,Emma Muller,Centeral,UK,Cloths,Winter Jacket,5.0,83.48,0.2,3.66,DEBIT CARD,,emma.muller574@example.com
+2454.0,04-05-2024,Anna Ferrari,west,Spain,Electronics,Webcam,3.0,247.02,0.2,3.49,Credit_Card,41,anna.ferrari107@example.com
+1092.0,2024-02-07,John Dubois,WEST,Canada,beauty,Hair Dryer,4.0,43.35,0.15,11.92,CREDIT CARD,62,john.dubois977@example.com
+1942.0,07-30-2024,OLIVIA WILSON,North ,Canada,electronics,Wireless Mouse,4.0,34.18,0.0,4.02,Credit_Card,56,olivia.wilson519@example.com
+1578.0,2024-05-23,Omar Chen,central,USA,BEAUTY,Perfume,2.0,74.84,0.1,10.34,Credit Card,25,
+1979.0,2024-01-14,Sophie Chen,central,Netherlands,BEAUTY,Lipstick Set,4.0,15.21,0.2,8.05,DEBIT CARD,34,sophie.chen888@example.com
+1820.0,10-Sep-2024,Isabella Ahmed,Central,Italy,Electronics,Noise Cancelling Headphones,1.0,40.7,0.2,6.58,CC,52,isabella.ahmed664@example.com
+2116.0,04/03/2024,Mia Khan,north,Spain,CLOTHING,Winter Jacket,2.0,81.06,0.0,6.1,paypal,25,mia.khan345@example.com
+2134.0,24/01/2024,Sophie Khan,WEST,UK,Electroncis,Smartwatch,4.0,140.98,0.2,2.57,bank transfer,42,sophie.khan285@example.com
+2313.0,2024-03-07,Li Sharma,east,Spain,Home and Kitchen,Vacuum Cleaner,2.0,$23.18,0.0,7.0,Bank_Transfer,58,li.sharma25@example.com
+2304.0,21-Nov-2024,Omar Chen,North ,Canada,Books,Children's Storybook,5.0,23.08,0.2,13.45,credit card,39,omar.chen511@example.com
+1063.0,2024/04/13,Isabella Dubois,central,UK,Electroncis,Laptop Stand,2.0,112.13,0.05,8.21,debit card,36,isabella.dubois930@example.com
+1590.0,24-Aug-2024,Daniel Rossi,North,Italy,toys,Plush Toy,-5.0,41.31,0.0,8.79,CREDIT CARD,54,daniel.rossi109@example.com
+1887.0,21/12/2024,Li Ferrari,East,Canada,beauty,Lipstick Set,3.0,34.12,0.2,2.51,Credit_Card,47,li.ferrari662@example.com
+1969.0,21-Sep-2024,  Priya Sharma  ,South,Netherlands,CLOTHING,Baseball Cap,5.0,21.55,0.0,5.1,Debit Card,43,priya.sharma87@example.com
+2143.0,2024-01-25,John Muller,West,Brazil,BEAUTY,Moisturizer,3.0,76.63,0.2,6.75,CREDIT CARD,40,john.muller392@example.com
+1786.0,10-01-2024,Anna Chen,CENTRAL,Germany,Electronics,Wireless Mouse,5.0,$157.25,0.2,6.09,Bank Transfer,28,anna.chen544@example.com
+2169.0,06-Dec-2024,Mia Chen,CENTRAL,Spain,Electronic,Laptop Stand,5.0,89.99,0.05,4.16,Bank Transfer,39,mia.chen888@example.com
+1312.0,2024-10-14,Li Ibrahim,north,Netherlands,Toys,RC Car,4.0,57.78,0.0,6.12,Bank Transfer,62,li.ibrahim118@example.com
+2224.0,31/10/2024,Anna Johnson,CENTRAL,Germany,clothing,Baseball Cap,3.0,41.67,0.1,14.16,Credit_Card,30,anna.johnson536@example.com
+1302.0,,John Wang,north,USA,Home&Kitchen,Air Fryer,2.0,88.38,0.2,,PayPal,32,john.wang151@example.com
+1690.0,16/01/2024,NOAH FERRARI,east,Netherlands,Clothing,Cotton T-Shirt,4.0,46.05,0.2,2.51,Credit Card,36,noah.ferrari214@example.com
+1813.0,14/04/2024,Chen Chen,North ,USA,Electroncis,Power Bank,4.0,207.28,0.2,4.02,Credit_Card,62,chen.chen674@example.com
+1237.0,2024-08-22,Mia Rossi,Central,Canada,Electronics,Laptop Stand,3.0,83.65,0.05,14.61,credit card,69,mia.rossi294@example.com
+2335.0,2024/06/16,LUCAS WILSON,Wets,Brazil,BEAUTY,Lipstick Set,4.0,42.68,0.2,5.55,bank transfer,66,lucas.wilson605@example.com
+1500.0,2024/12/12,Noah Clark,south,Poland,Home&Kitchen,Blender,3.0,119.19,0.0,12.36,credit card,65,noah.clark973@example.com
+2262.0,09-26-2024,Omar Dubois,East,Poland,BEAUTY,Shampoo,1.0,56.32,0.15,6.04,Debit Card,65,omar.dubois556@example.com
+1795.0,05-26-2024,Fatima Muller,Wets,Poland,Books,Self-Help Guide,3.0,33.35,0.15,13.86,bank transfer,45,fatima.muller729@example.com
+2163.0,09/01/2024,Mia Clark,east,Germany,Clothing,Winter Jacket,2.0,72.34,0.1,5.79,Bank Transfer,32,mia.clark517@example.com
+1991.0,16/02/2024,YUSUF IBRAHIM,central,Netherlands,Clothing,Wool Sweater,3.0,17.08,0.0,11.2,Bank_Transfer,34,yusuf.ibrahim820@example.com
+2045.0,15-Jan-2024,Laura Ferrari,NORTH,Canada,Beauty,Perfume,3.0,31.22,0.0,9.45,CC,33,laura.ferrari773@example.com
+1935.0,2024/06/02,Lucas Clark,CENTRAL,Canada,Electronics,Laptop Stand,4.0,20.96,0.15,8.25,DEBIT CARD,30,lucas.clark836@example.com
+1388.0,2024-11-24,Elena Rossi,North,Germany,beauty,Moisturizer,4.0,,0.05,12.76,Bank_Transfer,67,elena.rossi410@example.com
+1391.0,25/11/2024,Chen Petrov,west,Canada,Home&Kitchen,Vacuum Cleaner,1.0,42.87,0.1,13.87,Cash on Delivery,65,
+1744.0,2024/10/07,Isabella Khan,EAST,Canada,books,Self-Help Guide,-1.0,32.29,0.15,13.9,Debit Card,70,isabella.khan653@example.com
+1353.0,30/05/2024,Ali Johnson,north,Poland,beauty,Lipstick Set,1.0,38.67,0.1,5.18,COD,26,ali.johnson815@example.com
+1236.0,31-Jul-2024,  FATIMA FERRARI  ,EAST,USA,Electroncis,Wireless Mouse,1.0,41.78,0.0,13.09,COD,24,fatima.ferrari949@example.com
+2296.0,2024/12/26,Daniel Wang,South,Poland,BOOKS,Fiction Novel,1.0,31.61,0.0,13.9,Bank Transfer,65,daniel.wang862@example.com
+1481.0,2024/11/25,Yusuf Ahmed,east,Netherlands,Electronics,Wireless Mouse,1.0,203.85,0.15,14.57,DEBIT CARD,62,yusuf.ahmed891@example.com
+1568.0,04-27-2024,YUSUF SMITH,North ,France,beauty,Perfume,4.0,25.91,0.0,12.74,cash on delivery,62,yusuf.smith618@example.com
+2280.0,2024/11/19,Mia Martin,South,Italy,Beauty,Perfume,1.0,73.12,0.0,5.41,Pay Pal,34,mia.martin354@example.com
+2474.0,02-Jan-2024,Yusuf Dubois,West,USA,Sport,Dumbbell Set,2.0,28.07,0.0,6.68,CREDIT CARD,61,yusuf.dubois745@example.com
+2190.0,27/05/2024,Daniel Ahmed,Wets,Canada,Clothing,Winter Jacket,1.0,51.69,0.0,13.17,cash on delivery,20,daniel.ahmed431@example.com
+1121.0,12-Dec-2024,ISABELLA ROSSI,Sout,Poland,Toys,Board Game,3.0,17.92,0.2,8.48,Bank_Transfer,,isabella.rossi414@example.com
+2310.0,16-Apr-2024,Sophie Clark,EAST,Spain,Electronic,Wireless Mouse,1.0,69.67,0.2,8.65,paypal,51,sophie.clark60@example.com
+2025.0,09/07/2024,JAMES SHARMA,CENTRAL,Italy,Beauty,Shampoo,5.0,70.7,0.05,3.23,DEBIT CARD,21,james.sharma937@example.com
+1927.0,19-Feb-2024,Fatima Ibrahim,North,Germany,SPORTS,Dumbbell Set,3.0,63.07,0.05,6.08,Bank Transfer,50,fatima.ibrahim710@example.com
+1516.0,2024-11-14,Omar Muller,West,Poland,electronics,Noise Cancelling Headphones,5.0,185.23,0.1,11.84,Debit Card,40,omar.muller909@example.com
+1224.0,03-Apr-2024,  NOAH BROWN  ,central,France,books,Self-Help Guide,2.0,5.42,0.05,12.75,paypal,30,noah.brown833@example.com
+2123.0,2024/06/05,Michael Rossi,Central,USA,home & kitchen,Toaster,1.0,131.53,0.0,13.73,Cash on Delivery,43,michael.rossi937@example.com
+1614.0,2024/09/25,Noah Petrov, East,Netherlands,Cloths,Baseball Cap,3.0,33.37,0.1,9.66,PAYPAL,35,noah.petrov292@example.com
+1844.0,09-Feb-2024,Michael Ahmed,Nort,UK,toys,Board Game,1.0,46.49,0.0,8.19,DEBIT CARD,36,michael.ahmed796@example.com
+1053.0,18/01/2024,Ali Johnson,North ,USA,beauty,Lipstick Set,4.0,23.72,0.1,3.53,Bank Transfer,57,ali.johnson939@example.com
+2400.0,09-20-2024,Olivia Rossi,Centeral,USA,Electronics,Noise Cancelling Headphones,5.0,33.88,0.2,3.85,Bank Transfer,61,olivia.rossi959@example.com
+1486.0,02/01/2024,Ali Dubois,WEST,France,Home&Kitchen,Cutlery Set,1.0,,0.1,12.46,Credit Card,28,ali.dubois165@example.com
+2452.0,2024-06-28,Fatima Dubois,central,Netherlands,CLOTHING,Wool Sweater,1.0,49.9,0.0,11.15,PayPal,69,fatima.dubois764@example.com
+1819.0,2024/08/15,Chen Smith,Wets,France,BOOKS,Cookbook,2.0,22.51,0.0,3.76,bank transfer,47,chen.smith331@example.com
+1156.0,13/07/2024,Mia Johnson,North ,Netherlands,Electronic,USB-C Cable,5.0,$111.3,0.0,3.28,Bank_Transfer,49,mia.johnson719@example.com
+1601.0,30/07/2024,Laura Brown,North,Canada,Sports,Tennis Racket,5.0,49.26,0.0,12.6,Pay Pal,50,laura.brown266@example.com
+2219.0,10-Aug-2024,Isabella Petrov,South,Poland,beauty,Perfume,5.0,64.97,0.0,2.08,COD,53,isabella.petrov806@example.com
+1249.0,05/01/2024,Daniel Hassan,North ,Germany,Toy,Plush Toy,1.0,43.34,0.05,2.12,DEBIT CARD,63,daniel.hassan93@example.com
+1762.0,2024/05/17,  AHMED MARTIN  ,south,France,Home & Kitchen,Vacuum Cleaner,5.0,135.32,0.0,11.17,Cash on Delivery,62,ahmed.martin461@example.com
+2388.0,17-Sep-2024,Omar Khan,Centeral,Germany,Home and Kitchen,Coffee Maker,5.0,149.5,0.05,12.41,Debit Card,66,omar.khan812@example.com
+1543.0,14-Jul-2024,Carlos Garcia,west,Italy,BEAUTY,Perfume,2.0,37.36,0.15,12.55,credit card,66,carlos.garcia181@example.com
+1794.0,02/05/2024,Mia Brown,Central,Germany,Electronics,USB-C Cable,5.0,116.12,0.0,14.61,Bank_Transfer,57,mia.brown147@example.com
+2107.0,2024/01/13,Maria Muller,Nort,Canada,Home&Kitchen,Toaster,2.0,$92.48,0.0,10.64,PAYPAL,37,maria.muller45@example.com
+1629.0,2024-01-05,Li Chen,Nort,Spain,books,Biography,1.0,12.34,0.15,14.48,debit card,65,li.chen764@example.com
+1151.0,06-25-2024,John Hassan,Nort,Spain,Sports,Cycling Helmet,3.0,88.07,0.1,11.94,debit card,59,john.hassan829@example.com
+1292.0,2024/11/25,Maria Martin,NORTH,Germany,SPORTS,Football,3.0,8.99,0.05,2.09,Debit Card,48,maria.martin307@example.com
+1382.0,2024/09/25,Ahmed Petrov,Nort,Canada,Books,Self-Help Guide,3.0,18.0,0.0,14.93,Cash on Delivery,62,ahmed.petrov384@example.com
+1687.0,01/08/2024,Anna Ahmed,Centeral,Brazil,Electronics,Noise Cancelling Headphones,5.0,137.98,0.0,10.93,Cash on Delivery,48,anna.ahmed429@example.com
+1898.0,2024/07/07,  Noah Hassan  ,SOUTH,Brazil,Home&Kitchen,Vacuum Cleaner,1.0,61.63,0.15,6.97,bank transfer,52,noah.hassan780@example.com
+1855.0,25/05/2024,Michael Rossi,CENTRAL,Germany,TOYS,RC Car,1.0,23.87,0.0,13.72,Bank Transfer,48,michael.rossi550@example.com
+2072.0,27/01/2024,David Hassan,Nort,France,CLOTHING,Running Shoes,3.0,87.09,0.0,10.79,Bank_Transfer,70,david.hassan810@example.com
+1927.0,19-Feb-2024,Fatima Ibrahim,North,Germany,SPORTS,Dumbbell Set,3.0,63.07,0.05,6.08,Bank Transfer,50,fatima.ibrahim710@example.com
+2160.0,24/06/2024,Carlos Ibrahim,east,Canada,Bookss,Fiction Novel,3.0,6.76,0.0,3.73,PayPal,34,carlos.ibrahim639@example.com
+2390.0,2024-06-23,Priya Chen,central,France,Home&Kitchen,Non-stick Pan,3.0,81.87,0.1,6.33,Bank Transfer,38,priya.chen704@example.com
+1892.0,24/12/2024,Emma Petrov,North ,France,BEAUTY,Moisturizer,3.0,30.36,0.15,9.71,Bank_Transfer,37,emma.petrov550@example.com
+2411.0,2024/06/16,Priya Brown,North ,Canada,TOYS,Puzzle 1000pc,5.0,10.72,0.0,13.57,Debit Card,50,priya.brown39@example.com
+1616.0,09-22-2024,Lucas Wilson,central,USA,Electronics,Wireless Mouse,3.0,116.72,0.0,3.39,Pay Pal,39,lucas.wilson886@example.com
+1155.0,11-26-2024,LAURA AHMED,SOUTH,Germany,Home&Kitchen,Cutlery Set,3.0,88.39,0.1,4.02,DEBIT CARD,41,laura.ahmed795@example.com
+2127.0,2024/03/07,Fatima Dubois,CENTRAL,Germany,toys,Plush Toy,4.0,$27.66,0.0,4.25,Bank Transfer,28,fatima.dubois125@example.com
+1323.0,2024-03-26,Sophie Clark,CENTRAL,Netherlands,electronics,Smartwatch,4.0,$99.07,0.05,9.38,PayPal,42,sophie.clark218@example.com
+2175.0,02/01/2024,  Fatima Khan  ,East,USA,Bookss,Cookbook,5.0,8.38,0.0,5.44,cash on delivery,27,fatima.khan871@example.com
+1083.0,24/08/2024,Lucas Rossi,West,Brazil,Toy,Action Figure,4.0,10.6,0.05,3.48,Bank_Transfer,58,lucas.rossi398@example.com
+1513.0,2024-10-19,Omar Wilson,south,Canada,TOYS,Plush Toy,1.0,23.84,0.15,13.62,credit card,32,omar.wilson630@example.com
+2159.0,10/02/2024,Carlos Brown,Wets,USA,Electronics,USB-C Cable,5.0,19.27,0.0,11.09,COD,66,carlos.brown975@example.com
+1930.0,2024/05/12,Isabella Ferrari,north,Poland,Clothing,Winter Jacket,3.0,77.01,0.0,12.24,Pay Pal,18,isabella.ferrari26@example.com
+2243.0,2024-09-10,Priya Johnson,Central,UK,Electroncis,Smartwatch,1.0,232.87,0.15,14.12,paypal,67,
+1011.0,17-Feb-2024,Maria Smith,east,Poland,Sport,Cycling Helmet,1.0,$12.04,0.2,,Debit Card,61,maria.smith106@example.com
+1832.0,2024-02-13,Carlos Clark,NORTH,Germany,Home & Kitchen,Toaster,4.0,60.86,0.1,3.08,cash on delivery,32,carlos.clark160@example.com
+1033.0,05-31-2024,Carlos Ahmed,EAST,USA,CLOTHING,Baseball Cap,3.0,19.21,0.2,9.25,Bank Transfer,34,carlos.ahmed466@example.com
+1414.0,11-21-2024,Carlos Ahmed, East,Italy,Beauty,Perfume,1.0,67.15,0.05,10.31,PAYPAL,63,carlos.ahmed346@example.com
+1581.0,2024/10/14,EMMA ROSSI,SOUTH,Poland,clothing,Winter Jacket,2.0,78.96,0.0,13.58,Cash on Delivery,53,emma.rossi182@example.com
+2247.0,05/04/2024,Li Chen,Wets,Brazil,Sport,Tennis Racket,4.0,,0.0,8.62,Bank_Transfer,29,li.chen812@example.com
+2445.0,2024/06/18,  Laura Johnson  ,south,Netherlands,SPORTS,Resistance Bands,5.0,117.44,0.2,10.14,Bank_Transfer,36,laura.johnson874@example.com
+1615.0,18-May-2024,Chen Ferrari,CENTRAL,Canada,Home&Kitchen,Toaster,2.0,,0.2,9.42,PayPal,48,chen.ferrari491@example.com
+2046.0,23/02/2024,James Ahmed,Centeral,USA,Home&Kitchen,Vacuum Cleaner,5.0,63.72,0.0,9.6,Cash on Delivery,53,james.ahmed819@example.com
+2015.0,26-Nov-2024,Lucas Smith,North ,Canada,TOYS,Plush Toy,1.0,26.24,0.15,12.82,debit card,60,lucas.smith811@example.com
+1090.0,2024-07-15,Li Wang,Sout,USA,sports,Yoga Mat,5.0,31.86,0.0,3.82,bank transfer,45,li.wang144@example.com
+2338.0,01-23-2024,Ahmed Wilson,NORTH,USA,Toys,Board Game,4.0,17.1,0.0,9.75,bank transfer,44,
+1602.0,14-Dec-2024,Omar Ahmed,North ,Netherlands,BEAUTY,Shampoo,2.0,35.51,0.2,2.61,Debit Card,70,omar.ahmed550@example.com
+1134.0,2024/07/26,Maria Ferrari,Centeral,USA,clothing,Baseball Cap,5.0,47.18,0.0,11.84,paypal,54,maria.ferrari676@example.com
+1556.0,24-Oct-2024,Lucas Garcia, East,Netherlands,SPORTS,Cycling Helmet,4.0,9.3,0.2,5.16,DEBIT CARD,52,lucas.garcia515@example.com
+2032.0,2024/12/06,Yusuf Rossi,Wets,USA,clothing,Summer Dress,5.0,41.24,0.0,8.82,Credit_Card,36,yusuf.rossi385@example.com
+2191.0,02-May-2024,Lucas Smith,East,Netherlands,Electronics,Laptop Stand,2.0,112.6,0.0,3.06,Bank_Transfer,46,lucas.smith914@example.com
+1321.0,2024-06-01,Emma Clark,NORTH,Italy,Home & Kitchen,Coffee Maker,5.0,18.99,0.0,3.8,PAYPAL,35,emma.clark977@example.com
+2341.0,05-17-2024,Lucas Sharma,Central,France,electronics,Smartwatch,4.0,29.29,0.0,13.05,PayPal,65,lucas.sharma736@example.com
+2318.0,12-Jan-2024,Ahmed Hassan, East,Poland,Toy,Puzzle 1000pc,1.0,37.12,0.05,3.3,debit card,42,ahmed.hassan290@example.com
+1635.0,2024/10/23,Isabella Ibrahim,north,Netherlands,CLOTHING,Wool Sweater,4.0,38.31,0.0,6.24,Bank_Transfer,,isabella.ibrahim456@example.com
+1553.0,2024-12-06,EMMA DUBOIS,Central,UK,CLOTHING,Denim Jeans,1.0,$11.79,0.0,14.62,debit card,52,emma.dubois777@example.com
+2056.0,2024/07/25,JAMES HASSAN,Central,USA,sports,Resistance Bands,4.0,63.1,0.0,11.1,Pay Pal,44,
+2184.0,2024-02-04,James Hassan,Wets,Poland,beauty,Shampoo,4.0,51.31,0.0,12.48,PAYPAL,67,james.hassan114@example.com
+1797.0,11-Apr-2024,Michael Clark,WEST,Canada,clothing,Running Shoes,1.0,58.5,0.2,8.99,paypal,62,michael.clark213@example.com
+2267.0,2024/10/07,Omar Petrov,central,USA,BEAUTY,Face Serum,1.0,37.86,0.1,2.87,Debit Card,36,omar.petrov881@example.com
+2298.0,2024-09-24,John Brown,WEST,Netherlands,Clothing,Cotton T-Shirt,5.0,62.0,0.1,12.66,Debit Card,25,john.brown287@example.com
+1175.0,2024-06-30,Sophie Smith,central,Brazil,sports,Cycling Helmet,1.0,11.54,0.0,8.83,Debit Card,67,sophie.smith95@example.com
+1767.0,02-Jun-2024,David Khan,West,Italy,beauty,Moisturizer,2.0,43.78,0.0,5.76,Debit Card,46,david.khan446@example.com
+1246.0,11-10-2024,Daniel Garcia,Sout,Italy,Clothing,Cotton T-Shirt,2.0,28.92,0.0,7.3,CREDIT CARD,53,daniel.garcia692@example.com
+2081.0,2024-08-17,  Anna Wang  , East,Germany,electronics,Smartwatch,5.0,226.15,0.2,9.01,Credit_Card,42,
+2317.0,2024/10/09,Yusuf Sharma,West,France,Books,Biography,4.0,16.52,0.0,9.24,cash on delivery,,yusuf.sharma247@example.com
+1146.0,07/01/2024,Li Petrov,SOUTH,UK,Cloths,Winter Jacket,2.0,66.06,0.0,11.37,cash on delivery,42,li.petrov820@example.com
+1091.0,2024-11-26,Mia Rossi,NORTH,UK,home & kitchen,Toaster,4.0,143.88,0.0,14.14,cash on delivery,41,mia.rossi177@example.com
+1683.0,08-Oct-2024,Priya Brown,CENTRAL,UK,Clothing,Cotton T-Shirt,1.0,80.44,0.05,13.12,Bank Transfer,53,priya.brown763@example.com
+1311.0,29-Dec-2024,Omar Dubois,South,Brazil,Home and Kitchen,Air Fryer,3.0,32.41,0.0,13.41,CC,59,omar.dubois810@example.com
+1094.0,11-Sep-2024,Maria Hassan,SOUTH,France,Toys,Puzzle 1000pc,-5.0,$14.84,0.15,11.63,Debit Card,44,maria.hassan328@example.com
+2193.0,2024-01-06,Fatima Wang,Centeral,UK,Home & Kitchen,Air Fryer,5.0,15.6,0.15,6.59,Bank_Transfer,64,fatima.wang785@example.com
+1925.0,24/07/2024,David Khan,west,Brazil,Books,Biography,1.0,26.11,0.15,4.6,cash on delivery,24,david.khan165@example.com
+2284.0,05-Mar-2024,Olivia Wilson,CENTRAL,Canada,Beauty,Moisturizer,3.0,48.77,0.2,2.95,DEBIT CARD,49,olivia.wilson888@example.com
+2036.0,02-08-2024,Isabella Hassan,Sout,Poland,sports,Resistance Bands,3.0,67.46,0.15,8.72,Credit Card,69,isabella.hassan393@example.com
+1244.0,18-Aug-2024,OLIVIA PETROV,Centeral,Netherlands,CLOTHING,Winter Jacket,5.0,45.45,0.15,3.61,PayPal,54,olivia.petrov769@example.com
+2112.0,07-02-2024,Ali Brown,Nort,Canada,BEAUTY,Perfume,4.0,74.53,0.2,3.38,Credit_Card,67,
+1215.0,28-Aug-2024,CARLOS CHEN,Centeral,Brazil,beauty,Lipstick Set,1.0,7.02,0.0,7.36,paypal,33,carlos.chen607@example.com
+1999.0,15/03/2024,Maria Dubois,WEST,Canada,CLOTHING,Baseball Cap,3.0,85.5,0.0,13.57,bank transfer,20,maria.dubois367@example.com
+1854.0,2024-12-24,JAMES CLARK,Centeral,France,electronics,Noise Cancelling Headphones,4.0,107.16,0.15,3.25,debit card,54,james.clark700@example.com
+1426.0,22-Dec-2024,DANIEL BROWN,Sout,France,ELECTRONICS,USB-C Cable,3.0,183.03,0.0,14.35,Bank Transfer,26,daniel.brown37@example.com
+2336.0,2024/12/05,Li Hassan,North ,USA,Home&Kitchen,Non-stick Pan,1.0,66.66,0.0,13.84,Pay Pal,49,li.hassan391@example.com
+1227.0,05-23-2024,Yusuf Dubois,EAST,Netherlands,TOYS,Plush Toy,4.0,$13.17,0.15,8.07,Bank Transfer,46,yusuf.dubois727@example.com
+2432.0,16/09/2024,  John Clark  ,Sout,Italy,ELECTRONICS,Power Bank,5.0,113.41,0.0,14.34,CREDIT CARD,58,john.clark527@example.com
+1001.0,2024-11-23,Sophie Brown,Central,Brazil,Home & Kitchen,Non-stick Pan,2.0,111.66,0.0,11.08,paypal,66,sophie.brown95@example.com
+1402.0,2024/07/13,Ahmed Rossi,Central,USA,Beauty,Perfume,5.0,,0.05,12.44,CREDIT CARD,41,ahmed.rossi857@example.com
+2104.0,2024-12-26,James Hassan,Sout,UK,Home and Kitchen,Toaster,-5.0,48.99,0.2,11.13,Bank Transfer,63,james.hassan979@example.com
+1085.0,2024-07-02,Fatima Sharma,Wets,Poland,Home&Kitchen,Vacuum Cleaner,2.0,54.43,0.1,8.64,DEBIT CARD,70,fatima.sharma556@example.com
+1163.0,,Daniel Wang,east,Canada,Cloths,Wool Sweater,4.0,65.61,0.15,10.03,Credit Card,42,daniel.wang679@example.com
+1115.0,2024/03/27,Omar Khan,Wets,Netherlands,Bookss,Fiction Novel,1.0,5.12,0.0,6.06,COD,37,
+1671.0,2024-07-22,Maria Martin, East,Netherlands,Electronics,USB-C Cable,5.0,48.68,0.15,7.55,PayPal,59,maria.martin970@example.com
+2161.0,2024-09-23,Isabella Ahmed,north,UK,Electronic,Wireless Mouse,1.0,156.07,0.05,4.08,credit card,23,isabella.ahmed102@example.com
+1890.0,12-21-2024,John Ahmed,North,Poland,Beauty,Lipstick Set,4.0,78.07,0.15,8.12,DEBIT CARD,67,john.ahmed145@example.com
+1626.0,09/06/2024,Laura Hassan,Sout,Netherlands,sports,Dumbbell Set,5.0,,0.0,13.52,credit card,69,laura.hassan29@example.com
+2488.0,2024/07/29,John Rossi,South,USA,ELECTRONICS,USB-C Cable,4.0,119.39,0.2,5.03,Credit_Card,51,john.rossi41@example.com
+1953.0,17/06/2024,Elena Chen,Wets,Canada,sports,Tennis Racket,1.0,116.57,0.1,2.09,Bank Transfer,52,elena.chen819@example.com
+1808.0,17-May-2024,  Omar Rossi  ,South,USA,beauty,Shampoo,2.0,65.83,0.15,2.8,cash on delivery,37,omar.rossi992@example.com
+1259.0,2024-10-25,Fatima Martin, East,Netherlands,SPORTS,Football,5.0,33.78,0.0,12.46,Bank Transfer,29,fatima.martin272@example.com
+1625.0,26-Nov-2024,  Fatima Ahmed  ,central,UK,BOOKS,Self-Help Guide,4.0,5.35,0.0,13.18,Bank_Transfer,61,fatima.ahmed627@example.com
+1827.0,12-Mar-2024,Ali Brown,CENTRAL,UK,Electronics,Bluetooth Speaker,2.0,97.86,0.15,6.94,Debit Card,62,ali.brown373@example.com
+1235.0,03-23-2024,Omar Johnson,CENTRAL,Brazil,Toy,Puzzle 1000pc,3.0,30.98,0.15,11.74,paypal,30,omar.johnson504@example.com
+1136.0,08-May-2024,David Chen, East,Poland,Toys,Action Figure,2.0,38.11,0.0,11.36,bank transfer,31,david.chen663@example.com
+1617.0,2024/12/27,Elena Clark,West,Canada,Books,History Book,5.0,11.64,0.1,6.82,Debit Card,30,elena.clark162@example.com
+1837.0,2024-06-13,Laura Smith,North ,France,SPORTS,Football,3.0,46.54,0.05,7.8,CC,50,laura.smith145@example.com
+1843.0,18/02/2024,Michael Johnson,West,Netherlands,Sport,Dumbbell Set,4.0,31.66,0.1,14.71,Credit Card,66,
+1960.0,04-08-2024,Lucas Smith,west,USA,Electroncis,Smartwatch,3.0,227.48,0.2,15.0,bank transfer,30,lucas.smith244@example.com
+1593.0,2024/07/03,Fatima Smith,north,Germany,Sports,Football,2.0,103.25,0.2,11.87,bank transfer,21,fatima.smith406@example.com
+1344.0,2024-11-08,Ahmed Wilson,North ,Poland,BOOKS,Biography,1.0,,0.2,12.55,Bank_Transfer,61,ahmed.wilson566@example.com
+2326.0,2024/08/27,Sophie Hassan,Central,Brazil,electronics,Power Bank,5.0,215.81,0.05,8.89,Cash on Delivery,31,
+1294.0,18/07/2024,Li Smith,north,Germany,beauty,Perfume,5.0,23.58,0.2,5.43,Bank Transfer,48,li.smith830@example.com
+1365.0,31-Jan-2024,  Yusuf Petrov  ,Centeral,Germany,clothing,Baseball Cap,5.0,35.04,0.0,7.53,PayPal,28,yusuf.petrov125@example.com
+1179.0,12-24-2024,Elena Martin,NORTH,Poland,home & kitchen,Blender,3.0,125.37,0.05,5.1,Pay Pal,42,elena.martin214@example.com
+1660.0,21/12/2024,ANNA GARCIA,Sout,Netherlands,Beauty,Moisturizer,3.0,50.37,0.2,,Bank Transfer,57,anna.garcia195@example.com
+1997.0,2024-01-05,Ahmed Dubois,south,USA,clothing,Baseball Cap,1.0,81.16,0.0,5.16,CC,49,ahmed.dubois538@example.com
+1015.0,2024-12-03,Emma Rossi,SOUTH,UK,toys,Building Blocks,1.0,15.69,0.15,10.94,Credit_Card,32,emma.rossi981@example.com
+2111.0,04-Dec-2024,Maria Johnson,central,UK,Sport,Yoga Mat,5.0,102.91,0.0,11.98,COD,35,maria.johnson704@example.com
+1166.0,16/10/2024,Isabella Ferrari,east,Germany,beauty,Perfume,3.0,63.43,0.0,9.87,Cash on Delivery,32,isabella.ferrari368@example.com
+2428.0,2024-06-01,David Petrov,CENTRAL,Brazil,ELECTRONICS,Noise Cancelling Headphones,3.0,58.77,0.0,7.98,cash on delivery,35,david.petrov468@example.com
+1060.0,03-12-2024,Elena Rossi,EAST,Canada,Toy,Plush Toy,5.0,,0.05,5.45,COD,32,elena.rossi598@example.com
+1710.0,08-08-2024,Ali Petrov,Nort,Poland,BEAUTY,Perfume,2.0,42.78,0.15,,DEBIT CARD,26,ali.petrov121@example.com
+1677.0,11/09/2024,Olivia Chen,south,Germany,books,Fiction Novel,5.0,33.15,0.05,12.57,Bank_Transfer,24,olivia.chen478@example.com
+1781.0,2024/02/20,John Muller,north,Canada,Sports,Football,1.0,43.52,0.05,8.19,bank transfer,36,john.muller193@example.com
+1425.0,05-03-2024,Priya Brown,north,USA,SPORTS,Tennis Racket,5.0,81.17,0.2,13.71,bank transfer,,priya.brown710@example.com
+1293.0,2024/04/03,Li Martin,SOUTH,Netherlands,electronics,Bluetooth Speaker,2.0,46.41,0.05,9.15,PAYPAL,66,li.martin903@example.com
+2066.0,02-02-2024,Li Ahmed,North,Italy,Cloths,Winter Jacket,5.0,38.45,0.15,4.79,Bank_Transfer,66,li.ahmed522@example.com
+2359.0,,PRIYA GARCIA,Wets,Spain,Toys,Action Figure,4.0,10.85,0.0,6.02,PayPal,21,priya.garcia907@example.com
+1330.0,21/02/2024,Daniel Dubois,SOUTH,Spain,beauty,Hair Dryer,1.0,73.0,0.05,,bank transfer,,daniel.dubois998@example.com
+1430.0,02/06/2024,James Ferrari,SOUTH,UK,Bookss,Children's Storybook,4.0,11.18,0.0,14.32,cash on delivery,47,james.ferrari783@example.com
+2013.0,03-05-2024,Fatima Hassan,North,Italy,toys,Board Game,4.0,13.22,0.2,8.76,Pay Pal,61,fatima.hassan346@example.com
+1080.0,07-20-2024,Noah Ahmed,Central,Poland,books,Children's Storybook,3.0,12.58,0.05,2.96,Bank_Transfer,43,noah.ahmed946@example.com
+2053.0,03-Nov-2024,OLIVIA CHEN,Nort,UK,Home & Kitchen,Air Fryer,3.0,$44.49,0.0,7.3,cash on delivery,58,olivia.chen211@example.com
+1938.0,18/03/2024,Isabella Johnson,east,Brazil,Electronic,Power Bank,5.0,36.73,0.05,,CREDIT CARD,41,isabella.johnson104@example.com
+1835.0,08/02/2024,Emma Muller,East,UK,CLOTHING,Cotton T-Shirt,1.0,10.23,0.15,11.51,Bank_Transfer,25,emma.muller653@example.com
+1750.0,22-Jan-2024,Ali Sharma,Central,Brazil,clothing,Wool Sweater,3.0,56.76,0.0,10.46,credit card,23,ali.sharma544@example.com
+1891.0,24-Sep-2024,NOAH WANG,south,USA,electronics,Smartwatch,2.0,34.41,0.05,14.7,bank transfer,58,noah.wang387@example.com
+1255.0,2024-07-07,EMMA MULLER,Central,Netherlands,clothing,Summer Dress,2.0,63.43,0.05,6.27,Credit_Card,32,emma.muller655@example.com
+2315.0,08-16-2024,Carlos Garcia,East,Italy,BOOKS,Children's Storybook,4.0,14.48,0.0,,PAYPAL,58,
+2494.0,2024/05/11,Michael Dubois,East,USA,Home and Kitchen,Toaster,2.0,99.42,0.0,14.38,Pay Pal,27,
+2109.0,2024/02/09,Mia Ferrari,Centeral,Poland,Home&Kitchen,Blender,1.0,32.39,0.2,4.09,Bank Transfer,20,mia.ferrari120@example.com
+1137.0,12/01/2024,Noah Clark,North ,USA,ELECTRONICS,USB-C Cable,5.0,155.85,0.2,8.26,Bank_Transfer,27,noah.clark841@example.com
+2136.0,2024-08-07,Yusuf Ferrari,east,Poland,home & kitchen,Toaster,1.0,82.58,0.0,11.28,COD,70,yusuf.ferrari126@example.com
+1853.0,28-Aug-2024,Sophie Martin,South,Germany,BEAUTY,Lipstick Set,3.0,60.47,0.05,7.85,cash on delivery,,sophie.martin718@example.com
+1724.0,2024-05-11,Elena Brown,WEST,Netherlands,Electronics,Webcam,4.0,165.96,0.0,11.04,COD,64,elena.brown204@example.com
+1860.0,2024-05-24,Anna Smith,WEST,France,CLOTHING,Winter Jacket,2.0,$70.35,0.1,13.06,bank transfer,43,anna.smith519@example.com
+1970.0,2024/02/13,SOPHIE FERRARI,Nort,Germany,BEAUTY,Hair Dryer,4.0,12.76,0.0,7.52,DEBIT CARD,46,sophie.ferrari464@example.com
+1497.0,2024/12/14,Anna Brown,North,Spain,Electroncis,Power Bank,1.0,166.11,0.15,10.18,Credit_Card,62,anna.brown172@example.com
+1951.0,,Emma Ferrari,East,France,Clothing,Running Shoes,4.0,$43.03,0.15,9.93,COD,63,emma.ferrari749@example.com
+1806.0,2024/08/18,AHMED ROSSI,Nort,Brazil,home & kitchen,Vacuum Cleaner,1.0,67.55,0.05,7.7,Cash on Delivery,60,ahmed.rossi424@example.com
+1130.0,13-Jan-2024,MARIA KHAN,East,Brazil,TOYS,Board Game,4.0,44.62,0.2,2.94,CREDIT CARD,68,maria.khan622@example.com
+1338.0,2024-03-15,Olivia Brown,central,Poland,Home and Kitchen,Toaster,1.0,$67.81,0.1,7.06,CC,46,olivia.brown929@example.com
+1170.0,2024/09/18,Priya Ferrari,east,USA,toys,Plush Toy,1.0,12.24,0.05,8.47,CC,49,priya.ferrari603@example.com
+1609.0,2024/02/09,Emma Petrov,Central,Brazil,BEAUTY,Shampoo,5.0,5.04,0.0,2.92,Bank Transfer,26,emma.petrov92@example.com
+2149.0,01-02-2024,Fatima Sharma,EAST,Spain,clothing,Summer Dress,5.0,17.43,0.05,7.17,Debit Card,47,fatima.sharma868@example.com
+1196.0,02-26-2024,David Wilson,South,Poland,Sports,Tennis Racket,2.0,59.27,0.1,2.78,bank transfer,44,david.wilson352@example.com
+2265.0,2024/11/24,Mia Khan,Wets,UK,Bookss,Children's Storybook,1.0,19.54,0.0,4.66,COD,40,mia.khan826@example.com
+1910.0,2024/09/11,OMAR MULLER,North ,USA,Electroncis,USB-C Cable,5.0,97.92,0.05,9.61,Cash on Delivery,39,omar.muller961@example.com
+1585.0,2024/08/25,Michael Clark,South,Germany,Electronic,Noise Cancelling Headphones,5.0,$86.45,0.0,8.58,Debit Card,22,michael.clark642@example.com
+1104.0,12-Aug-2024,James Hassan,West,Poland,BEAUTY,Hair Dryer,2.0,76.37,0.1,14.24,DEBIT CARD,57,
+2406.0,2024-11-05,ELENA AHMED,South,Canada,Clothing,Denim Jeans,5.0,18.37,0.15,,Credit_Card,24,elena.ahmed36@example.com
+2420.0,11-12-2024,Noah Ferrari,West,Germany,Bookss,Biography,4.0,5.93,0.15,4.04,Cash on Delivery,50,noah.ferrari327@example.com
+1720.0,01-Aug-2024,Laura Clark, East,Brazil,books,History Book,5.0,21.68,0.1,4.43,Bank Transfer,37,laura.clark261@example.com
+1885.0,06-Jul-2024,Elena Sharma, East,Spain,Electroncis,Smartwatch,3.0,160.6,0.1,12.21,Bank_Transfer,56,elena.sharma500@example.com
+1777.0,2024/04/07,Anna Clark,East,UK,Home and Kitchen,Cutlery Set,1.0,109.84,0.05,10.87,PAYPAL,32,anna.clark34@example.com
+1850.0,2024-02-08,Fatima Petrov,south,Germany,sports,Dumbbell Set,4.0,55.42,0.1,5.25,Cash on Delivery,56,fatima.petrov856@example.com
+1895.0,10-Nov-2024,Li Clark,east,Brazil,beauty,Lipstick Set,5.0,27.38,0.05,10.87,CREDIT CARD,53,li.clark193@example.com
+1228.0,22-Aug-2024,Olivia Muller,east,USA,beauty,Moisturizer,5.0,74.03,0.0,10.86,bank transfer,55,olivia.muller109@example.com
+2430.0,20-Jul-2024,Omar Ibrahim,South,Poland,Beauty,Moisturizer,4.0,10.25,0.2,8.94,paypal,65,omar.ibrahim133@example.com
+1127.0,04-09-2024,Emma Khan,Central,Netherlands,ELECTRONICS,Noise Cancelling Headphones,2.0,213.81,0.2,10.6,COD,40,emma.khan725@example.com
+1406.0,29-Dec-2024,Chen Chen,SOUTH,Netherlands,clothing,Wool Sweater,1.0,60.55,0.0,9.44,Debit Card,58,chen.chen995@example.com
+1776.0,2024-01-03,Mia Wilson,North ,USA,Home and Kitchen,Cutlery Set,2.0,68.76,0.2,3.87,Pay Pal,62,mia.wilson769@example.com
+1822.0,09-09-2024,Ali Smith,east,USA,electronics,Power Bank,5.0,$42.98,0.0,12.21,Bank Transfer,34,ali.smith588@example.com
+1712.0,22-Mar-2024,Anna Wilson,south,Poland,Electronics,Power Bank,3.0,55.33,0.15,12.02,DEBIT CARD,58,anna.wilson20@example.com
+2434.0,2024-04-19,Ahmed Hassan,WEST,USA,CLOTHING,Winter Jacket,3.0,20.2,0.05,5.38,CC,70,ahmed.hassan633@example.com
+2061.0,2024-03-04,Maria Johnson,west,Canada,CLOTHING,Wool Sweater,4.0,52.03,0.2,3.1,paypal,66,maria.johnson142@example.com
+2164.0,2024/08/19,Olivia Smith,Nort,Netherlands,Cloths,Baseball Cap,1.0,35.75,0.0,14.09,PayPal,25,olivia.smith561@example.com
+1304.0,09-12-2024,Daniel Khan,south,Italy,Electronic,Webcam,1.0,115.45,0.05,9.82,paypal,42,daniel.khan510@example.com
+1268.0,06/12/2024,Maria Wilson,east,Brazil,CLOTHING,Running Shoes,1.0,35.87,0.1,6.8,Pay Pal,37,maria.wilson512@example.com
+1546.0,13-Feb-2024,Noah Smith,East,Italy,clothing,Baseball Cap,1.0,32.84,0.15,7.87,DEBIT CARD,22,noah.smith605@example.com
+1213.0,2024/12/31,Ali Sharma,Wets,Canada,CLOTHING,Cotton T-Shirt,1.0,60.27,0.15,6.25,Cash on Delivery,66,ali.sharma770@example.com
+1897.0,06/10/2024,Yusuf Ahmed,North,Netherlands,clothing,Baseball Cap,3.0,37.05,0.0,2.61,credit card,52,yusuf.ahmed89@example.com
+2223.0,2024-01-06,Sophie Johnson,CENTRAL,Canada,Home&Kitchen,Air Fryer,2.0,69.66,0.2,8.11,CC,24,sophie.johnson198@example.com
+1917.0,19/10/2024,Yusuf Brown,NORTH,Italy,toys,Plush Toy,3.0,,0.05,5.02,PayPal,29,yusuf.brown434@example.com
+1676.0,2024/02/03,Noah Wilson,WEST,Germany,Clothing,Baseball Cap,1.0,22.88,0.0,11.21,COD,51,noah.wilson844@example.com
+1815.0,24/07/2024,Lucas Ahmed,west,Netherlands,sports,Yoga Mat,1.0,,0.0,13.1,credit card,51,lucas.ahmed972@example.com
+1343.0,2024-05-27,David Chen,West,Canada,Beauty,Moisturizer,4.0,20.04,0.0,14.01,credit card,49,david.chen971@example.com
+1550.0,2024-08-31,Sophie Sharma,East,France,Beauty,Perfume,5.0,24.7,0.1,11.84,DEBIT CARD,18,sophie.sharma684@example.com
+2215.0,2024/03/31,Lucas Ibrahim,Sout,UK,electronics,Laptop Stand,1.0,83.98,0.05,6.05,DEBIT CARD,49,lucas.ibrahim83@example.com
+1967.0,05-29-2024,James Johnson, East,Netherlands,Electroncis,Power Bank,1.0,223.24,0.1,8.06,Bank_Transfer,52,
+2231.0,06-18-2024,Fatima Dubois,west,Italy,Electroncis,Webcam,2.0,110.85,0.15,14.58,Bank Transfer,21,fatima.dubois331@example.com
+1296.0,,Emma Petrov,Central,Netherlands,Electronic,Smartwatch,3.0,37.77,0.0,5.1,cash on delivery,23,emma.petrov134@example.com
+1696.0,2024-03-09,David Hassan,WEST,Brazil,clothing,Cotton T-Shirt,1.0,79.36,0.05,7.8,Credit_Card,41,david.hassan411@example.com
+1074.0,2024-03-18,LAURA JOHNSON,Centeral,Poland,Electroncis,Power Bank,1.0,184.72,0.1,3.94,cash on delivery,70,laura.johnson815@example.com
+1606.0,10/10/2024,Isabella Ferrari,Nort,Netherlands,BOOKS,History Book,3.0,11.5,0.0,13.96,CC,36,isabella.ferrari158@example.com
+1105.0,30/11/2024,JAMES ROSSI,Sout,Canada,BEAUTY,Moisturizer,3.0,41.82,0.15,9.8,credit card,28,james.rossi84@example.com
+1646.0,01-Jul-2024,Fatima Ibrahim,Nort,Poland,Beauty,Moisturizer,4.0,49.07,0.0,2.68,Cash on Delivery,62,fatima.ibrahim50@example.com
+2491.0,2024-06-25,John Clark,Sout,Poland,electronics,Bluetooth Speaker,3.0,141.87,0.0,4.7,PAYPAL,25,john.clark108@example.com
+2041.0,11-20-2024,Yusuf Rossi,CENTRAL,Canada,BEAUTY,Face Serum,5.0,58.29,0.0,8.49,bank transfer,32,yusuf.rossi503@example.com
+1440.0,16-Jul-2024,Anna Petrov,Sout,Italy,electronics,USB-C Cable,5.0,65.99,0.0,4.96,bank transfer,45,anna.petrov164@example.com
+2020.0,2024-07-19,  NOAH WANG  ,Centeral,Netherlands,BEAUTY,Face Serum,4.0,38.55,0.05,8.68,Debit Card,48,noah.wang815@example.com
+1092.0,2024-02-07,John Dubois,WEST,Canada,beauty,Hair Dryer,4.0,43.35,0.15,11.92,CREDIT CARD,62,john.dubois977@example.com
+2113.0,2024-05-21,Mia Ibrahim,north,Spain,Home&Kitchen,Blender,4.0,27.8,0.05,5.34,Bank Transfer,67,mia.ibrahim844@example.com
+2332.0,05-Jul-2024,Li Ibrahim,EAST,Germany,electronics,Smartwatch,2.0,170.5,0.0,8.2,Credit_Card,35,li.ibrahim95@example.com
+1909.0,2024-04-13,Michael Chen,south,Netherlands,Sports,Tennis Racket,1.0,25.2,0.15,3.3,Credit Card,41,michael.chen110@example.com
+1103.0,20-Oct-2024,ALI CLARK,central,Brazil,Electronic,USB-C Cable,3.0,70.93,0.0,4.73,debit card,68,
+1239.0,24/11/2024,Maria Chen,CENTRAL,Italy,Books,Self-Help Guide,5.0,18.26,0.15,7.26,Debit Card,20,maria.chen400@example.com
+2295.0,16-Jun-2024,Yusuf Clark,Wets,Poland,Cloths,Wool Sweater,1.0,36.97,0.15,11.99,CREDIT CARD,51,yusuf.clark935@example.com
+1943.0,2024/11/16,  James Martin  ,south,UK,BEAUTY,Face Serum,5.0,16.19,0.0,6.95,Bank_Transfer,34,james.martin640@example.com
+1939.0,04-27-2024,Anna Wang,SOUTH,Germany,home & kitchen,Blender,3.0,87.24,0.05,2.06,COD,33,anna.wang136@example.com
+2182.0,07-Nov-2024,David Petrov,NORTH,USA,BEAUTY,Shampoo,1.0,24.76,0.0,7.83,bank transfer,56,david.petrov194@example.com
+1006.0,2024/04/18,Daniel Ahmed, East,Canada,home & kitchen,Coffee Maker,1.0,44.73,0.0,5.62,Cash on Delivery,64,daniel.ahmed585@example.com
+2380.0,2024/08/28,David Wang,NORTH,France,Home & Kitchen,Toaster,2.0,52.23,0.0,10.87,Debit Card,56,david.wang632@example.com
+1966.0,2024-08-01,Isabella Muller,Wets,Spain,Electronics,Smartwatch,3.0,91.18,0.15,10.58,Credit Card,28,isabella.muller591@example.com
+1019.0,16/01/2024,John Rossi,North ,UK,Home and Kitchen,Air Fryer,3.0,30.46,0.05,7.16,CC,62,john.rossi249@example.com
+1122.0,,Ahmed Rossi,central,Poland,BOOKS,Fiction Novel,2.0,,0.0,12.79,DEBIT CARD,51,
+1662.0,28/01/2024,Ali Ibrahim,south,Italy,Electronic,Wireless Mouse,2.0,65.45,0.2,7.8,Pay Pal,,ali.ibrahim691@example.com
+2283.0,11-17-2024,OMAR PETROV,Central,Canada,books,Biography,1.0,23.55,0.15,12.18,Bank Transfer,46,omar.petrov159@example.com
+1275.0,,CARLOS HASSAN,Wets,Spain,Beauty,Shampoo,3.0,47.53,0.0,5.37,bank transfer,58,carlos.hassan112@example.com
+1434.0,2024-07-08,Mia Ibrahim,north,Italy,Clothing,Winter Jacket,5.0,59.75,0.0,8.36,credit card,62,mia.ibrahim460@example.com
+1812.0,2024-12-26,Michael Ibrahim,North,Italy,Home & Kitchen,Non-stick Pan,3.0,68.59,0.1,11.33,bank transfer,56,michael.ibrahim570@example.com
+2421.0,2024-03-02,Ali Wang,Nort,Canada,clothing,Summer Dress,1.0,12.58,0.0,7.83,bank transfer,51,ali.wang650@example.com
+2435.0,2024/09/18,Yusuf Ahmed,EAST,USA,CLOTHING,Denim Jeans,5.0,69.84,0.15,7.91,credit card,65,
+1182.0,2024-07-02,John Brown, East,Netherlands,home & kitchen,Toaster,2.0,139.81,0.0,3.87,Bank Transfer,23,john.brown826@example.com
+1185.0,01-27-2024,Mia Smith,Central,Spain,Cloths,Winter Jacket,3.0,23.97,0.2,,credit card,56,mia.smith158@example.com
+1407.0,19/08/2024,Sophie Ferrari,CENTRAL,Italy,books,Self-Help Guide,3.0,6.89,0.1,3.64,Bank Transfer,25,sophie.ferrari303@example.com
+1866.0,10-02-2024,Daniel Wang,East,Brazil,Home & Kitchen,Coffee Maker,5.0,128.33,0.2,3.26,COD,23,daniel.wang734@example.com
+1521.0,06-09-2024,Carlos Ahmed,Nort,Canada,Bookss,Fiction Novel,2.0,27.51,0.15,6.13,COD,40,carlos.ahmed195@example.com
+2004.0,10-21-2024,Ahmed Hassan, East,USA,home & kitchen,Cutlery Set,1.0,115.24,0.05,9.54,DEBIT CARD,29,ahmed.hassan691@example.com
+1381.0,03-Mar-2024,Maria Rossi,EAST,Germany,sports,Football,3.0,20.51,0.0,11.45,bank transfer,40,maria.rossi706@example.com
+1428.0,03-19-2024,David Rossi,West,Poland,electronics,Noise Cancelling Headphones,5.0,143.57,0.0,3.87,PayPal,,david.rossi60@example.com
+1079.0,2024/09/10,  Laura Wang  ,WEST,Brazil,Cloths,Running Shoes,3.0,62.08,0.0,5.79,Bank_Transfer,68,laura.wang386@example.com
+2010.0,2024-08-16,Omar Chen,Centeral,Netherlands,BEAUTY,Shampoo,2.0,71.7,0.15,10.99,DEBIT CARD,46,omar.chen957@example.com
+2499.0,09-24-2024,David Muller,WEST,Brazil,Toys,Building Blocks,4.0,15.36,0.2,3.37,DEBIT CARD,60,david.muller915@example.com
+1608.0,10/06/2024,Yusuf Wang,North,UK,Beauty,Perfume,1.0,54.26,0.0,6.14,PayPal,41,yusuf.wang738@example.com
+2353.0,08-Feb-2024,Carlos Ibrahim,Wets,Germany,Clothing,Wool Sweater,1.0,67.99,0.1,2.58,DEBIT CARD,33,carlos.ibrahim427@example.com
+1102.0,2024/02/26,Ahmed Johnson,Central,Italy,clothing,Denim Jeans,4.0,61.93,0.0,6.92,Debit Card,29,ahmed.johnson972@example.com
+2386.0,,Daniel Dubois,East,Spain,Beauty,Moisturizer,3.0,60.1,0.15,7.87,PAYPAL,50,daniel.dubois742@example.com
+2058.0,2024-05-25,Sophie Rossi,North ,Germany,Electronic,Laptop Stand,4.0,75.24,0.0,13.55,cash on delivery,65,sophie.rossi25@example.com
+2092.0,2024/11/23,Mia Wang,central,Italy,Home and Kitchen,Coffee Maker,5.0,28.6,0.0,13.32,DEBIT CARD,28,mia.wang310@example.com
+2102.0,23/10/2024,Ahmed Wilson,north,Italy,CLOTHING,Summer Dress,1.0,88.67,0.1,5.67,cash on delivery,30,ahmed.wilson468@example.com
+2130.0,2024/02/23,YUSUF MULLER,SOUTH,Italy,BOOKS,Children's Storybook,2.0,32.13,0.15,11.78,Debit Card,46,yusuf.muller696@example.com
+2236.0,13-Sep-2024,Laura Ferrari,north,Canada,ELECTRONICS,Webcam,2.0,67.54,0.0,7.31,Credit_Card,18,laura.ferrari357@example.com
+2339.0,2024-05-08,AHMED PETROV,West,France,beauty,Lipstick Set,1.0,46.52,0.0,8.88,bank transfer,69,ahmed.petrov439@example.com
+1959.0,20-Oct-2024,Elena Martin,WEST,Netherlands,BEAUTY,Face Serum,4.0,41.66,0.0,12.48,bank transfer,24,elena.martin703@example.com
+1560.0,07-11-2024,Mia Ferrari,Centeral,Brazil,SPORTS,Cycling Helmet,4.0,73.9,0.1,10.83,bank transfer,33,mia.ferrari391@example.com
+1847.0,2024/10/23,  Lucas Dubois  ,central,France,home & kitchen,Blender,1.0,42.84,0.05,10.54,credit card,37,lucas.dubois176@example.com
+1691.0,22/08/2024,Sophie Sharma,west,Brazil,CLOTHING,Running Shoes,2.0,27.78,0.1,12.63,CC,32,sophie.sharma231@example.com
+2472.0,09-29-2024,Mia Johnson,Wets,Brazil,Clothing,Summer Dress,2.0,12.78,0.0,3.42,debit card,55,mia.johnson207@example.com
+2419.0,2024/07/04,Mia Dubois,West,Canada,books,Children's Storybook,3.0,,0.0,12.82,credit card,25,mia.dubois832@example.com
+1437.0,2024-04-12,DANIEL KHAN,south,Germany,beauty,Lipstick Set,5.0,40.19,0.1,2.08,PAYPAL,27,daniel.khan590@example.com
+1491.0,2024/11/28,Li Smith,south,Canada,CLOTHING,Cotton T-Shirt,5.0,68.39,0.0,6.48,cash on delivery,55,li.smith256@example.com
+2296.0,2024/12/26,Daniel Wang,South,Poland,BOOKS,Fiction Novel,1.0,31.61,0.0,13.9,Bank Transfer,65,daniel.wang862@example.com
+2397.0,2024-04-13,  Noah Muller  ,East,UK,CLOTHING,Running Shoes,3.0,27.78,0.1,6.16,Credit Card,68,noah.muller105@example.com
+1070.0,11-02-2024,Anna Chen,North ,Brazil,toys,Plush Toy,4.0,43.3,0.1,8.16,DEBIT CARD,27,anna.chen937@example.com
+1809.0,05-Oct-2024,John Ferrari,South,Poland,Beauty,Moisturizer,2.0,13.7,0.15,8.25,Bank Transfer,18,
+2185.0,26/01/2024,Fatima Clark,North ,Brazil,Beauty,Shampoo,2.0,10.24,0.05,2.3,Credit_Card,26,
+1012.0,13-Oct-2024,Olivia Muller,south,Netherlands,ELECTRONICS,Power Bank,2.0,200.03,0.0,4.9,bank transfer,35,olivia.muller991@example.com
+1145.0,12-Dec-2024,Ali Ferrari,EAST,Poland,TOYS,Board Game,2.0,48.96,0.05,13.19,Bank Transfer,62,ali.ferrari324@example.com
+1918.0,01/04/2024,OMAR DUBOIS,east,Poland,electronics,Laptop Stand,3.0,230.23,0.0,8.95,cash on delivery,58,omar.dubois54@example.com
+1640.0,29/08/2024,LUCAS GARCIA,Sout,Italy,Toys,Building Blocks,2.0,26.64,0.05,12.64,Debit Card,42,lucas.garcia797@example.com
+1177.0,13/06/2024,Sophie Ferrari,NORTH,USA,Electronics,Wireless Mouse,5.0,39.06,0.0,9.03,Credit_Card,61,sophie.ferrari393@example.com
+1995.0,05-07-2024,  Sophie Clark  ,West,Spain,Toy,Board Game,3.0,40.92,0.15,4.72,Pay Pal,59,sophie.clark79@example.com
+1441.0,2024-12-06,Li Khan,CENTRAL,USA,CLOTHING,Baseball Cap,2.0,34.64,0.15,6.85,PAYPAL,54,
+1522.0,2024/02/08,SOPHIE CLARK,CENTRAL,Germany,Electronic,Noise Cancelling Headphones,5.0,207.1,0.0,13.77,Bank_Transfer,50,sophie.clark192@example.com
+2350.0,03/05/2024,Chen Brown,north,Italy,electronics,Webcam,1.0,20.7,0.15,3.99,Pay Pal,38,chen.brown519@example.com
+2005.0,28/07/2024,Carlos Wilson,Centeral,France,BEAUTY,Face Serum,1.0,58.41,0.15,11.6,DEBIT CARD,37,carlos.wilson93@example.com
+2256.0,03-19-2024,Priya Clark,EAST,Canada,Home&Kitchen,Vacuum Cleaner,2.0,117.5,0.05,12.93,Bank_Transfer,61,priya.clark74@example.com
+2235.0,04-Apr-2024,DAVID DUBOIS,west,France,toys,Plush Toy,1.0,5.23,0.15,14.63,Bank_Transfer,35,david.dubois230@example.com
+1144.0,2024-10-01,Sophie Brown,East,Canada,Bookss,Self-Help Guide,3.0,12.05,0.0,4.64,cash on delivery,27,sophie.brown123@example.com
+1754.0,19-Jan-2024,Sophie Ferrari,CENTRAL,Poland,BOOKS,Biography,3.0,31.36,0.0,12.96,Bank_Transfer,22,sophie.ferrari67@example.com
+1520.0,31-Dec-2024,Olivia Sharma,south,Italy,Electronics,Webcam,4.0,231.93,0.0,2.87,Pay Pal,32,olivia.sharma136@example.com
+2323.0,30-Jun-2024,Laura Garcia,North,Italy,Cloths,Winter Jacket,5.0,72.74,0.05,5.36,cash on delivery,40,laura.garcia345@example.com
+1823.0,02-May-2024,Olivia Ibrahim, East,France,TOYS,RC Car,4.0,7.73,0.0,10.4,Debit Card,34,olivia.ibrahim68@example.com
+1429.0,2024-10-17,Ali Garcia,Wets,Spain,beauty,Perfume,2.0,73.96,0.15,11.5,bank transfer,28,ali.garcia22@example.com
+1613.0,2024/01/20,Sophie Clark,Wets,France,Electroncis,Smartwatch,2.0,104.34,0.05,7.38,Debit Card,23,sophie.clark629@example.com
+2033.0,2024/06/12,Anna Sharma,West,France,beauty,Shampoo,5.0,65.59,0.15,7.37,Credit_Card,41,anna.sharma860@example.com
+1157.0,01-26-2024,DANIEL KHAN,West,Poland,Toys,RC Car,5.0,34.1,0.0,14.49,Pay Pal,30,daniel.khan673@example.com
+1540.0,16/06/2024,Isabella Chen,north,Italy,Home & Kitchen,Cutlery Set,2.0,89.82,0.0,10.89,DEBIT CARD,50,isabella.chen243@example.com
+2291.0,2024/02/13,Yusuf Johnson,North,Poland,toys,Plush Toy,3.0,24.27,0.0,12.81,Pay Pal,41,yusuf.johnson896@example.com
+1462.0,26/12/2024,Maria Johnson,EAST,Canada,SPORTS,Tennis Racket,5.0,70.74,0.15,8.37,COD,58,maria.johnson645@example.com
+1577.0,2024-09-05,Ali Chen,south,Italy,Home & Kitchen,Toaster,5.0,68.91,0.0,5.62,paypal,53,ali.chen909@example.com
+1256.0,27-Apr-2024,David Hassan, East,UK,Home & Kitchen,Blender,1.0,$54.23,0.0,4.85,PAYPAL,53,
+1980.0,2024-04-28,Anna Muller,south,Germany,CLOTHING,Summer Dress,2.0,67.24,0.05,4.44,credit card,58,anna.muller557@example.com
+2186.0,08-13-2024,Elena Wang,Centeral,Netherlands,Electronic,Noise Cancelling Headphones,5.0,187.67,0.05,9.37,PAYPAL,28,elena.wang162@example.com
+2007.0,2024/02/03,Laura Garcia,CENTRAL,France,Books,Children's Storybook,5.0,7.45,0.1,5.13,bank transfer,69,laura.garcia750@example.com
+1561.0,01-23-2024,Omar Khan,Sout,UK,home & kitchen,Vacuum Cleaner,2.0,95.93,0.0,8.89,PayPal,36,omar.khan385@example.com
+1209.0,09-Jan-2024,Daniel Johnson,CENTRAL,USA,Beauty,Hair Dryer,1.0,14.77,0.2,8.3,PayPal,20,daniel.johnson526@example.com
+1911.0,07-09-2024,Ahmed Wilson,West,Spain,Sports,Tennis Racket,3.0,96.67,0.05,4.06,Cash on Delivery,51,ahmed.wilson244@example.com
+2312.0,05-Feb-2024,Li Clark,North ,UK,Home & Kitchen,Air Fryer,2.0,99.07,0.05,3.27,PayPal,18,li.clark942@example.com
+1002.0,07-02-2024,Maria Martin,West,Canada,Cloths,Wool Sweater,2.0,28.23,0.0,6.62,CC,58,maria.martin747@example.com
+1270.0,31/05/2024,Fatima Garcia,WEST,USA,Clothing,Wool Sweater,4.0,11.9,0.15,11.05,Bank_Transfer,38,
+1266.0,2024-08-24,Daniel Martin,Sout,Germany,Electronics,USB-C Cable,3.0,124.1,0.2,2.23,Debit Card,52,daniel.martin173@example.com
+1915.0,04-21-2024,Olivia Dubois,south,Italy,Sport,Resistance Bands,4.0,104.66,0.05,11.47,Debit Card,20,olivia.dubois147@example.com
+1231.0,28-May-2024,Omar Ibrahim,east,Canada,Home & Kitchen,Cutlery Set,1.0,70.76,0.0,3.48,paypal,43,omar.ibrahim427@example.com
+1076.0,2024/05/23,Maria Rossi,south,Netherlands,BOOKS,Cookbook,5.0,34.65,0.0,2.7,CREDIT CARD,56,maria.rossi978@example.com
+2120.0,02/07/2024,Daniel Hassan,EAST,Brazil,home & kitchen,Non-stick Pan,3.0,16.18,0.15,10.73,Debit Card,49,daniel.hassan234@example.com
+2497.0,27-Sep-2024,Fatima Ahmed,East,Netherlands,Home&Kitchen,Toaster,4.0,17.67,0.0,2.56,PAYPAL,21,fatima.ahmed605@example.com
+1865.0,2024/04/25,David Johnson,Wets,Spain,Bookss,Children's Storybook,3.0,20.42,0.05,12.04,CREDIT CARD,31,david.johnson959@example.com
+2067.0,11-09-2024,YUSUF CLARK,NORTH,UK,Electronics,Smartwatch,3.0,146.4,0.1,10.86,Credit_Card,20,yusuf.clark979@example.com
+1874.0,2024-08-16,  Mia Smith  ,East,Spain,TOYS,Plush Toy,2.0,19.28,0.0,6.0,PAYPAL,23,mia.smith419@example.com
+2363.0,2024-01-26,SOPHIE BROWN,Sout,Poland,beauty,Hair Dryer,3.0,55.93,0.15,5.67,debit card,47,sophie.brown652@example.com
+1399.0,,James Garcia, East,Spain,Sports,Resistance Bands,1.0,97.44,0.2,2.95,debit card,46,james.garcia757@example.com
+2389.0,05-18-2024,Carlos Petrov,south,Germany,sports,Football,4.0,71.37,0.05,2.58,COD,69,carlos.petrov620@example.com
+1046.0,07-11-2024,EMMA CHEN,CENTRAL,Germany,clothing,Denim Jeans,3.0,28.12,0.0,10.61,Cash on Delivery,56,emma.chen167@example.com
+1162.0,25/09/2024,Sophie Wilson,North,Netherlands,Home and Kitchen,Coffee Maker,3.0,37.85,0.0,4.6,Credit Card,65,sophie.wilson972@example.com
+1992.0,01/05/2024,JAMES SMITH,North,UK,BEAUTY,Hair Dryer,2.0,62.54,0.05,3.13,Debit Card,25,
+1728.0,07-23-2024,Daniel Smith,north,Netherlands,Cloths,Cotton T-Shirt,4.0,58.03,0.05,5.9,COD,21,daniel.smith861@example.com
+1630.0,10/08/2024,Emma Rossi,west,USA,electronics,Wireless Mouse,3.0,25.69,0.2,13.2,Credit_Card,57,emma.rossi846@example.com
+1289.0,2024/10/09,Priya Hassan,central,USA,Electroncis,Noise Cancelling Headphones,1.0,165.21,0.0,5.59,PAYPAL,58,priya.hassan971@example.com
+2060.0,16-Jan-2024,Noah Wang,north,Poland,clothing,Cotton T-Shirt,1.0,58.74,0.1,,Bank_Transfer,26,noah.wang57@example.com
+2485.0,25/04/2024,EMMA AHMED,Centeral,France,SPORTS,Cycling Helmet,3.0,47.21,0.05,13.3,Bank_Transfer,26,emma.ahmed143@example.com
+1576.0,11-Mar-2024,Mia Rossi,central,Spain,Electroncis,Power Bank,2.0,56.6,0.0,11.37,PayPal,70,mia.rossi698@example.com
+1851.0,04-28-2024,Lucas Muller,south,Spain,home & kitchen,Air Fryer,3.0,47.15,0.0,11.51,debit card,29,lucas.muller745@example.com
+2340.0,2024-12-18,Carlos Rossi,Central,Spain,clothing,Cotton T-Shirt,3.0,69.63,0.0,13.64,credit card,61,carlos.rossi354@example.com
+1912.0,04-01-2024,Omar Martin,Wets,Poland,ELECTRONICS,Noise Cancelling Headphones,2.0,61.42,0.0,6.39,Debit Card,51,
+2255.0,2024-09-18,James Khan,Central,Poland,Toy,Board Game,4.0,46.25,0.2,4.99,COD,69,james.khan753@example.com
+2382.0,2024-08-28,John Petrov,east,Spain,Books,Self-Help Guide,5.0,5.2,0.0,2.84,Bank Transfer,46,john.petrov572@example.com
+1933.0,19-Mar-2024,Omar Rossi,East,UK,CLOTHING,Winter Jacket,3.0,83.69,0.1,5.76,bank transfer,,
+2101.0,2024/04/29,Daniel Rossi,central,Canada,Sport,Resistance Bands,2.0,80.9,0.15,13.39,Bank_Transfer,32,daniel.rossi629@example.com
+2208.0,12-Jul-2024,Omar Wang, East,USA,Cloths,Baseball Cap,4.0,32.54,0.0,11.95,debit card,61,omar.wang844@example.com
+1248.0,24/01/2024,Noah Khan,north,Canada,Bookss,Cookbook,5.0,13.19,0.0,7.98,credit card,59,noah.khan624@example.com
+1477.0,2024-05-11,Isabella Brown,Sout,USA,BOOKS,Children's Storybook,4.0,14.42,0.2,7.62,CREDIT CARD,41,isabella.brown242@example.com
+1086.0,22-Jan-2024,James Wang,SOUTH,Germany,Home and Kitchen,Air Fryer,1.0,46.99,0.0,12.2,CC,40,james.wang612@example.com
+1470.0,2024-04-30,Fatima Rossi,NORTH,USA,Sport,Cycling Helmet,3.0,$8.98,0.0,7.12,Bank Transfer,26,fatima.rossi624@example.com
+1226.0,01-27-2024,Omar Johnson,Central,Germany,CLOTHING,Winter Jacket,4.0,81.38,0.15,8.9,CREDIT CARD,20,omar.johnson512@example.com
+1775.0,2024/12/08,Li Sharma,Centeral,Brazil,Sports,Tennis Racket,1.0,52.09,0.05,12.48,Bank Transfer,48,li.sharma794@example.com
+1332.0,12-29-2024,Ali Rossi,Central,USA,books,Biography,2.0,32.62,0.0,13.4,Bank_Transfer,29,ali.rossi696@example.com
+1234.0,2024-07-19,Li Wilson,CENTRAL,Germany,Home&Kitchen,Cutlery Set,5.0,132.13,0.15,7.42,Bank_Transfer,59,li.wilson715@example.com
+1589.0,2024-11-11,Emma Petrov,WEST,Brazil,Sport,Football,5.0,55.43,0.0,12.37,Pay Pal,41,emma.petrov192@example.com
+1476.0,2024-09-09,Laura Petrov,WEST,Brazil,SPORTS,Resistance Bands,3.0,84.45,0.0,6.27,Bank_Transfer,43,laura.petrov606@example.com
+2285.0,25-Jul-2024,  Daniel Rossi  ,east,Netherlands,Sport,Resistance Bands,5.0,,0.0,5.93,COD,52,daniel.rossi205@example.com
+1600.0,03-Jun-2024,David Smith,south,Italy,BEAUTY,Face Serum,3.0,24.86,0.05,12.62,debit card,31,david.smith58@example.com
+1422.0,2024-03-26,Mia Muller,Wets,Poland,Books,Self-Help Guide,2.0,32.63,0.15,11.81,Cash on Delivery,60,mia.muller934@example.com
+1183.0,2024/08/21,Mia Rossi,Wets,Italy,CLOTHING,Wool Sweater,1.0,28.94,0.0,9.54,credit card,64,mia.rossi880@example.com
+1989.0,2024-07-07,Elena Brown,Central,Poland,Electroncis,Smartwatch,3.0,146.4,0.05,13.62,Cash on Delivery,67,elena.brown404@example.com
+2001.0,06-28-2024,Priya Chen,east,Poland,Home and Kitchen,Air Fryer,1.0,100.3,0.0,,Credit Card,56,priya.chen659@example.com
+2357.0,08-06-2024,Elena Petrov,EAST,Canada,beauty,Perfume,2.0,,0.0,14.86,paypal,46,elena.petrov951@example.com
+1050.0,09-25-2024,Chen Ferrari,Central,Netherlands,Toys,Plush Toy,4.0,39.55,0.0,6.58,Pay Pal,62,chen.ferrari187@example.com
+2426.0,2024-08-14,Michael Wang,north,Netherlands,Home&Kitchen,Vacuum Cleaner,4.0,101.91,0.0,9.66,debit card,55,michael.wang829@example.com
+2030.0,01-25-2024,MICHAEL ROSSI,north,Netherlands,Electronics,Power Bank,3.0,236.23,0.15,9.95,Debit Card,69,michael.rossi861@example.com
+1530.0,12-17-2024,Chen Wang,East,Poland,Home&Kitchen,Air Fryer,5.0,119.36,0.1,12.72,Credit_Card,56,chen.wang49@example.com
+2259.0,02-01-2024,Chen Clark,West,USA,BEAUTY,Perfume,5.0,66.66,0.2,11.04,Pay Pal,50,chen.clark483@example.com
+1487.0,2024/12/19,ALI JOHNSON,West,Canada,beauty,Shampoo,2.0,79.48,0.2,7.95,Debit Card,20,
+2483.0,15-Jan-2024,Emma Smith,East,France,BOOKS,Fiction Novel,2.0,5.79,0.0,9.48,Debit Card,35,emma.smith161@example.com
+1498.0,2024-12-22,Omar Ahmed,North,Canada,SPORTS,Yoga Mat,4.0,26.4,0.2,4.04,paypal,70,omar.ahmed136@example.com
+1107.0,17-Dec-2024,David Hassan,North ,Brazil,books,Fiction Novel,4.0,18.06,0.2,9.74,Credit Card,42,david.hassan566@example.com
+1444.0,2024/09/25,Priya Wilson,EAST,UK,Electronics,Wireless Mouse,4.0,124.26,0.0,4.57,Debit Card,55,
+1647.0,10-10-2024,Noah Smith,east,France,BEAUTY,Moisturizer,4.0,60.21,0.2,10.71,cash on delivery,46,noah.smith933@example.com
+2037.0,08/06/2024,Michael Martin,west,Italy,CLOTHING,Running Shoes,3.0,79.35,0.05,12.71,debit card,65,michael.martin655@example.com
+1727.0,2024-07-22,  OMAR SMITH  ,South,Spain,Cloths,Cotton T-Shirt,5.0,$70.89,0.05,7.12,credit card,50,omar.smith841@example.com
+1191.0,2024/03/31,Priya Ahmed,NORTH,Poland,Electronic,Laptop Stand,2.0,20.96,0.0,2.48,Credit_Card,25,priya.ahmed670@example.com
+1283.0,17/04/2024,Fatima Smith,north,Netherlands,Bookss,Biography,2.0,22.8,0.05,5.19,bank transfer,37,fatima.smith978@example.com
+1030.0,05-15-2024,Priya Khan,Centeral,Italy,Sport,Cycling Helmet,1.0,33.48,0.0,11.02,CREDIT CARD,68,priya.khan368@example.com
+1170.0,2024/09/18,Priya Ferrari,east,USA,toys,Plush Toy,1.0,12.24,0.05,8.47,CC,49,priya.ferrari603@example.com
+2002.0,18-Mar-2024,David Chen,east,France,BEAUTY,Perfume,2.0,75.67,0.1,,COD,23,david.chen941@example.com
+2205.0,2024/03/26,Carlos Petrov,Central,UK,Beauty,Shampoo,5.0,7.72,0.0,13.65,PAYPAL,19,carlos.petrov578@example.com
+1101.0,29/03/2024,  Elena Johnson  ,east,Brazil,Bookss,History Book,3.0,23.42,0.0,13.94,Debit Card,19,elena.johnson722@example.com
+1198.0,18-Jan-2024,Omar Wang,Central,Netherlands,books,Self-Help Guide,3.0,22.51,0.0,13.36,DEBIT CARD,47,omar.wang2@example.com
+1496.0,08-05-2024,Sophie Clark,CENTRAL,France,clothing,Denim Jeans,3.0,47.71,0.0,5.01,Pay Pal,44,sophie.clark757@example.com
+1648.0,09-08-2024,Noah Johnson,Central,Brazil,electronics,Bluetooth Speaker,4.0,123.75,0.1,13.79,Credit_Card,18,noah.johnson769@example.com
+1988.0,2024-12-10,Michael Ahmed,SOUTH,Netherlands,home & kitchen,Toaster,4.0,149.73,0.15,13.67,bank transfer,54,michael.ahmed584@example.com
+1045.0,2024/08/12,Carlos Johnson,WEST,Brazil,ELECTRONICS,Bluetooth Speaker,3.0,174.42,0.0,6.03,Bank Transfer,56,carlos.johnson87@example.com
+1711.0,01-31-2024,Isabella Wilson,Centeral,Poland,Electronic,Laptop Stand,2.0,194.2,0.0,11.97,Cash on Delivery,61,isabella.wilson836@example.com
+1374.0,04-06-2024,Carlos Ibrahim,Nort,Italy,SPORTS,Resistance Bands,5.0,101.49,0.2,10.87,DEBIT CARD,50,carlos.ibrahim761@example.com
+1679.0,12-Dec-2024,John Hassan,north,Poland,Electronic,Bluetooth Speaker,4.0,177.21,0.05,5.27,CC,30,john.hassan858@example.com
+1567.0,22/07/2024,  Yusuf Rossi  ,Centeral,USA,Toy,RC Car,1.0,7.29,0.1,14.93,DEBIT CARD,52,yusuf.rossi149@example.com
+1848.0,2024-05-18,Chen Brown,south,UK,Home and Kitchen,Non-stick Pan,1.0,54.18,0.0,4.05,Debit Card,62,chen.brown450@example.com
+1461.0,04/07/2024,  James Garcia  , East,Germany,ELECTRONICS,Power Bank,4.0,218.73,0.1,8.78,Credit_Card,56,james.garcia68@example.com
+2156.0,06/11/2024,Maria Dubois,SOUTH,Spain,Toy,Board Game,4.0,35.08,0.1,12.58,COD,51,maria.dubois966@example.com
+1040.0,15/01/2024,Ali Ibrahim,south,Brazil,Beauty,Shampoo,1.0,28.37,0.0,4.05,CREDIT CARD,46,ali.ibrahim498@example.com
+1435.0,2024-06-21,Ali Martin,north,Brazil,Electroncis,Wireless Mouse,3.0,227.57,0.05,11.19,DEBIT CARD,34,ali.martin501@example.com
+1974.0,11-Nov-2024,Ahmed Dubois,Central,UK,BOOKS,History Book,4.0,21.74,0.2,5.17,Bank_Transfer,55,ahmed.dubois923@example.com
+2240.0,12-03-2024,Ali Ibrahim,north,Netherlands,Home&Kitchen,Air Fryer,5.0,17.45,0.1,2.54,credit card,31,
+2008.0,07/09/2024,Ali Chen,east,UK,Home&Kitchen,Blender,5.0,15.64,0.0,4.04,Cash on Delivery,53,ali.chen774@example.com
+1457.0,,Anna Clark,Centeral,France,Home&Kitchen,Blender,5.0,21.58,0.0,9.81,PayPal,30,
+1261.0,25-Jul-2024,Ali Smith,Sout,UK,clothing,Running Shoes,2.0,70.61,0.0,7.7,CREDIT CARD,26,ali.smith132@example.com
+1036.0,2024-04-15,Isabella Ahmed,SOUTH,USA,BEAUTY,Face Serum,3.0,54.58,0.0,2.21,Pay Pal,51,isabella.ahmed66@example.com
+1828.0,27/09/2024,Emma Johnson,NORTH,Netherlands,Books,History Book,2.0,11.6,0.2,7.43,Cash on Delivery,44,emma.johnson254@example.com
+1310.0,09-24-2024,Anna Petrov,West,Netherlands,Clothing,Denim Jeans,5.0,74.38,0.0,4.21,CREDIT CARD,54,anna.petrov92@example.com
+1277.0,10/06/2024,Emma Sharma,EAST,France,Electronic,USB-C Cable,1.0,219.22,0.0,2.04,Debit Card,58,emma.sharma47@example.com
+1637.0,2024-06-03,David Ibrahim,east,Netherlands,BEAUTY,Moisturizer,1.0,5.74,0.0,6.25,credit card,43,
+1655.0,2024/02/29,David Clark,North ,Netherlands,Sports,Tennis Racket,4.0,75.96,0.2,5.62,bank transfer,38,david.clark360@example.com
+1623.0,10-26-2024,Ali Ferrari,central,UK,home & kitchen,Vacuum Cleaner,5.0,$32.55,0.15,9.19,Cash on Delivery,60,ali.ferrari921@example.com
+1845.0,04-25-2024,David Rossi,north,Poland,toys,Action Figure,2.0,50.85,0.0,10.18,debit card,44,david.rossi927@example.com
+1394.0,19/11/2024,Omar Chen,east,Italy,Cloths,Summer Dress,4.0,24.57,0.0,14.03,Cash on Delivery,30,omar.chen782@example.com
+1108.0,2024/05/21,John Rossi,Nort,USA,Electroncis,Bluetooth Speaker,1.0,38.73,0.0,7.24,Bank Transfer,43,john.rossi340@example.com
+1350.0,2024/01/30,Sophie Rossi,west,Spain,beauty,Lipstick Set,4.0,13.58,0.0,9.19,debit card,19,sophie.rossi879@example.com
+1525.0,2024/06/20,Li Dubois,North ,USA,Electroncis,USB-C Cable,3.0,242.7,0.2,,paypal,20,
+1785.0,2024-05-13,Chen Martin,North,Netherlands,Home & Kitchen,Toaster,3.0,33.3,0.2,10.57,paypal,29,chen.martin159@example.com
+1048.0,2024-10-10,Chen Wang, East,Canada,Electronic,Bluetooth Speaker,2.0,222.89,0.0,12.91,paypal,20,chen.wang850@example.com
+1204.0,2024/03/12,John Sharma,East,Italy,electronics,Laptop Stand,3.0,34.64,0.0,13.81,Pay Pal,41,john.sharma13@example.com
+1022.0,2024/06/05,Isabella Chen,CENTRAL,Italy,beauty,Lipstick Set,3.0,56.76,0.2,8.82,credit card,36,isabella.chen184@example.com
+1403.0,11-29-2024,Daniel Khan,West,Spain,beauty,Face Serum,2.0,40.24,0.0,6.83,Pay Pal,29,daniel.khan532@example.com
+2108.0,2024-02-03,  YUSUF SHARMA  ,East,UK,ELECTRONICS,Smartwatch,3.0,121.98,0.0,7.5,Bank Transfer,60,yusuf.sharma387@example.com
+2155.0,07/06/2024,Chen Rossi,North ,Italy,clothing,Winter Jacket,4.0,24.75,0.0,8.34,DEBIT CARD,70,chen.rossi944@example.com
+2440.0,10-Jan-2024,Elena Wilson,Wets,Germany,toys,Board Game,1.0,$48.71,0.05,6.44,PayPal,34,elena.wilson916@example.com
+1990.0,2024-02-19,DANIEL ROSSI, East,Spain,beauty,Shampoo,1.0,$62.38,0.1,3.84,PAYPAL,61,daniel.rossi177@example.com
+1742.0,2024/07/06,Laura Wilson,Nort,USA,Electronics,Laptop Stand,4.0,134.46,0.0,9.46,cash on delivery,59,laura.wilson107@example.com
+2311.0,2024/03/10,Omar Clark, East,Italy,Clothing,Winter Jacket,4.0,80.74,0.05,2.79,Bank Transfer,66,omar.clark93@example.com
+2148.0,2024/03/08,Maria Brown,Central,USA,BOOKS,History Book,2.0,28.69,0.0,,Bank_Transfer,64,maria.brown613@example.com
+1034.0,12-10-2024,Lucas Johnson,North ,Canada,clothing,Summer Dress,1.0,66.09,0.1,3.76,cash on delivery,55,lucas.johnson159@example.com
+1788.0,27/05/2024,Carlos Khan,central,Germany,Home and Kitchen,Vacuum Cleaner,5.0,45.69,0.15,7.78,Pay Pal,56,carlos.khan327@example.com
+1924.0,2024/09/23,Noah Johnson,east,Netherlands,Home & Kitchen,Blender,4.0,66.15,0.0,3.09,Bank Transfer,40,noah.johnson815@example.com
+2044.0,2024/07/03,James Clark,Wets,Netherlands,ELECTRONICS,Smartwatch,2.0,62.56,0.1,10.55,bank transfer,24,james.clark268@example.com
+2467.0,11/10/2024,Omar Sharma,EAST,USA,CLOTHING,Wool Sweater,3.0,38.81,0.0,13.37,credit card,20,omar.sharma180@example.com
+2244.0,03-16-2024,Isabella Hassan,Sout,France,TOYS,RC Car,4.0,16.0,0.0,6.8,Debit Card,61,isabella.hassan528@example.com
+1580.0,26/11/2024,Chen Martin,Sout,Italy,ELECTRONICS,Noise Cancelling Headphones,4.0,112.15,0.0,4.77,Credit Card,34,chen.martin158@example.com
+1482.0,08-May-2024,ELENA MULLER,Centeral,Spain,books,Children's Storybook,1.0,29.73,0.0,10.84,cash on delivery,51,elena.muller542@example.com
+1932.0,2024-06-24,David Rossi,Central,Spain,Clothing,Wool Sweater,3.0,31.99,0.0,2.28,debit card,35,david.rossi129@example.com
+1357.0,2024-11-06,Emma Dubois,central,Germany,Sports,Cycling Helmet,5.0,30.75,0.0,13.93,Credit_Card,45,emma.dubois89@example.com
+2249.0,2024/05/24,Maria Brown,Sout,Canada,Home and Kitchen,Coffee Maker,1.0,59.72,0.1,6.04,Credit_Card,54,maria.brown740@example.com
+1760.0,09/08/2024,Mia Petrov,central,France,CLOTHING,Winter Jacket,4.0,82.8,0.0,3.78,DEBIT CARD,41,mia.petrov678@example.com
+1093.0,30/01/2024,James Wang,east,France,electronics,Wireless Mouse,2.0,96.48,0.0,6.36,Cash on Delivery,34,james.wang591@example.com
+2176.0,21-Jul-2024,Lucas Martin,North,France,Cloths,Baseball Cap,3.0,61.33,0.1,6.79,DEBIT CARD,56,lucas.martin615@example.com
+2416.0,17/03/2024,ALI ROSSI, East,France,Toys,RC Car,4.0,$43.23,0.0,,CREDIT CARD,63,ali.rossi870@example.com
+2342.0,01/02/2024,Elena Rossi,NORTH,France,Home&Kitchen,Air Fryer,1.0,69.79,0.0,3.73,Bank_Transfer,49,elena.rossi148@example.com
+2473.0,2024/07/08,Olivia Rossi,West,France,Beauty,Hair Dryer,4.0,43.57,0.0,8.04,credit card,51,olivia.rossi46@example.com
+1804.0,2024-03-09,Michael Wilson,North,UK,Electroncis,Smartwatch,1.0,233.67,0.0,12.23,CC,21,michael.wilson537@example.com
+1746.0,01-13-2024,Emma Martin,west,Canada,Clothing,Baseball Cap,5.0,26.11,0.0,3.29,DEBIT CARD,46,emma.martin417@example.com
+1280.0,2024/11/24,James Brown,North,France,clothing,Summer Dress,1.0,35.07,0.2,6.75,paypal,24,james.brown552@example.com
+1765.0,03-02-2024,Mia Rossi,East,Poland,CLOTHING,Winter Jacket,4.0,74.72,0.2,11.76,Bank_Transfer,58,mia.rossi597@example.com
+1605.0,21/12/2024,David Muller,CENTRAL,Germany,Home & Kitchen,Non-stick Pan,5.0,96.96,0.0,2.18,Bank Transfer,40,david.muller976@example.com
+1686.0,26/01/2024,Elena Dubois,Centeral,USA,toys,Action Figure,5.0,54.08,0.2,12.85,Debit Card,64,elena.dubois943@example.com
+2374.0,05-22-2024,Ahmed Rossi,Wets,Germany,BOOKS,Fiction Novel,3.0,16.35,0.2,10.35,bank transfer,65,ahmed.rossi198@example.com
+2399.0,12/03/2024,Li Sharma,Central,Netherlands,BEAUTY,Face Serum,4.0,48.38,0.2,2.27,Bank_Transfer,28,li.sharma690@example.com
+1401.0,2024-02-21,Maria Muller,EAST,UK,Beauty,Lipstick Set,2.0,15.3,0.05,13.28,Pay Pal,21,maria.muller409@example.com
+1258.0,2024/11/11,Isabella Ibrahim,NORTH,USA,Toy,Puzzle 1000pc,1.0,46.31,0.15,6.86,bank transfer,35,isabella.ibrahim654@example.com
+1945.0,2024-12-21,Priya Rossi,Central,USA,Books,Biography,2.0,26.73,0.0,3.89,Debit Card,52,priya.rossi180@example.com
+2097.0,2024/11/13,Daniel Ibrahim,Centeral,Netherlands,Cloths,Wool Sweater,1.0,24.93,0.05,6.06,Cash on Delivery,38,daniel.ibrahim154@example.com
+2220.0,2024/01/25,Emma Johnson,West,France,books,Children's Storybook,5.0,9.08,0.0,13.54,credit card,70,emma.johnson769@example.com
+2162.0,10-15-2024,Carlos Chen,Sout,Poland,Beauty,Hair Dryer,1.0,64.6,0.0,6.16,cash on delivery,34,carlos.chen443@example.com
+1495.0,02-20-2024,  Chen Ibrahim  ,Central,UK,TOYS,Puzzle 1000pc,5.0,5.19,0.1,7.46,Bank Transfer,29,chen.ibrahim314@example.com
+1773.0,16-May-2024,Priya Rossi,Central,Brazil,Bookss,Self-Help Guide,1.0,31.34,0.2,7.12,PAYPAL,31,priya.rossi716@example.com
+1551.0,02-03-2024,Maria Dubois,CENTRAL,Brazil,Toy,Action Figure,5.0,49.75,0.05,13.8,paypal,49,maria.dubois51@example.com
+2487.0,08-05-2024,Yusuf Petrov,South,Netherlands,clothing,Denim Jeans,4.0,27.65,0.0,13.57,PayPal,20,yusuf.petrov344@example.com
+1202.0,2024/06/04,Yusuf Rossi,EAST,Germany,ELECTRONICS,Webcam,2.0,52.79,0.0,9.47,Debit Card,31,yusuf.rossi36@example.com
+1313.0,2024/01/20,Omar Muller,North ,Netherlands,ELECTRONICS,Power Bank,4.0,64.7,0.2,11.26,Cash on Delivery,60,omar.muller189@example.com
+1291.0,2024/09/27,Laura Rossi,central,USA,electronics,Smartwatch,1.0,104.09,0.0,,cash on delivery,31,laura.rossi952@example.com
+2214.0,2024-08-14,Chen Clark,north,USA,beauty,Face Serum,5.0,77.03,0.2,13.35,PayPal,54,chen.clark371@example.com
+1764.0,09-Jun-2024,Sophie Rossi,south,USA,Beauty,Lipstick Set,5.0,36.75,0.0,8.17,CREDIT CARD,27,sophie.rossi283@example.com
+2137.0,2024-01-13,Li Ahmed,NORTH,Spain,BOOKS,Self-Help Guide,4.0,,0.0,7.43,PayPal,24,li.ahmed839@example.com
+1950.0,11-Apr-2024,Fatima Clark,central,Canada,Electroncis,Bluetooth Speaker,4.0,66.96,0.2,2.02,Debit Card,19,fatima.clark447@example.com
+1184.0,23-May-2024,CHEN ROSSI,North ,Brazil,Clothing,Winter Jacket,5.0,51.01,0.1,11.74,cash on delivery,21,chen.rossi593@example.com
+2177.0,14-Jun-2024,Fatima Hassan,south,Germany,CLOTHING,Running Shoes,5.0,61.3,0.1,4.84,Cash on Delivery,,fatima.hassan288@example.com
+2350.0,03/05/2024,Chen Brown,north,Italy,electronics,Webcam,1.0,20.7,0.15,3.99,Pay Pal,38,chen.brown519@example.com
+2069.0,2024-12-01,Mia Ahmed,West,Netherlands,beauty,Perfume,2.0,22.44,0.05,7.65,Pay Pal,37,mia.ahmed31@example.com
+2469.0,26-Nov-2024,Michael Rossi,south,Brazil,Home & Kitchen,Toaster,2.0,25.34,0.2,3.4,Bank_Transfer,68,michael.rossi964@example.com
+2031.0,2024/08/05,  Sophie Clark  ,West,Brazil,BEAUTY,Lipstick Set,5.0,37.41,0.0,9.43,Debit Card,56,sophie.clark81@example.com
+1251.0,09-24-2024,Emma Smith,CENTRAL,Canada,Toys,Board Game,1.0,$32.26,0.0,5.61,bank transfer,18,emma.smith343@example.com
+1824.0,01-Dec-2024,Isabella Wilson,SOUTH,Canada,ELECTRONICS,Laptop Stand,3.0,237.0,0.0,13.19,bank transfer,51,isabella.wilson947@example.com
+2100.0,04-01-2024,Maria Smith,NORTH,France,Electroncis,Webcam,2.0,123.56,0.1,10.72,bank transfer,66,maria.smith772@example.com
+1941.0,2024-03-12,John Garcia,south,Canada,Toy,Action Figure,5.0,31.29,0.0,10.65,Bank_Transfer,47,john.garcia251@example.com
+1392.0,2024-11-16,Chen Khan,Central,Germany,home & kitchen,Coffee Maker,3.0,130.77,0.15,4.47,credit card,51,chen.khan213@example.com
+2457.0,2024/10/22,David Petrov,North,USA,Home & Kitchen,Coffee Maker,4.0,67.0,0.05,5.66,Debit Card,,
+2093.0,06-20-2024,Carlos Smith,SOUTH,Spain,BEAUTY,Hair Dryer,2.0,61.31,0.0,13.94,debit card,48,carlos.smith739@example.com
+2192.0,24-Dec-2024,Isabella Ibrahim,Centeral,UK,Electronic,Laptop Stand,1.0,131.25,0.0,7.49,Credit Card,26,isabella.ibrahim416@example.com
+1905.0,23/06/2024,Noah Chen,EAST,Spain,Books,Self-Help Guide,2.0,30.79,0.15,14.49,credit card,20,noah.chen605@example.com
+1731.0,2024/02/07,Olivia Brown,Wets,Netherlands,Electronic,USB-C Cable,2.0,,0.0,8.32,Bank Transfer,31,olivia.brown530@example.com
+1555.0,03-Nov-2024,Chen Muller,Centeral,Germany,Cloths,Denim Jeans,1.0,73.21,0.2,10.98,DEBIT CARD,42,chen.muller798@example.com
+1367.0,18/06/2024,DANIEL HASSAN,Sout,France,Books,Self-Help Guide,2.0,24.09,0.0,14.06,Bank_Transfer,64,daniel.hassan640@example.com
+1346.0,01/12/2024,Anna Rossi,North,Spain,books,Children's Storybook,3.0,12.33,0.1,8.54,Bank_Transfer,57,anna.rossi81@example.com
+1536.0,24/02/2024,Ahmed Muller,NORTH,Brazil,Electronic,Wireless Mouse,1.0,112.61,0.15,7.93,debit card,47,ahmed.muller765@example.com
+2423.0,11/01/2024,Daniel Johnson,Central,Canada,electronics,Laptop Stand,4.0,244.15,0.0,7.43,paypal,70,daniel.johnson623@example.com
+2210.0,2024/02/04,James Petrov,WEST,Canada,Books,Cookbook,3.0,12.33,0.0,5.63,CREDIT CARD,22,james.petrov902@example.com
+2373.0,,Noah Muller,NORTH,Poland,toys,Plush Toy,4.0,24.23,0.0,3.17,Bank Transfer,19,noah.muller593@example.com
+1920.0,31-Dec-2024,Daniel Hassan,West,Netherlands,home & kitchen,Coffee Maker,5.0,48.21,0.2,8.97,Bank Transfer,38,daniel.hassan895@example.com
+1212.0,08-Jun-2024,James Ibrahim,Nort,Italy,Electronic,Bluetooth Speaker,4.0,169.76,0.0,6.4,Bank Transfer,32,james.ibrahim743@example.com
+1503.0,2024/01/30,Anna Johnson,CENTRAL,Spain,Clothing,Wool Sweater,2.0,48.14,0.0,6.93,bank transfer,19,
+1538.0,01-15-2024,Anna Clark,Sout,USA,Bookss,Self-Help Guide,5.0,33.92,0.1,4.64,debit card,44,anna.clark743@example.com
+2221.0,24/01/2024,Mia Sharma,south,Canada,BOOKS,Fiction Novel,2.0,,0.0,14.81,Debit Card,36,mia.sharma672@example.com
+1176.0,13-Jan-2024,Anna Ahmed,CENTRAL,Italy,Electronics,USB-C Cable,2.0,122.95,0.0,3.34,Debit Card,54,anna.ahmed655@example.com
