@@ -2,7 +2,7 @@
 
 This project analyzes a retail sales dataset to identify which products, regions, and customer segments drive revenue — and where the business may be over- or under-allocating resources (e.g. shipping cost vs. sales output). The dataset was sourced from Kaggle, cleaned and modeled in Power Query, and visualized in Power BI using a star-schema data model.
 
-**Dataset:** [Add Kaggle dataset name + link here]
+**Dataset:** synthetic retail sales data from Kaggle (1,530 rows, 14 columns), made deliberately messy for cleaning practice. The raw file is in this repo: `data/raw_retail_sales_data.csv`
 **Tools used:** Power Query (data cleaning), Power BI (data modeling, DAX, visualization)
 
 This project uses a synthetic/simulated retail sales dataset sourced from Kaggle, containing intentionally "messy" data (inconsistent formatting, missing values, duplicates) designed to mirror the kind of real-world data quality issues analysts encounter. The raw file is included in this repo under `/data/raw_retail_sales_data.csv` for transparency — you can see exactly what the data looked like before cleaning, and compare it against the cleaning steps documented below.
@@ -137,9 +137,8 @@ This measure sums the pre-calculated `Sales` column (Quantity × UnitPrice, net 
 ---
 
 ## 🔗 Links
-- **Dashboard walkthrough (video/GIF):** [Add link once recorded]
-- **Kaggle dataset source:** [Add link]
-- **Power BI file (.pbix):** included in this repo (`RAW_DATA_6-7-26powerbidashboard.pbix`) — download and open in Power BI Desktop to explore interactively
+- **Raw data:** included in this repo (`data/raw_retail_sales_data.csv`), exactly as downloaded before cleaning
+- **Power BI file (.pbix):** included in this repo (`retail_sales_dashboard.pbix`) — download and open in Power BI Desktop to explore interactively
 
 ---
 
